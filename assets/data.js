@@ -3269,5 +3269,71 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.game.ageofdiscovery&hl=ja&gl=jp",
     "url": "https://play.google.com/store/apps/details?id=com.game.ageofdiscovery&hl=ja&gl=jp"
+  },
+  {
+    "id": "com.buunyan.kofunnavi",
+    "title": "古墳めぐり - 全国の古墳マップ＆スタンプ帳",
+    "catchphrase": "全国47都道府県・1,684基の古墳を網羅！地図・墳形フィルター・3D古墳カード・訪問スタンプで古代ロマンを巡る古墳めぐりアプリ。",
+    "category": "travel",
+    "category_label": "旅・自然探訪",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphahUbwU3JohMRSwdkx_QXsSJy5MRwoOV1EwaBZDn9A6fHEJgio4oUOi1YdwL9kWQTauBmhgI1knZtq5_EUP_vTFIaEsEVs",
+    "rating": "4.5",
+    "downloads": "0+",
+    "tags": [
+      "古墳",
+      "歴史",
+      "地図",
+      "bu-nyan"
+    ],
+    "highlights": [
+      "全国47都道府県・1,684基の古墳を網羅した古墳データベース＆スタンプ帳",
+      "世界遺産・百舌鳥古市古墳群から全国の史跡までGPSマップで周辺検索",
+      "墳形フィルターや3D古墳カード・訪問記録で歴史ロマンを楽しくコレクション"
+    ],
+    "description": "日本全国の古墳巡りを、もっと楽しく、もっと深く！<br>「古墳めぐり」は、北海道から沖縄まで全国47都道府県・1,684基もの古墳を網羅した、古墳ファン・歴史好き・週末ドライブ旅行者のためのスタンプ帳＆ナビゲーションアプリです。<br><br>世界遺産の「百舌鳥・古市古墳群（大仙陵古墳・誉田御廟山古墳など）」をはじめ、石舞台古墳・高松塚古墳・キトラ古墳・五色塚古墳・造山古墳・西都原古墳群・王塚古墳・吉見百穴・江別古墳群まで、日本各地の代表的な古墳や古墳群を幅広く収録！<br>地図機能とGPSを使って、現在地周辺の古墳をひと目で発見・ナビゲートできます。<br><br>【古墳めぐりの主な機能と特徴】<br><br>■ 1. 全国47都道府県・1,684基を網羅した古墳データベース<br>・北海道の北海道式古墳から九州・沖縄の古墳群まで、日本全国を完全カバー。<br>・墳形（前方後円墳・前方後方墳・円墳・方墳・八角墳・上円下方墳・帆立貝形古墳・横穴墓・古墳群など）、規模（墳丘長・直径）、築造時期、史跡指定区分、埋葬施設、主な出土品、歴史概要をわかりやすく掲載しています。<br><br>■ 2. 古墳ファン必見の多彩な絞り込みフィルター＆検索<br>・古墳名・都道府県・市区町村でのキーワード検索に対応。<br>・「世界遺産（百舌鳥・古市古墳群）」「国の特別史跡」「国の史跡」「宮内庁治定陵墓・参考地」「前方後円墳」「前方後方墳」「円墳」「方墳・八角墳・上円下方墳」「装飾古墳」「大型古墳（墳丘長100m以上）」など豊富なフィルターで目的に合った古墳を素早く見つけられます。<br>・リスト表示と写真グリッド表示の切り替えにも対応。<br><br>■ 3. インタラクティブ古墳マップ＆ルート案内<br>・地図上に古墳の位置を写真付きピンで表示し、下部カルーセルをスワイプしながら周辺の古墳を直感的に探索できます。<br>・GPSによる現在地周辺検索とコンパスリセット機能を搭載。<br>・Googleマップとワンタップ連携し、現地までのルート案内もスムーズです。<br><br>■ 4. 訪問スタンプ帳＆都道府県別の達成率<br>・訪れた古墳に訪問日付きでスタンプを登録！後から訪問日の変更も可能です。<br>・「古墳カード・御墳印」の取得記録トグルも搭載し、収集管理にも活躍します。<br>・ホーム画面では全国および47都道府県ごとの制覇率をプログレスバーで可視化。制覇へのモチベーションを高めます。<br><br>■ 5. 3Dフリップ「古墳カード」＆画像保存機能<br>・詳細画面は「標準」モードと3D反転アニメーションの「カード」モードを設定から切り替え可能。<br>・カード表面には写真と墳形シルエット・規模バッジ、裏面には詳細データとQRコードを表示し、端末のフォトライブラリに画像として保存できます。<br><br>■ 6. 墳形シルエット・1週間天気予報・自分メモ・マイフォト<br>・各古墳の墳形を直感的に確認できるオリジナル墳形シルエットを表示。<br>・現地の1週間天気予報で散策計画をサポート。<br>・感想や駐車場情報を残せる「自分メモ」や、現地で撮影した写真を登録できる「マイフォト」機能で、あなただけのオリジナル古墳図鑑が作れます。<br><br>■ 7. ライト／ダークモード対応<br>・端末設定連動・ライト・ダークの3モードに対応し、旅の計画時も見やすく快適です。<br><br>【こんな方におすすめです】<br>・古墳巡り、古墳カード・御墳印集めを楽しんでいる方<br>・日本史・古代史・考古学・世界遺産が好きな方<br>・週末のドライブやツーリング、歴史散策の目的地を探している方<br>・47都道府県のスタンプラリーや訪問記録を残したい方<br><br>「古墳めぐり」と一緒に、日本全国に眠る古代ロマンを巡る旅へ出かけましょう！<br><br>※ 掲載データは公開情報をもとに編集しています。見学の可否・公開時間・立入制限（宮内庁管理陵墓など）は現地の案内や自治体の公式情報をご確認ください。",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaG9ZhIIuYjzS43_ODGg0DP8yZXzAxw3cyKmb_AOEXyetZuyczz4gehFq5aRjE1cxO8cGGzU1qhVRUu3mNuXyW8Z137s2RY",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbgrtVqKVtjJYJMcwzHBlDWHyCzpVqx32az57YaW5E3TdCzI1k7ttf-BltleD1Afp9tI5bh6YLtKyFr6rpLL3AELY1Jmh0n",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZeIVkoqml-UEcwi0fjZi3fguHZGziHCtipM4hwNiBqdzZmq_viz_ARzz0gLhjEIW1uSkHtYyLxZLZxdKRjXL0RoRb_LQZR",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYIT4HP9y2L8Jl8HH-HoGlGraCeRTnsUOQGFNK5FL_-PqupLD57AsSkA-HC0KZ7E67AHoTPoBcx-RT-grzlLX5tLLxNtWY",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZVvXLvXlYN1ukjyusBDgpgifq1a33yg2pT1qUgSjLiQrFdAwVioiwOWq9Iy7yRN1OAmNOagh5hCB-vZo2FoO33rZ1S8rs",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbuArHJYNE6n3hgkztqB8xngIgzmaHKG_wcdcKRvrCSW0FIF0AYo3IvJzwlP9BzslWvbilxQV0BqmlTcAwiVwNrhgcFvjo",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYJvQH3lv5tcoLePr5-CZ0x7Z6qakR5MPzzs37l8wj1208Y64I684bKbZSCOpVGFkCWjKOPRKaTq1TsdLsyB3Y3HqolxdE",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphapRSiEvkiGTos1F3OKHCiH5-_76rQ5FQDNIo6ttPBjpptHfos4l8qSfjTmFaqW4Ob7CfCeLs5i6mhPwivEDU82e51G4b2g"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=com.buunyan.kofunnavi&hl=ja&gl=jp",
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.kofunnavi&hl=ja&gl=jp"
+  },
+  {
+    "id": "buunyan.game.amibugyou",
+    "title": "ジュージュー網奉行！いい肉まつり",
+    "catchphrase": "タップで裏返し、上フリックで配膳！ぶた大将と動物たちのお祭り焼肉屋さんで、黄金のPERFECT焼きを狙う爽快ワンハンド焼肉アクションゲーム！",
+    "category": "game",
+    "category_label": "パズル・脳トレ",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaP4B9cqoD8AmROuiUStv9Pe-NmKxiP4EqNTrfHQKPTnOWk3OTNoYQHA7JJzcQ629rbDss1TIxEFFDEbwYEO33DBU8n370",
+    "rating": "4.5",
+    "downloads": "0+",
+    "tags": [
+      "アクション",
+      "焼肉",
+      "リズム",
+      "bu-nyan"
+    ],
+    "highlights": [
+      "タップで裏返し＆上フリックで配膳！片手で遊べる爽快焼肉リズムアクション",
+      "カルビ・牛タン・極厚ステーキなど多彩なお肉を炭火七輪でPERFECT焼き",
+      "ぶた大将とお祭り気分で動物のお客さんへ熱々のお肉をお届け"
+    ],
+    "description": "🍖 11/29「いい肉の日」を盛り上げよう！お祭り気分全開の爽快焼肉アクション！ 🍖<br><br>赤い提灯が揺れる活気あふれる大衆焼肉店「肉にく亭」へようこそ！<br>ねじり鉢巻きに銀のトングを構えた「ぶた大将」と一緒に、お腹を空かせた柴犬・白猫・クマさんたちへ、最高にジューシーなお肉を焼き上げて届けよう！<br><br>【かんたん＆爽快！片手リズム操作】<br>1. 焼く！：丸い炭火七輪の焼き網（3×3マス）でカルビ・牛タン・極厚ステーキ・ソーセージがジュージュー焼ける！<br>2. 返す！：片面が黄金の輪で光ったら、親指で「タップ」してクルッと裏返し（FLIP!）<br>3. 届ける！：両面が「PERFECT!」に焼き上がったら、上に向かって「シュッとフリック」！お客さんのお皿へ一直線に飛んでいく！<br><br>【アツくて楽しい3つのギミック】<br>🔥 炎上フレアアップを消火せよ！<br>脂の乗ったお肉から突然炎が上がると、3倍速で焦げに向かってしまう！<br>素早く「2連タップ」して消火すれば「+300 FIRE GUARD!」ボーナス！<br><br>🌈 5連続PERFECTで「MEAT FEVER!」突入！<br>パーフェクト配膳を5回連続で決めると、8秒間の「A5和牛フィーバー」が発動！<br>網が黄金無敵状態（焦げゼロ！）になり、すべてのお肉が黄金のA5ステーキに変化！タップだけで即配膳＆コイン3倍の大フィーバー！<br><br>✨ ピンチを救う3つのスペシャルブースター<br>・ICE CUBE（消火氷）：網の炎上を一瞬で鎮火し、焦げかけのお肉をすべてクールダウン！<br>・GOLDEN GRILL（黄金網）：12秒間、網全体が焦げない無敵状態に！<br>・SECRET TARE（秘伝タレ）：網上のすべてのお肉に秘伝タレを塗り、即PERFECT＆スコア2倍！<br><br>【こんな人におすすめ】<br>・焼肉やお肉グルメが大好きな方<br>・スキマ時間に片手でサクッと遊べる爽快カジュアルゲームを探している方<br>・タイミングよくタップ＆フリックするリズム・クッキングゲームが好きな方<br>・かわいい動物キャラクターに癒やされたい方<br><br>目指せ、伝説の網奉行（Sランク）！今すぐ「ジュージュー網奉行！いい肉まつり」で最高の焼肉パーティーを始めよう！",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZtH-6vndpibU0vNroayK5KnnBU-2f4zOleDICtJ4efJtv373T3oPqnxz-knW7AorqOIIRsCK5dOPkqVNPSlz3_IS25pyU",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphavJ83gEGUNvFzjDabKOMOGHumwkgObMroeJ_3xAnBC9zMl6Z4SzoReon-WBq6pJyGeVII7fnmNdZimUM6hnZWv4A_5xTk",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZrV6z5B795bk_XSaIWHy2KuuGGykuOu3tpbU36wM8h2Uuk0mgVvnpIcNTE8iL2UYRSzWwWLKLG3UBCFbmVVJq7Bg_RLrY",
+      "https://play-lh.googleusercontent.com/pcsb/AEecpha3tIDEaQ_SUyzt-SgU4kM-4FXNqGsujxe_wgM0Uaw85nfztUwA7S-5DnIGdKpvQqqtQP12hYm5EEcABrHhpouP62Y2iD0"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.amibugyou&hl=ja&gl=jp",
+    "url": "https://play.google.com/store/apps/details?id=buunyan.game.amibugyou&hl=ja&gl=jp"
   }
 ];

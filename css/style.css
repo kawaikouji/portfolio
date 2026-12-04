@@ -1386,3 +1386,19 @@ button {
     max-height: 72vh;
   }
 }
+
+/* Hero Showcase Banner */
+.hero-banner-wrapper {
+  margin: 40px auto 0;
+  max-width: 960px;
+  border-radius: var(--radius-lg, 20px);
+  overflow: hidden;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+.hero-banner-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}

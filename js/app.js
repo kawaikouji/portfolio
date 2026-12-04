@@ -160,10 +160,14 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  const defaultTitle = document.title;
+
   // 4. Modal Functions
   function openModal(appId) {
     const app = appsData.find(a => a.id === appId);
     if (!app) return;
+
+    document.title = `${app.title} | bu-nyan Apps`;
 
     // Populate Modal Content
     document.getElementById('modalIcon').src = app.icon;
@@ -336,10 +340,15 @@ document.addEventListener('DOMContentLoaded', () => {
   function closeModal() {
     modalBackdrop.classList.remove('open');
     document.body.style.overflow = '';
+    document.title = defaultTitle;
     
-    // Clear hash
-    if (window.location.hash) {
-      history.replaceState(null, '', window.location.pathname + window.location.search);
+    // Clear hash or ?app= query param
+    const params = new URLSearchParams(window.location.search);
+    if (params.has('app') || window.location.hash) {
+      params.delete('app');
+      const query = params.toString();
+      const nextUrl = window.location.pathname + (query ? `?${query}` : '');
+      history.replaceState(null, '', nextUrl);
     }
   }
 
@@ -368,11 +377,14 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // Handle deep link from hash on load
+  // Handle deep link from ?app= query param or #hash on load
   function checkUrlHash() {
+    const params = new URLSearchParams(window.location.search);
+    const appFromQuery = params.get('app');
     const hash = window.location.hash.replace('#', '');
-    if (hash && appsData.some(a => a.id === hash)) {
-      setTimeout(() => openModal(hash), 150);
+    const targetId = appFromQuery || hash;
+    if (targetId && appsData.some(a => a.id === targetId)) {
+      setTimeout(() => openModal(targetId), 150);
     }
   }
 
