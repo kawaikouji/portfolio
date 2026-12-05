@@ -205,7 +205,7 @@ button {
 
 /* Hero Section */
 .hero-section {
-  padding: 80px 0 60px;
+  padding: 44px 0 60px;
   text-align: center;
   position: relative;
 }
@@ -1387,18 +1387,59 @@ button {
   }
 }
 
-/* Hero Showcase Banner */
-.hero-banner-wrapper {
-  margin: 40px auto 0;
-  max-width: 960px;
-  border-radius: var(--radius-lg, 20px);
+/* Full-Width Visual Header with Overlaid Controls */
+.hero-visual-header {
+  position: relative;
+  width: 100%;
   overflow: hidden;
-  border: 1px solid rgba(56, 189, 248, 0.25);
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  background: #0a0f1c;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.25);
 }
 
-.hero-banner-img {
+.hero-visual-bg {
   width: 100%;
-  height: auto;
+  height: clamp(220px, 38vw, 500px);
+  object-fit: cover;
+  object-position: left top;
   display: block;
+}
+
+.hero-visual-overlay-actions {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  padding: 8px 12px;
+  border-radius: var(--radius-full, 9999px);
+  background: rgba(10, 15, 28, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+@media (max-width: 768px) {
+  .hero-visual-overlay-actions {
+    top: 10px;
+    right: 10px;
+    left: 10px;
+    border-radius: 14px;
+    padding: 6px 10px;
+    gap: 6px;
+    background: rgba(10, 15, 28, 0.8);
+  }
+  .hero-visual-overlay-actions .btn-header-contact,
+  .hero-visual-overlay-actions .btn-header-inquiry {
+    font-size: 0.75rem;
+    padding: 6px 10px;
+  }
+  .hero-visual-bg {
+    height: clamp(240px, 56vw, 340px);
+    object-position: left 20%;
+  }
 }
