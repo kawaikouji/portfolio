@@ -3367,5 +3367,37 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.pinball&hl=ja&gl=jp",
     "url": "https://play.google.com/store/apps/details?id=buunyan.game.pinball&hl=ja&gl=jp"
+  },
+  {
+    "id": "buunyan.game.racinggame",
+    "title": "スーパーMODE7レース",
+    "catchphrase": "SFC風Mode7視点の本格3Dカートレース！個性派8キャラ＆全8コース、ストーリーモードや同一Wi-Fi通信対戦も搭載！",
+    "category": "game",
+    "category_label": "パズル・脳トレ",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphb0ftU51svzxVGqtuY6Ezu2wNz8J3lB6jDgD8jdr7ydwtvPs6vL75BJoFfYkI6Z14D_qoTdUzgvP4v26p4kdxBOr7SAWXw",
+    "rating": "4.5",
+    "downloads": "0+",
+    "tags": [
+      "レース",
+      "3Dカート",
+      "Mode7",
+      "bu-nyan"
+    ],
+    "highlights": [
+      "SFC風Mode7（斜め見下ろし擬似3D）視点の本格サイバー・カートレーシング",
+      "性能の異なる8人のドライバー＆ギミック満載の全8オリジナルコースを収録",
+      "ストーリーモードや同一Wi-Fi通信対戦も搭載した白熱レース"
+    ],
+    "description": "懐かしのSFC風 Mode 7（斜め見下ろし擬似3D）視点で爽快に駆け抜ける、本格サイバー・カートレーシングゲーム「スーパーMODE7レース」！<br><br>■ 主な特徴<br>【個性豊かな8人のドライバー】<br>バランス型の「BLAZE」、コーナリング重視の「CYBER-J」、超重量級の「TITAN」、オフロード特化の「BOLT」など、最高速・加速・旋回・悪路耐性・重さが異なる8キャラクターから選択可能！<br><br>【ギミック満載の全8オリジナルコース】<br>・CIRCUIT 1: ネオ・アスファルト（2連ダッシュボード＆ピットロード）<br>・CIRCUIT 2: サンダー・キャニオン（砂漠ダート＆ジャンプ台）<br>・CIRCUIT 3: サイバー・ハイウェイ（落下ゾーン＆移動ドローン）<br>・CIRCUIT 4: マグマ・リザーバー（溶岩トラップ＆周期火柱）<br>・CIRCUIT 5: グレイシャー・ピーク（氷結ドリフト＆雪原ジャンプ）<br>・CIRCUIT 6: コーラル・ラグーン（海上高速バンク＆白砂ビーチ）<br>・CIRCUIT 7: エメラルド・ジャングル（密林泥道＆黄金石橋ショートカット）<br>・CIRCUIT 8: スターライト・オービタル（虹色高速バンク＆プラズマ火柱）<br><br>【多彩なゲームモード】<br>・フリーレース：50cc / 100cc / 150cc の3クラスで好きなコースに挑戦！<br>・ストーリーモード：全8ステージ制覇を目指すキャラ別ストーリー＆エンディング搭載（自動セーブ対応）。<br>・同一Wi-Fi通信対戦（ローカルLAN）：同じWi-Fiやテザリング環境で最大4人同時対戦！参加者のみ対戦／CPU参戦(8台)の切り替えや、途中切断時のCPU自動交代にも対応。<br><br>【快適な操作性と充実の機能】<br>・画面タッチ（ボタン／ドラッグ）、キーボード、Bluetooth / USB ゲームパッド操作に対応。<br>・常設バックミラー（ON/OFF切替可）＆カメラ視点切替（Mode7標準 / ハイ / 2D真上）。<br>・ドリフト＆2段階ミニターボ、ロケットスタート、4種類のアイテムで白熱のバトル！<br>・日本語を含む全11言語に対応。",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYEt3AecnGWsOCnDxNQCl2sbzj6gw0etVblEVlkt6Z7jD6B63z-UYwX1OeYIrpLf7tGubJmJS_bcealtBRPXGJleI3_zg",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYmADezdRjV5YK4Zupj2fy3JqbggryjwYBikwDFRPtoL5M9Iz2nPTOLm29pzEuGhUGomwgz33DeLiAriXmpjSMn7Jhs5p2s",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZUEjW_2G5YMEa7HIp1dPlxi2A9jXzacXNZqei1_D_Pu8jSQlTgNlyWvtI6q6DSha_wXfxSr2uSw8v-rtJxPoUyCrZy9dE",
+      "https://play-lh.googleusercontent.com/pcsb/AEecpha74plz8R786dhinN3yaXUC6AWusAT02AxaUE1ZpoRczbHarnKvwF_tb-M8tTjgBHj1u6d0XSpHZsOy4VR5ZmtMtt_7UZsz",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZbiGohLJ942UnFON4-1ZWqkdN_66uoJbVzCkFh_yWqMxPe660zAaZtQuokxRFJv7Zc6UhDXKhLgX2dM4l3JAC4GPyW9zM"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.racinggame&hl=ja&gl=jp",
+    "url": "https://play.google.com/store/apps/details?id=buunyan.game.racinggame&hl=ja&gl=jp"
   }
 ];
