@@ -95,14 +95,14 @@ document.addEventListener('DOMContentLoaded', () => {
         </div>
 
         <div class="card-actions">
-          <button class="btn-open-modal" data-app-id="${app.id}">
+          <a href="apps/${encodeURIComponent(app.id)}/" class="btn-open-modal" data-app-id="${app.id}">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="12" r="10"></circle>
               <line x1="12" y1="16" x2="12" y2="12"></line>
               <line x1="12" y1="8" x2="12.01" y2="8"></line>
             </svg>
             詳細
-          </button>
+          </a>
           <div class="card-store-buttons">
             <a href="${app.url || app.play_url}" target="_blank" rel="noopener noreferrer" class="btn-play-store" title="Google Play で開く">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
@@ -141,11 +141,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 3. Card Events for Modal & Lightbox
   function attachCardEvents() {
-    const detailButtons = document.querySelectorAll('.btn-open-modal');
-    detailButtons.forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        const appId = btn.dataset.appId;
-        openModal(appId);
+    const appCards = document.querySelectorAll('.app-card');
+    appCards.forEach(card => {
+      card.addEventListener('click', (e) => {
+        if (e.target.closest('a, button, .screen-thumb')) return;
+        const appId = card.dataset.id;
+        if (appId) {
+          openModal(appId);
+        }
       });
     });
 
@@ -222,6 +225,45 @@ document.addEventListener('DOMContentLoaded', () => {
     // Description in Modal
     const modalDesc = document.getElementById('modalDescription');
     modalDesc.textContent = app.description || app.summary || '説明はありません。';
+
+    // Share Bar in Modal (X, LINE, Copy, Dedicated Page)
+    let shareBar = document.getElementById('modalShareBar');
+    if (!shareBar) {
+      shareBar = document.createElement('div');
+      shareBar.id = 'modalShareBar';
+      shareBar.className = 'modal-share-bar';
+      modalDesc.parentNode.insertBefore(shareBar, modalDesc.nextSibling);
+    }
+    const shareUrl = `https://kawaikouji.github.io/portfolio/apps/${app.id}/`;
+    const shareText = `${app.title} - ${app.catchphrase || ''}`;
+    const xUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(shareUrl)}`;
+    const lineUrl = `https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(shareUrl)}`;
+    shareBar.innerHTML = `
+      <span class="modal-share-label">シェア:</span>
+      <a href="${xUrl}" target="_blank" rel="noopener noreferrer" class="btn-share btn-share-x">
+        𝕏 でシェア
+      </a>
+      <a href="${lineUrl}" target="_blank" rel="noopener noreferrer" class="btn-share btn-share-line">
+        LINE で送る
+      </a>
+      <button type="button" class="btn-share btn-share-copy" id="btnCopyAppUrl">
+        URLをコピー
+      </button>
+      <a href="apps/${encodeURIComponent(app.id)}/" class="btn-detail-permalink">
+        個別ページを開く →
+      </a>
+    `;
+    const copyBtn = document.getElementById('btnCopyAppUrl');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(shareUrl).then(() => {
+            copyBtn.textContent = 'コピーしました！';
+            setTimeout(() => { copyBtn.textContent = 'URLをコピー'; }, 1800);
+          });
+        }
+      });
+    }
 
     // Show
     modalBackdrop.classList.add('open');
