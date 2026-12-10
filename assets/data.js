@@ -3268,7 +3268,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/ZIyKglPeIYtPu6FRF3ui7Hrr5O-BBiv1aTBVCzERr2CnjBHJ0eCRTktq4VVMxOXW14ujuvx5FT2fWCAyQ71Xug"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.game.ageofdiscovery&hl=ja&gl=jp",
-    "url": "https://play.google.com/store/apps/details?id=com.game.ageofdiscovery&hl=ja&gl=jp"
+    "url": "https://play.google.com/store/apps/details?id=com.game.ageofdiscovery&hl=ja&gl=jp",
+    "ios_url": "https://apps.apple.com/us/app/age-of-discovery-sea-rpg/id6837615145"
   },
   {
     "id": "com.buunyan.kofunnavi",
@@ -3335,5 +3336,36 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.amibugyou&hl=ja&gl=jp",
     "url": "https://play.google.com/store/apps/details?id=buunyan.game.amibugyou&hl=ja&gl=jp"
+  },
+  {
+    "id": "buunyan.game.pinball",
+    "title": "PINBALL DX",
+    "catchphrase": "4種のオリジナル筐体×8bitサウンド！コンボとスキルでハイスコアを狙う本格ピンボール。",
+    "category": "game",
+    "category_label": "パズル・脳トレ",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha2fZLDizhmYxScPhvzpvfqjV-Wprv0EJ49RwruKDlpuUe-BYBI85LhzRbSY2Rqu_1DKGX_yOKV5WZjXJcaDi-1lWSqGw_B",
+    "rating": "4.5",
+    "downloads": "0+",
+    "tags": [
+      "ピンボール",
+      "アーケード",
+      "8bit",
+      "bu-nyan"
+    ],
+    "highlights": [
+      "NEON CYBER・SPACE SF・RETRO WAFU・MASCOT POPの4種オリジナル筐体＆8bitサウンド",
+      "最大10倍スコア倍率・FEVERマルチボール・MAGNET/SLOWスキルで爽快ハイスコア狙い",
+      "中央スロット・3種のボーナスステージ・筐体別ワールドネットランキングに対応"
+    ],
+    "description": "1980年代アーケードの熱い興奮を現代に蘇らせた、本格8bitスタイル・ピンボール「PINBALL DX」！<br><br>■ 4つの個性豊かなオリジナル筐体<br>・NEON CYBER：80年代シンセウェーブ風の高速ラリー筐体<br>・SPACE SF：3連UFOアレイ＆ワープギミック搭載の宇宙台<br>・RETRO WAFU：大提灯バンパーと鳥居ガードが跳ね返す妖怪祭り台<br>・MASCOT POP：5連バンパーで連続コンボが狙えるポップアリーナ<br><br>■ 爽快ギミック＆DXスキルでハイスコアを狙え！<br>・連続ヒットでスコア倍率が最大10倍まで上昇！10コンボでFEVER＆マルチボール突入！<br>・中央スロット（3-3-3 / 7-7-7 / ペンギン揃い）で大量得点＆中央ポスト出現！<br>・ピンチを救う2つのアクティブスキル「MAGNET（磁石セーブ）」「SLOW（スローモーション）」搭載！<br>・3種類のボーナスステージ（RESCUE / BOSS BATTLE / TARGET RUSH）で一発逆転！<br><br>■ 筐体別ワールドネットランキング対応<br>4つの筐体ごとにランキングを集計。設定画面でプレイヤー名を登録して、世界中のライバルとトップ100を競い合おう！<br><br>■ 本格8bitチップチューン＆ハプティクス<br>オリジナル8bit BGM（タイトル・ゲーム中）と小気味よい効果音、盤面の揺れに連動した振動フィードバックで、手のひらにアーケード筐体の手応えを再現。11言語対応。",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecpha2tvJS5NjvMhB8oa94zUT68wAKvI3KIHVM-xWXNF9fvD3EwG0YT5mgC-eE7vZUhPUokvFRErZ4MgcpL6Eq1TNGMRlp-5s",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbUEi3mxB6uvZxdLpnM0nhqXKG8NZYCgsVoflONYfPBK6xo0NmcEiYbwj2wHbiJ6BlZEuw-7rBIVhZl4rCHSzfZkMRAS0Ps",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbemyfCJ4pIbO1kWemc88Cr349Qwlb-mUPoWpqqA_KKZQXoAJ_e2dUMjmCE7f0k_LODTz8mZc-8TJ4HguJzKwqwCvCu3Q",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZQ0PTdZnYVDhi0dBUYfgeM8k1XLXGUaj8SLlfUrfnh3XbuAyulO6ef-xy5J2VDZGJt4tKPQW0j6cq1Sx4Qbhwgxwb1-ebU"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.pinball&hl=ja&gl=jp",
+    "url": "https://play.google.com/store/apps/details?id=buunyan.game.pinball&hl=ja&gl=jp"
   }
 ];
