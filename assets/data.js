@@ -3399,5 +3399,67 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.racinggame&hl=ja&gl=jp",
     "url": "https://play.google.com/store/apps/details?id=buunyan.game.racinggame&hl=ja&gl=jp"
+  },
+  {
+    "id": "buunyan.game.spinlabyrinth",
+    "title": "Spin Labyrinth - 回転迷宮パズル",
+    "catchphrase": "世界を回して重力を操れ！爽快物理アクション＆全40ステージの回転迷宮パズル！",
+    "category": "game",
+    "category_label": "パズル・脳トレ",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZnpbctDUrHMLuHufkMq__b_r1yjGWBT9z-nU0J5IiVIoRich-TMtRA_u71HJLgmSA0sqVtQA4F6Mbw6HWueSLmB9wHlPgf",
+    "rating": "4.5",
+    "downloads": "0+",
+    "tags": [
+      "パズル",
+      "物理演算",
+      "迷宮",
+      "bu-nyan"
+    ],
+    "highlights": [
+      "スワイプ・ボタン・傾きセンサーの3操作モードで迷宮そのものを回転させる物理パズル",
+      "ジャンプ・ひび割れ壁の粉砕・ワープホール・加速パッドなど多彩なギミックを搭載",
+      "全40ステージでコインを集めてゴールを解放し、制限時間内の★3評価に挑戦"
+    ],
+    "description": "迷宮そのものを回転させて重力を操り、ボールをゴールへ導く新感覚・物理回転アクションパズル『Spin Labyrinth』！<br><br>スワイプ・ボタン・傾きセンサーの3つの操作モードで、直感的かつ精密に迷宮をコントロール。<br>すべてのコインを集めてゴールのロックを解除し、制限時間内のクリアと★3評価を目指そう！<br><br>【ゲームの主な特徴】<br>■ 3種類の操作モード<br>・スワイプ：画面を左右にドラッグして迷宮を自在に回転<br>・ボタン：左右ボタンで繊細な角度調整<br>・傾きセンサー：スマホを傾けて重力をダイレクトに操作<br><br>■ 充実のギミック＆爽快アクション<br>・ジャンプ＆スピード加速：トゲを飛び越え、SPEED長押しで「ひび割れ壁」を粉砕してショートカット！<br>・ワープホール：同じ色のワープへ瞬間移動<br>・高反発バンパー＆加速パッド：勢いに乗ってハイスピード攻略<br>・タイムダイヤ＆チェックポイント：残り時間を延ばしてピンチを脱出<br><br>■ 全40ステージ（4つの難易度）<br>初級・中級・上級・特別の各10ステージ、計40ステージを収録。<br>序盤のシンプル迷宮から、ギミックが交錯する超難関コースまで遊び応え抜群！<br><br>■ リプレイ録画＆SNS共有<br>ハイスコア更新時のプレイを自動録画！シークバーや倍速再生で振り返り、リプレイコード（SLR1:...）をSNSでシェアして世界中のプレイヤーと腕を競おう。<br><br>■ 11言語対応＆テーマ切替<br>日本語・英語・中国語など11言語と、ライト／ダークテーマに対応。<br><br>今すぐ迷宮を回転させて、最速クリアに挑もう！",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphadbTzI6_yDwoeO7A-nD7VvXUllaDsASgkl30mr1w0p4JfNhyCqIkXpCwafS0xsKYbnFsUQ3mflOWx_J7YNugiB6OE8MPS5",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYbG0XiTUJWMDfgYZh8zCQzUSrE2w8NG-EY_zhVKm3bDdEnmCdbP5K3205Hby9ZjIsQdii5fCmeqgiC761s1uq-9-1KPg",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYegTn1Ltqm7l_NkWJ_Gx8CMpDIhevo2O8PJQPcjJUUaYkUZk4cT1YweIxqcVqiJVxXwnUrLKr4AkNd9PNuR3BVIuzhx80",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphY82-7C50hFc96s-rDUqK2KRTBDL0vn8B6p7wnUdqoznN6uRSb8ietuqj7-D2oFNjTbkDpYepom2s-OgGX08uYvkL3pHk0"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.spinlabyrinth&hl=ja&gl=jp",
+    "url": "https://play.google.com/store/apps/details?id=buunyan.game.spinlabyrinth&hl=ja&gl=jp"
+  },
+  {
+    "id": "com.buunyan.eye_masking_camera",
+    "title": "容疑者カメラ",
+    "catchphrase": "顔認識で自動目線黒帯！名前・年齢・職業・犯行内容を入れてテレビのニュース速報風画像が手軽に作れるジョークカメラアプリ。",
+    "category": "tool",
+    "category_label": "便利ツール・日課",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ-pcow-i2JS6l335c8wUv5_9dy42TuUvWUriiu-Hgj-g5NxXQ9RiELcA214f2AAulsSp5uNz4mkdX-k_CRodsnAuEYwmki",
+    "rating": "4.5",
+    "downloads": "0+",
+    "tags": [
+      "カメラ",
+      "ジョーク",
+      "画像編集",
+      "bu-nyan"
+    ],
+    "highlights": [
+      "リアルタイム顔認識で複数人の目元にも自動で黒帯（目線バー）を合成",
+      "速報ニュース・ワイドショー・緊急特番など4種類のテレビ風テロップを搭載",
+      "名前・年齢・職業・犯行内容を入力してSNS向けの面白画像を簡単作成"
+    ],
+    "description": "「容疑者カメラ」は、カメラで人物を映すだけで自動的に目線に黒帯を入れ、名前・年齢・職業・犯行内容を入力することでテレビの報道番組・ニュース速報風の面白画像を作成できるジョークカメラアプリです。<br><br>■ 主な機能<br>1. リアルタイム顔認識＆自動目線黒帯<br>カメラを向けるだけで顔を自動検出し、目元に黒帯（目線バー）をリアルタイム表示。顔の傾きにも追従し、そのまま撮影できます。複数人の同時検出にも対応しています。（設定画面から目線黒帯のオン/オフ切り替えも可能です）<br><br>2. 4種類のニューステロップパターン<br>撮影した写真に、テレビ番組さながらのテロップをリアルタイムで合成できます。<br>・速報ニュース：王道の赤見出し＋白背景テロップ<br>・ワイドショー：ライブ感あふれる濃紺×黄色見出し<br>・緊急特番：インパクト抜群の黒×ゴールド枠デザイン<br>・密着24時：「確保」縦バッジ付きのドキュメント風デザイン<br><br>3. 100パターンのランダム入力＆個別ガチャ<br>「名前」「年齢」「職業・肩書」「犯行内容」は自由に入力できるほか、サイコロボタンで一括または項目ごとにランダム生成が可能！日常のあるあるネタを中心とした100パターンのユニークな犯行内容を搭載しています。<br><br>4. 端末保存＆SNS共有<br>作成したニュース画像は「DCIM/容疑者カメラ」フォルダへ高解像度PNGとして直接保存できるほか、SNSやチャットアプリへそのまま共有できます。<br><br>■ ご利用上の注意<br>本アプリは、友人や家族とのコミュニケーションを楽しむためのジョーク・パロディ画像作成アプリです。作成した画像を第三者の名誉毀損・誹謗中傷、または事実と誤認させる目的で公開・悪用しないようご注意ください。",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbLnPz6E_4KOgKHShCTFa06fvBQxovSprL2H_ndDY_7EzkSbNabAH_yWm4GllX6NeMS9B0gh83GNA91xmLRs4rfITvQT2A",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbwUpd-VoUczHpzSTh9mD1_mu2oOjdBo5pYVNCMvNkBWh3z2Lg6xo6oQNjnWh9C17nLj8OTUM9C5trESwesPWIdNJCQklw",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaaTydrwuoHeF4nuDTzkvNuwxYYZEnQ3MaJ9KUANf4mP7o67QuxnO-S4HhomVwu11Ma5q2M1x9iWxAbCf2u6mXCup6mQPc",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphakHfadfqCaGPiJyq9B509Se_ky2LDFFWmNsO0BXql58gSimRotPFkYp7afmJr_k8_vUXNC7cUhEMI8LXYQhmWa_yJAAy0"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=com.buunyan.eye_masking_camera&hl=ja&gl=jp",
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.eye_masking_camera&hl=ja&gl=jp"
   }
 ];
