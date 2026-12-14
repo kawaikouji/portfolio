@@ -15,18 +15,34 @@ document.addEventListener('DOMContentLoaded', () => {
   
   let currentCategory = 'all';
 
+  // Keep original index for tie-breaking when updated_at is equal
+  const indexedApps = appsData.map((app, index) => ({ app, index }));
+
+  function formatUpdatedAt(dateStr) {
+    if (!dateStr) return '';
+    return dateStr.replace(/-/g, '/');
+  }
+
   // 1. Render App Cards
   function renderApps(category = 'all') {
     appsGrid.innerHTML = '';
     
-    const filtered = category === 'all' 
-      ? appsData 
-      : appsData.filter(app => {
+    const filtered = (category === 'all' 
+      ? indexedApps 
+      : indexedApps.filter(({ app }) => {
           if (category === 'game') {
             return app.category === 'game' || app.category === 'puzzle' || app.category === 'casual';
           }
           return app.category === category;
-        });
+        }))
+      .slice()
+      .sort((a, b) => {
+        const da = a.app.updated_at || '';
+        const db = b.app.updated_at || '';
+        if (db !== da) return db.localeCompare(da);
+        return b.index - a.index;
+      })
+      .map(item => item.app);
     
     if (appCountEl) {
       appCountEl.textContent = `${filtered.length} 個のアプリを表示中`;
@@ -68,13 +84,19 @@ document.addEventListener('DOMContentLoaded', () => {
         </div>
       `;
 
+      // Updated date label
+      const updatedHtml = app.updated_at
+        ? `<span class="app-updated-at" title="最終更新日">更新: ${escapeHtml(formatUpdatedAt(app.updated_at))}</span>`
+        : '';
+
       card.innerHTML = `
         <div class="card-top">
           <img src="${app.icon}" alt="${escapeHtml(app.title)} アイコン" class="app-icon" loading="lazy">
           <div class="card-top-content">
-            <div style="display: flex; gap: 6px; align-items: center; margin-bottom: 4px;">
+            <div style="display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-bottom: 4px;">
               <span class="card-badge">${escapeHtml(app.badge || app.category_label)}</span>
               ${platformPills}
+              ${updatedHtml}
             </div>
             <h3 class="app-title">${escapeHtml(app.title)}</h3>
           </div>
@@ -175,7 +197,8 @@ document.addEventListener('DOMContentLoaded', () => {
     // Populate Modal Content
     document.getElementById('modalIcon').src = app.icon;
     document.getElementById('modalTitle').textContent = app.title;
-    document.getElementById('modalCategory').textContent = `${app.category_label} | ${app.badge || ''}`;
+    const updatedText = app.updated_at ? ` | 更新: ${formatUpdatedAt(app.updated_at)}` : '';
+    document.getElementById('modalCategory').textContent = `${app.category_label}${app.badge ? ' | ' + app.badge : ''}${updatedText}`;
     document.getElementById('modalCatchphrase').textContent = app.catchphrase;
     
     // Store Links in Modal

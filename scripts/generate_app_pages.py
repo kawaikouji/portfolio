@@ -29,6 +29,7 @@ def render_app_page(app: dict, related: list[dict]) -> str:
     og_image = screenshots[0] if screenshots else icon
     play_url = app.get('url') or app.get('play_url') or ''
     ios_url = app.get('ios_url') or ''
+    updated_at = app.get('updated_at') or ''
     canonical = f'{BASE_URL}/apps/{app_id}/'
 
     page_title = f'{title} | bu-nyan Apps'
@@ -40,7 +41,7 @@ def render_app_page(app: dict, related: list[dict]) -> str:
     x_share = f'https://twitter.com/intent/tweet?text={quote(share_text)}&url={quote(canonical)}'
     line_share = f'https://social-plugins.line.me/lineit/share?url={quote(canonical)}'
 
-    ld_json = json.dumps({
+    ld_data = {
         '@context': 'https://schema.org',
         '@type': 'SoftwareApplication',
         'name': title,
@@ -59,7 +60,10 @@ def render_app_page(app: dict, related: list[dict]) -> str:
             'price': '0',
             'priceCurrency': 'JPY',
         },
-    }, ensure_ascii=False, indent=2)
+    }
+    if updated_at:
+        ld_data['dateModified'] = updated_at
+    ld_json = json.dumps(ld_data, ensure_ascii=False, indent=2)
 
     highlights_html = '\n'.join(
         f'          <li class="highlight-item"><span class="highlight-bullet">★</span><span>{esc(h)}</span></li>'
@@ -94,6 +98,7 @@ def render_app_page(app: dict, related: list[dict]) -> str:
             </a>'''
 
     ios_pill = '<span class="platform-pill ios">iOS</span>' if ios_url else ''
+    updated_pill = f'<span class="app-updated-at">更新: {esc(updated_at.replace("-", "/"))}</span>' if updated_at else ''
 
     return f'''<!DOCTYPE html>
 <html lang="ja" data-theme="dark">
@@ -126,7 +131,7 @@ def render_app_page(app: dict, related: list[dict]) -> str:
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../css/style.css?v=8">
+  <link rel="stylesheet" href="../../css/style.css?v=10">
   <link rel="icon" type="image/png" href="{esc(icon)}">
 </head>
 <body>
@@ -149,6 +154,7 @@ def render_app_page(app: dict, related: list[dict]) -> str:
             <span class="card-badge">{esc(badge or category_label)}</span>
             <span class="platform-pill android">Android</span>
             {ios_pill}
+            {updated_pill}
           </div>
           <h1 class="app-detail-title">{esc(title)}</h1>
           <p class="app-detail-catchphrase">{esc(catchphrase)}</p>

@@ -32,7 +32,8 @@ window.APPS_DATA = [
     ],
     "badge": "人気No.1",
     "url": "https://play.google.com/store/apps/details?id=com.buunyan.road_station&hl=ja",
-    "ios_url": "https://apps.apple.com/jp/app/%E9%81%93%E3%81%AE%E9%A7%85%E3%83%8A%E3%83%93-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E6%97%85%E3%82%92%E3%82%82%E3%81%A3%E3%81%A8%E6%A5%BD%E3%81%97%E3%81%8F/id6648780363"
+    "ios_url": "https://apps.apple.com/jp/app/%E9%81%93%E3%81%AE%E9%A7%85%E3%83%8A%E3%83%93-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E6%97%85%E3%82%92%E3%82%82%E3%81%A3%E3%81%A8%E6%A5%BD%E3%81%97%E3%81%8F/id6648780363",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "com.buunyan.dam_navi",
@@ -66,7 +67,8 @@ window.APPS_DATA = [
       "現在地からのルート案内や訪問写真・メモの記録に対応"
     ],
     "badge": "100+ DL",
-    "url": "https://play.google.com/store/apps/details?id=com.buunyan.dam_navi&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.dam_navi&hl=ja",
+    "updated_at": "2026-12-12"
   },
   {
     "id": "com.buunyan.ichinomiya",
@@ -101,7 +103,8 @@ window.APPS_DATA = [
     ],
     "badge": "巡拝必携",
     "url": "https://play.google.com/store/apps/details?id=com.buunyan.ichinomiya&hl=ja",
-    "ios_url": "https://apps.apple.com/jp/app/%E5%85%A8%E5%9B%BD%E4%B8%80%E5%AE%AE%E3%83%8A%E3%83%93/id6804285297"
+    "ios_url": "https://apps.apple.com/jp/app/%E5%85%A8%E5%9B%BD%E4%B8%80%E5%AE%AE%E3%83%8A%E3%83%93/id6804285297",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "com.buunyan.water100",
@@ -135,7 +138,8 @@ window.APPS_DATA = [
       "名水の特徴や保全活動などの詳細情報を手軽にチェック"
     ],
     "badge": "名水めぐり",
-    "url": "https://play.google.com/store/apps/details?id=com.buunyan.water100&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.water100&hl=ja",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "com.buunyan.art_mosaic_quiz_game",
@@ -169,7 +173,8 @@ window.APPS_DATA = [
       "「国宝縛り」「時代別」など多彩なゲームモードを搭載"
     ],
     "badge": "公式連携",
-    "url": "https://play.google.com/store/apps/details?id=com.buunyan.art_mosaic_quiz_game&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.art_mosaic_quiz_game&hl=ja",
+    "updated_at": "2026-11-28"
   },
   {
     "id": "com.buunyan.doremi_voice",
@@ -203,7 +208,8 @@ window.APPS_DATA = [
       "正確な音程判定とテンポ感で音符読みが自然とスピードアップ"
     ],
     "badge": "完全広告なし",
-    "url": "https://play.google.com/store/apps/details?id=com.buunyan.doremi_voice&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.doremi_voice&hl=ja",
+    "updated_at": "2026-11-05"
   },
   {
     "id": "com.buunyan.bingo_card",
@@ -237,7 +243,8 @@ window.APPS_DATA = [
       "4種の洗練テーマ＆11ヶ国語対応でグローバルな集まりにも最適"
     ],
     "badge": "エコ＆便利",
-    "url": "https://play.google.com/store/apps/details?id=com.buunyan.bingo_card&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.bingo_card&hl=ja",
+    "updated_at": "2026-08-14"
   },
   {
     "id": "com.tool.live_camera_map",
@@ -271,7 +278,8 @@ window.APPS_DATA = [
       "ドライブ前や台風・大雪の防災情報収集に大活躍"
     ],
     "badge": "人気ドライブ",
-    "url": "https://play.google.com/store/apps/details?id=com.tool.live_camera_map&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.tool.live_camera_map&hl=ja",
+    "updated_at": "2026-12-02"
   },
   {
     "id": "com.game.syanhai",
@@ -305,7 +313,8 @@ window.APPS_DATA = [
       "目に優しい牌デザインとタップしやすい直感的なUI"
     ],
     "badge": "定番パズル",
-    "url": "https://play.google.com/store/apps/details?id=com.game.syanhai&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.game.syanhai&hl=ja",
+    "updated_at": "2026-09-23"
   },
   {
     "id": "com.game.concentration",
@@ -339,7 +348,8 @@ window.APPS_DATA = [
       "シンプルでわかりやすいルール＆オフラインでも快適プレイ"
     ],
     "badge": "オリジナル脳トレ",
-    "url": "https://play.google.com/store/apps/details?id=com.game.concentration&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.game.concentration&hl=ja",
+    "updated_at": "2026-12-10"
   },
   {
     "id": "buunyan.tool.midikeyboard",
@@ -373,7 +383,8 @@ window.APPS_DATA = [
       "再生速度変更や右手・左手のパート別練習など充実の学習機能"
     ],
     "badge": "本格MIDI",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.midikeyboard&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.midikeyboard&hl=ja",
+    "updated_at": "2026-08-16"
   },
   {
     "id": "com.buunyan.topkeep",
@@ -407,7 +418,8 @@ window.APPS_DATA = [
       "ワンタップで内容のコピーや詳細確認ができる軽快な操作感"
     ],
     "badge": "便利ツール",
-    "url": "https://play.google.com/store/apps/details?id=com.buunyan.topkeep&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.topkeep&hl=ja",
+    "updated_at": "2026-07-08"
   },
   {
     "id": "buunyan.tool.castle100",
@@ -441,7 +453,8 @@ window.APPS_DATA = [
     ],
     "badge": "名城ファン必携",
     "url": "https://play.google.com/store/apps/details?id=buunyan.tool.castle100&hl=ja",
-    "ios_url": "https://apps.apple.com/jp/app/100%E5%90%8D%E5%9F%8E%E3%83%8A%E3%83%93-%E6%97%A5%E6%9C%AC%E7%99%BE%E5%90%8D%E5%9F%8E%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E5%B8%B3/id6762124280"
+    "ios_url": "https://apps.apple.com/jp/app/100%E5%90%8D%E5%9F%8E%E3%83%8A%E3%83%93-%E6%97%A5%E6%9C%AC%E7%99%BE%E5%90%8D%E5%9F%8E%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E5%B8%B3/id6762124280",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "buunyan.tool.mountaion100",
@@ -474,7 +487,8 @@ window.APPS_DATA = [
       "現在地から近い山や全国の山岳マップをスムーズに探索"
     ],
     "badge": "登山愛好家必携",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.mountaion100&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.mountaion100&hl=ja",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "buunyan.tool.ohenro88",
@@ -507,7 +521,8 @@ window.APPS_DATA = [
       "駐車場・宿坊・周辺の立ち寄りスポット情報も充実"
     ],
     "badge": "お遍路必携",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.ohenro88&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.ohenro88&hl=ja",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "com.tool.bridge100",
@@ -540,7 +555,8 @@ window.APPS_DATA = [
       "現在地から近い名橋の検索やマップルート案内"
     ],
     "badge": "名橋めぐり",
-    "url": "https://play.google.com/store/apps/details?id=com.tool.bridge100&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.tool.bridge100&hl=ja",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "buunyan.tool.waterfall100",
@@ -573,7 +589,8 @@ window.APPS_DATA = [
       "地図上で訪問済み（緑）と未訪問（青）を直感的に判別"
     ],
     "badge": "名瀑ガイド",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.waterfall100&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.waterfall100&hl=ja",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "buunyan.tool.gotohome",
@@ -607,7 +624,8 @@ window.APPS_DATA = [
     ],
     "badge": "防災必携",
     "url": "https://play.google.com/store/apps/details?id=buunyan.tool.gotohome&hl=ja",
-    "ios_url": "https://apps.apple.com/jp/app/%E3%81%8A%E3%81%86%E3%81%A1%E3%81%AB%E5%B8%B0%E3%82%8D%E3%81%86/id6727000111"
+    "ios_url": "https://apps.apple.com/jp/app/%E3%81%8A%E3%81%86%E3%81%A1%E3%81%AB%E5%B8%B0%E3%82%8D%E3%81%86/id6727000111",
+    "updated_at": "2026-01-11"
   },
   {
     "id": "buunyan.tool.radio",
@@ -640,7 +658,8 @@ window.APPS_DATA = [
       "就寝時に自動停止できる便利なスリープタイマー付き"
     ],
     "badge": "高機能ラジオ",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.radio&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.radio&hl=ja",
+    "updated_at": "2026-08-14"
   },
   {
     "id": "buunyan.etc.hansyasinkei",
@@ -674,7 +693,8 @@ window.APPS_DATA = [
       "誰でも直感的にすぐ遊べるシンプルなワンタップ操作"
     ],
     "badge": "瞬間脳トレ",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.etc.hansyasinkei&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.etc.hansyasinkei&hl=ja",
+    "updated_at": "2015-08-01"
   },
   {
     "id": "buunyan.etc.omikuji",
@@ -707,7 +727,8 @@ window.APPS_DATA = [
       "余計な設定一切なし！アプリを開いて振るだけの快速設計"
     ],
     "badge": "毎日のおみくじ",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.etc.omikuji&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.etc.omikuji&hl=ja",
+    "updated_at": "2026-09-30"
   },
   {
     "id": "buunyan.pzl.anzan",
@@ -741,7 +762,8 @@ window.APPS_DATA = [
       "正確な解答判定とスコア記録で日々の成長を実感"
     ],
     "badge": "計算力アップ",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.anzan&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.anzan&hl=ja",
+    "updated_at": "2016-01-17"
   },
   {
     "id": "buunyan.pzl.reversi",
@@ -773,7 +795,8 @@ window.APPS_DATA = [
       "置ける場所のアシスト表示機能付きで初心者でも安心"
     ],
     "badge": "王道ボードゲーム",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.reversi&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.reversi&hl=ja",
+    "updated_at": "2026-09-10"
   },
   {
     "id": "buunyan.quiz.nationalflags",
@@ -806,7 +829,8 @@ window.APPS_DATA = [
     ],
     "badge": "地理・知育",
     "url": "https://play.google.com/store/apps/details?id=buunyan.quiz.nationalflags&hl=ja",
-    "ios_url": "https://apps.apple.com/jp/app/%E5%9B%BD%E6%97%97%E3%82%AF%E3%82%A4%E3%82%BA-%E4%BD%95%E5%95%8F%E6%AD%A3%E8%A7%A3%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%8B/id6633437585"
+    "ios_url": "https://apps.apple.com/jp/app/%E5%9B%BD%E6%97%97%E3%82%AF%E3%82%A4%E3%82%BA-%E4%BD%95%E5%95%8F%E6%AD%A3%E8%A7%A3%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%8B/id6633437585",
+    "updated_at": "2026-01-28"
   },
   {
     "id": "buunyan.sports.darts",
@@ -838,7 +862,8 @@ window.APPS_DATA = [
       "ハイスコア記録機能で自分の限界にチャレンジ"
     ],
     "badge": "爽快アクション",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.sports.darts&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.sports.darts&hl=ja",
+    "updated_at": "2026-12-12"
   },
   {
     "id": "buunyan.pzl.number",
@@ -871,7 +896,8 @@ window.APPS_DATA = [
     ],
     "badge": "新感覚パズル",
     "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.number&hl=ja",
-    "ios_url": "https://apps.apple.com/jp/app/numberset/id6642684030"
+    "ios_url": "https://apps.apple.com/jp/app/numberset/id6642684030",
+    "updated_at": "2026-07-23"
   },
   {
     "id": "buunyan.game.solitaire",
@@ -903,7 +929,8 @@ window.APPS_DATA = [
       "オフラインでも快適動作、ちょっとしたスキマ時間の息抜きに最適"
     ],
     "badge": "定番カードゲーム",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.game.solitaire&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.game.solitaire&hl=ja",
+    "updated_at": "2026-01-27"
   },
   {
     "id": "buunyan.tool.light",
@@ -937,7 +964,8 @@ window.APPS_DATA = [
       "夜間の探し物やウォーキング、停電・災害時の備えに必須の1本"
     ],
     "badge": "防災・懐中電灯",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.light&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.light&hl=ja",
+    "updated_at": "2026-03-21"
   },
   {
     "id": "buunyan.tool.calc",
@@ -971,7 +999,8 @@ window.APPS_DATA = [
       "誰でも直感的にすぐ使える王道デザイン"
     ],
     "badge": "定番電卓",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.calc&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.calc&hl=ja",
+    "updated_at": "2021-01-03"
   },
   {
     "id": "buunyan.etc.janken",
@@ -1006,7 +1035,8 @@ window.APPS_DATA = [
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.etc.janken",
     "url": "https://play.google.com/store/apps/details?id=buunyan.etc.janken",
     "badge": "ゲーム・パズル",
-    "ios_url": "https://apps.apple.com/jp/app/%E3%81%98%E3%82%83%E3%82%93%E3%81%91%E3%82%93%E3%83%9D%E3%83%B3/id6618151541"
+    "ios_url": "https://apps.apple.com/jp/app/%E3%81%98%E3%82%83%E3%82%93%E3%81%91%E3%82%93%E3%83%9D%E3%83%B3/id6618151541",
+    "updated_at": "2026-01-02"
   },
   {
     "id": "buunyan.tool.mangekyou",
@@ -1038,7 +1068,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/leJVM20lOsISave6xBBlU4k5xCAfVnIZpwKiJlOxtFIOIiBKLaPF17MRq-7Fc7UdZdK_WBulpBwNPr7O-HJSYS8"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.mangekyou&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.mangekyou&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.mangekyou&hl=ja",
+    "updated_at": "2026-11-21"
   },
   {
     "id": "postsearch.buunyan.com.postsearch",
@@ -1069,7 +1100,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=postsearch.buunyan.com.postsearch&hl=ja",
     "url": "https://play.google.com/store/apps/details?id=postsearch.buunyan.com.postsearch&hl=ja",
-    "ios_url": "https://apps.apple.com/jp/app/%E9%83%B5%E4%BE%BF%E6%A4%9C%E7%B4%A2/id6463494553"
+    "ios_url": "https://apps.apple.com/jp/app/%E9%83%B5%E4%BE%BF%E6%A4%9C%E7%B4%A2/id6463494553",
+    "updated_at": "2026-08-16"
   },
   {
     "id": "com.tool.buunyan.ejdic",
@@ -1102,7 +1134,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.tool.buunyan.ejdic&hl=ja",
     "url": "https://play.google.com/store/apps/details?id=com.tool.buunyan.ejdic&hl=ja",
-    "ios_url": "https://apps.apple.com/jp/app/%E8%8B%B1%E5%92%8C%E8%BE%9E%E5%85%B8/id6670284208"
+    "ios_url": "https://apps.apple.com/jp/app/%E8%8B%B1%E5%92%8C%E8%BE%9E%E5%85%B8/id6670284208",
+    "updated_at": "2025-09-14"
   },
   {
     "id": "buunyan.tool.chime",
@@ -1133,7 +1166,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.chime&hl=ja",
     "url": "https://play.google.com/store/apps/details?id=buunyan.tool.chime&hl=ja",
-    "ios_url": "https://apps.apple.com/jp/app/%E3%83%81%E3%83%A3%E3%82%A4%E3%83%A0-%E6%87%90%E3%81%8B%E3%81%97%E3%81%AE%E3%81%82%E3%81%AE%E9%9F%B3/id6746429529"
+    "ios_url": "https://apps.apple.com/jp/app/%E3%83%81%E3%83%A3%E3%82%A4%E3%83%A0-%E6%87%90%E3%81%8B%E3%81%97%E3%81%AE%E3%81%82%E3%81%AE%E9%9F%B3/id6746429529",
+    "updated_at": "2026-11-30"
   },
   {
     "id": "buunyan.tool.point2point",
@@ -1166,7 +1200,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.point2point&hl=ja",
     "url": "https://play.google.com/store/apps/details?id=buunyan.tool.point2point&hl=ja",
-    "ios_url": "https://apps.apple.com/jp/app/%E8%B7%9D%E9%9B%A2%E6%B8%AC%E5%AE%9A-%E9%9D%A2%E7%A9%8D%E3%82%82%E5%8F%AF/id6756536798"
+    "ios_url": "https://apps.apple.com/jp/app/%E8%B7%9D%E9%9B%A2%E6%B8%AC%E5%AE%9A-%E9%9D%A2%E7%A9%8D%E3%82%82%E5%8F%AF/id6756536798",
+    "updated_at": "2026-09-29"
   },
   {
     "id": "buunyan.tool.escapecall",
@@ -1197,7 +1232,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/F-L-vLqcgjP5tHMc4c1lEQXVYrvkq4BvA2LGtLGzgfFzdivyqWir90Ltk41uAR50eq7yv-5YWA5b1KT77kO6AlQ"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.escapecall&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.escapecall&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.escapecall&hl=ja",
+    "updated_at": "2026-11-24"
   },
   {
     "id": "buunyan.tool.colorsample",
@@ -1225,7 +1261,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/AOYzJKu0Sfo64n1kV8R06LQAsvjxTbi2ia6Vl7hH05gGRQI5-xFCeLEvyZVw0gPftP-B6J_dsD6NgHRiI4Yhpf8"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.colorsample&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.colorsample&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.colorsample&hl=ja",
+    "updated_at": "2025-08-06"
   },
   {
     "id": "buunyan.pzl.roadgame",
@@ -1257,7 +1294,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/RYeH6ev5yFYnWVknznQi7x7fCLsbNf8dMPpvi4h9qHlbyBgJQRqS3egZFR4DEDsiLYbwQr6BGPyTD73GaN5PyH4"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.pzl.roadgame&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.roadgame&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.roadgame&hl=ja",
+    "updated_at": "2026-03-21"
   },
   {
     "id": "buunyan.pzl.arrow",
@@ -1289,7 +1327,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/1ZgRD8B8iKxQp7giv3Qne14MYDO61qbXSuNE8I9WBn5d7VnVktocRI22S1ttREp7qY6On3sFvSDH1KYPtaAc"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.pzl.arrow&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.arrow&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.arrow&hl=ja",
+    "updated_at": "2016-01-17"
   },
   {
     "id": "buunyan.etc.collage",
@@ -1319,7 +1358,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/TLma0VFxwP21qNvBCwslIE0zHfxCHpgr5KoaasURbznw24ri6AYaMvGQKh8TeytPqR6Jl_qk3rSjg39PW2sm9w"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.etc.collage&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.etc.collage&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.etc.collage&hl=ja",
+    "updated_at": "2025-10-06"
   },
   {
     "id": "buunyan.pzl.samegame",
@@ -1351,7 +1391,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/wbpzok4ykM7zor9d0mtUXint1Xfyptf3EJ1yRXrshQGnTgyYazXH3q_JF7N_R9gp7_Zpi5mr0XfwKHqNWapSDnc"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.pzl.samegame&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.samegame&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.samegame&hl=ja",
+    "updated_at": "2016-01-18"
   },
   {
     "id": "com.buunyan.poker",
@@ -1382,7 +1423,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/HoAjNuZMJofAMlf1_MKAyZWaahmGdhinlNLYCV4eXULMdauSljjOtPWuDaR9fNXd4lcJJHW6O6hPDFB-helOzA"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.buunyan.poker&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=com.buunyan.poker&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.poker&hl=ja",
+    "updated_at": "2026-07-05"
   },
   {
     "id": "buunyan.tool.kanken",
@@ -1416,7 +1458,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.kanken&hl=ja",
     "url": "https://play.google.com/store/apps/details?id=buunyan.tool.kanken&hl=ja",
-    "ios_url": "https://apps.apple.com/jp/app/%E6%BC%A2%E6%A4%9C%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/id6759438236"
+    "ios_url": "https://apps.apple.com/jp/app/%E6%BC%A2%E6%A4%9C%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/id6759438236",
+    "updated_at": "2026-02-14"
   },
   {
     "id": "buunyan.etc.makejanken",
@@ -1449,7 +1492,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/Tm9MAhKg1M-tPKhPiC4oqvb7zcEbd55OH3_v4a444HexMig4VOJh6mCMlQRVH2DD1rcf4Kw_jJbFC0Cyi1-0dw"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.etc.makejanken&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.etc.makejanken&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.etc.makejanken&hl=ja",
+    "updated_at": "2025-08-05"
   },
   {
     "id": "com.pzl.sisen",
@@ -1483,7 +1527,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.pzl.sisen&hl=ja",
     "url": "https://play.google.com/store/apps/details?id=com.pzl.sisen&hl=ja",
-    "ios_url": "https://apps.apple.com/jp/app/%E3%83%91%E3%82%BA%E3%83%AB%E5%9B%9B%E5%B7%9D%E7%9C%81/id6624296162"
+    "ios_url": "https://apps.apple.com/jp/app/%E3%83%91%E3%82%BA%E3%83%AB%E5%9B%9B%E5%B7%9D%E7%9C%81/id6624296162",
+    "updated_at": "2026-01-27"
   },
   {
     "id": "buunyan.stg.janken_stg",
@@ -1514,7 +1559,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/MVDWtET2blpNsDwL3HKHtngxD5eYnsyErqD-TNKDAIbsKV-Wyt18ySnPqYRR0aXcdPwHnT7aEuSbID-L82bCUA"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.stg.janken_stg&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.stg.janken_stg&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.stg.janken_stg&hl=ja",
+    "updated_at": "2026-03-19"
   },
   {
     "id": "com.pzl.nankin",
@@ -1542,7 +1588,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/ziOc4bggcHt7d1jBaCp5skgSUHOrC82j3qMkDUdxYF2ISoXzdyo4-IxUTbKKbKIYiEyicdsgLEC0RZllxewx"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.pzl.nankin&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=com.pzl.nankin&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.pzl.nankin&hl=ja",
+    "updated_at": "2016-03-29"
   },
   {
     "id": "buunyan.tool.electric_tokyo",
@@ -1570,7 +1617,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/td6SDfxcnAoLYYYFyDbZLBI0_ftxgz4_lbHL47Wz4yBymks6yKM4V9r0pEKsFyyaklhZg9VY-MgwlLsHJzTF"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.electric_tokyo&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.electric_tokyo&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.electric_tokyo&hl=ja",
+    "updated_at": "2025-08-06"
   },
   {
     "id": "buunyan.pzl.imitationblock",
@@ -1602,7 +1650,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/hhXiL2LWas0ApODp1Y94fPrNe52u1cjkb05dtQ7MlmHEM0JX8HzTLgv4rdnTLF4T8VCiiNXt4AEaMvmb0VBTfQ"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.pzl.imitationblock&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.imitationblock&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.imitationblock&hl=ja",
+    "updated_at": "2016-03-13"
   },
   {
     "id": "com.act.pukapu",
@@ -1631,7 +1680,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/iHE6NHzRxYjyFlwV3OA8VuE6K5EzOKI2q0oPPujw7rpcBgQaIiFo2T_UsPujiwFms75Cr5EpZ1XrkQoL1vSPMA"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.act.pukapu&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=com.act.pukapu&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.act.pukapu&hl=ja",
+    "updated_at": "2016-02-11"
   },
   {
     "id": "com.game.connectlink",
@@ -1662,7 +1712,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/Im3Cq93zhrr5XmrGj8ayBG3e1tfrrYoMam3sSeJlrM_uaEKvjm5iYbOwLW23lmauuqeQu4Mj8flkCL-IKVP8FA"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.game.connectlink&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=com.game.connectlink&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.game.connectlink&hl=ja",
+    "updated_at": "2026-05-23"
   },
   {
     "id": "buunyan.tool.news",
@@ -1694,7 +1745,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/aHz4CqjRKVxxdVtADy3eH0ylNLqAzPggg1Kgws4yro1ciV4yQ_Xxf08B6OGrlC-Y-DGoEboIU_yi8fEJrwpzdA"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.news&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.news&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.news&hl=ja",
+    "updated_at": "2026-12-11"
   },
   {
     "id": "buunyan.tool.bookmanagement",
@@ -1727,7 +1779,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/MuGg_yOxxckOvBZAws93PboOpNop6KfQgVSo5ibmrHciD32inWdG-DIgIoT8UFpZ9CqJ_7P4_CFA9ekVCUKCBA"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.bookmanagement&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.bookmanagement&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.bookmanagement&hl=ja",
+    "updated_at": "2026-03-19"
   },
   {
     "id": "com.tool.geolog",
@@ -1758,7 +1811,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.tool.geolog&hl=ja",
     "url": "https://play.google.com/store/apps/details?id=com.tool.geolog&hl=ja",
-    "ios_url": "https://apps.apple.com/jp/app/geolog-photo-location/id6754577792"
+    "ios_url": "https://apps.apple.com/jp/app/geolog-photo-location/id6754577792",
+    "updated_at": "2026-10-31"
   },
   {
     "id": "buunyan.wellness.healthcare",
@@ -1789,7 +1843,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/8bw6bSQOJdA0YzShpMA5W6q9nFD3GtX87Txcrs5fLJ-XcnMWSzGHVYGpsgc7uHEW5Kgx0I1X_jZ5ad0_uJw95MY"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.wellness.healthcare&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.wellness.healthcare&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.wellness.healthcare&hl=ja",
+    "updated_at": "2026-03-19"
   },
   {
     "id": "com.buunyan.game.slotmachine",
@@ -1819,7 +1874,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/8LIThSSi6dV5WOYulltiyptpQEUpTZxMvXVK3LQcphmTuwkEH0WQfzkGj4W7UHyz1g6vY3AFf4ssRfEiB4afSt0"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.buunyan.game.slotmachine&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=com.buunyan.game.slotmachine&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.game.slotmachine&hl=ja",
+    "updated_at": "2026-03-21"
   },
   {
     "id": "com.tool.diary_shiori",
@@ -1850,7 +1906,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/o-JNcMuYiFZc1kqUC3zn101MJXmHYeFEvZzmLligeEwdjUTinQbBEitE3o4TgHGisX3qFdVufNsf3hum0WTy9g"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.tool.diary_shiori&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=com.tool.diary_shiori&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.tool.diary_shiori&hl=ja",
+    "updated_at": "2026-04-30"
   },
   {
     "id": "buunyan.tool.reverseplayback",
@@ -1882,7 +1939,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/ulsTErtBm65ukHVXn-i2WbqrURhjaHx9-rFiF2zKHSm3qjZP3CXR_eRz-C2x7xYoWuxIE-M8sgQmbsfxh5diOw"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.reverseplayback&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.reverseplayback&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.reverseplayback&hl=ja",
+    "updated_at": "2026-03-21"
   },
   {
     "id": "buunyan.tool.dic4",
@@ -1913,7 +1971,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.dic4&hl=ja",
     "url": "https://play.google.com/store/apps/details?id=buunyan.tool.dic4&hl=ja",
-    "ios_url": "https://apps.apple.com/jp/app/%E5%9B%9B%E5%AD%97%E7%86%9F%E8%AA%9E%E8%BE%9E%E5%85%B8-%E3%82%AA%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%A7%E3%82%82%E5%88%A9%E7%94%A8%E5%8F%AF%E8%83%BD/id6624305844"
+    "ios_url": "https://apps.apple.com/jp/app/%E5%9B%9B%E5%AD%97%E7%86%9F%E8%AA%9E%E8%BE%9E%E5%85%B8-%E3%82%AA%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%A7%E3%82%82%E5%88%A9%E7%94%A8%E5%8F%AF%E8%83%BD/id6624305844",
+    "updated_at": "2026-03-01"
   },
   {
     "id": "buunyan.tool.qrreader",
@@ -1944,7 +2003,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/unu6jFMmfUPdfUrR0FUAZqNecb1xZhJozbQ08sBVLRBuL2oeHqPviTs35sY6Q-GJgBPNmUgXe-HiS_-bAeUfNA"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.qrreader&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.qrreader&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.qrreader&hl=ja",
+    "updated_at": "2026-08-03"
   },
   {
     "id": "buunyan.tool.electric_kyuusyuu",
@@ -1973,7 +2033,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/LCwKIoBXcneOgoGxCzn0fRC9kqmjl0yzEkUMdG7cA0ChO25FVGagLH7YtRJ35gv4VRhKIrEDqLHsGEss3HnG"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.electric_kyuusyuu&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.electric_kyuusyuu&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.electric_kyuusyuu&hl=ja",
+    "updated_at": "2024-05-13"
   },
   {
     "id": "buunyan.tool.electric_touhoku",
@@ -2002,7 +2063,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/tyzHXs2ej0wqTGuZlDvYX8bqapCUuzB7n0ftMztLPwk6anI2a-yNmFcAiS2crQnMyCKRHiqcsKT2_GTSQYvqU6k"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.electric_touhoku&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.electric_touhoku&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.electric_touhoku&hl=ja",
+    "updated_at": "2024-05-14"
   },
   {
     "id": "com.tool.hanagoyomi",
@@ -2032,7 +2094,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/F9wdgOinYLgVxLhQqZEbtKkpIMakbt8zr0rsAw8kcwWG4lZEvYKhLBS6qYtNB9nYVfucQH_Sy_p9ys7mYr2bgmg"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.tool.hanagoyomi&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=com.tool.hanagoyomi&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.tool.hanagoyomi&hl=ja",
+    "updated_at": "2026-05-09"
   },
   {
     "id": "com.tool.roukette_watch.roulette_watch",
@@ -2064,7 +2127,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/kpBVsF98hMbMe3mjcyojXgEismbCXtnoAlAXnrW0n2fMFnyrf9GiBOovNqHsu1n29hxvqBujs1RwXr97vprGhw"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.tool.roukette_watch.roulette_watch&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=com.tool.roukette_watch.roulette_watch&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=com.tool.roukette_watch.roulette_watch&hl=ja",
+    "updated_at": "2024-11-02"
   },
   {
     "id": "buunyan.pzl.jirai",
@@ -2097,7 +2161,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/eASYmdTpiYpgN1gTsZ5kdY4L7IovAw2YdjECtihS8_5M1A778jh0uhNNX2Ken74g4Qr0RNeW4OAtuUDnsLCxMA"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.pzl.jirai&hl=ja",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.jirai&hl=ja"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.jirai&hl=ja",
+    "updated_at": "2021-01-24"
   },
   {
     "id": "com.buunyan.camera_barcode",
@@ -2127,7 +2192,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.buunyan.camera_barcode",
     "url": "https://play.google.com/store/apps/details?id=com.buunyan.camera_barcode",
-    "ios_url": "https://apps.apple.com/jp/app/%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%82%B5%E3%83%BC%E3%83%81/id6624300548"
+    "ios_url": "https://apps.apple.com/jp/app/%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%82%B5%E3%83%BC%E3%83%81/id6624300548",
+    "updated_at": "2025-06-18"
   },
   {
     "id": "com.tool.fieldlink",
@@ -2160,7 +2226,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.tool.fieldlink",
     "url": "https://play.google.com/store/apps/details?id=com.tool.fieldlink",
-    "ios_url": "https://apps.apple.com/jp/app/fieldlink-remote-camera/id6758203282"
+    "ios_url": "https://apps.apple.com/jp/app/fieldlink-remote-camera/id6758203282",
+    "updated_at": "2026-01-10"
   },
   {
     "id": "buunyan.pzl.swapblock",
@@ -2190,7 +2257,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/KnMdcVPY17j_vNUeaujt6togpg3yhS1pEpSYFl0xh73wbsKkWiQLr9ia4DE0TVfe6zESdEZ3erGVlLaS-Sh37bo"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.pzl.swapblock",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.swapblock"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.swapblock",
+    "updated_at": "2025-10-26"
   },
   {
     "id": "buunyan.tool.barcodecompare",
@@ -2219,7 +2287,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/ewEjq-wwJhz1UKmg7X6uH4Onq7kWC6K2GpcKF4iATcVI0BUeiVkkZKuxkaAtUNmBsZIiFNCtDpxcjO3WE-PNSA"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.barcodecompare",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.barcodecompare"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.barcodecompare",
+    "updated_at": "2025-05-14"
   },
   {
     "id": "buunyan.game.jelly",
@@ -2250,7 +2319,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.jelly",
     "url": "https://play.google.com/store/apps/details?id=buunyan.game.jelly",
-    "ios_url": "https://apps.apple.com/jp/app/%E3%81%8F%E3%81%A3%E3%81%A4%E3%81%91%E3%82%BC%E3%83%AA%E3%83%BC/id6755774165"
+    "ios_url": "https://apps.apple.com/jp/app/%E3%81%8F%E3%81%A3%E3%81%A4%E3%81%91%E3%82%BC%E3%83%AA%E3%83%BC/id6755774165",
+    "updated_at": "2026-10-20"
   },
   {
     "id": "buunyan.game.jigsawpuzzle",
@@ -2282,7 +2352,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.jigsawpuzzle",
     "url": "https://play.google.com/store/apps/details?id=buunyan.game.jigsawpuzzle",
-    "ios_url": "https://apps.apple.com/jp/app/%E7%84%A1%E9%99%90%E3%82%B8%E3%82%B0%E3%82%BD%E3%83%BC%E3%83%91%E3%82%BA%E3%83%AB-%E6%AF%8E%E6%97%A5%E3%83%91%E3%82%BA%E3%83%AB/id6758592356"
+    "ios_url": "https://apps.apple.com/jp/app/%E7%84%A1%E9%99%90%E3%82%B8%E3%82%B0%E3%82%BD%E3%83%BC%E3%83%91%E3%82%BA%E3%83%AB-%E6%AF%8E%E6%97%A5%E3%83%91%E3%82%BA%E3%83%AB/id6758592356",
+    "updated_at": "2026-12-12"
   },
   {
     "id": "buunyan.pzl.touchnumber",
@@ -2312,7 +2383,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/z-IvFGeZBCPrXXcihhP0WnWcGSq-iRYiqUbYH2aZfEBZEpr5DXKXqK-n4-yayixCBOV0UPsNdDUXnZqy9PB0"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.pzl.touchnumber",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.touchnumber"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.touchnumber",
+    "updated_at": "2025-07-15"
   },
   {
     "id": "constitution.tool.buunyan.constitution",
@@ -2341,7 +2413,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/QRwxaDhI4UEpGzgxtI8CTiT6FyptUasY_EtzHyzRcGfLvA-ZIo9nujVbP4CDmxHTMrBtONGoZ8JSwJ5SMjHSBw"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=constitution.tool.buunyan.constitution",
-    "url": "https://play.google.com/store/apps/details?id=constitution.tool.buunyan.constitution"
+    "url": "https://play.google.com/store/apps/details?id=constitution.tool.buunyan.constitution",
+    "updated_at": "2021-10-01"
   },
   {
     "id": "buunyan.pzl.game2048",
@@ -2371,7 +2444,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/BhxUwxCEBzdiIGRiVarp0-8lCzU4xwVp-JG0Qo2GEqeP2RiFza_dE50W9NAun68drKFl7FaSwn8DWOYu2l-V"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.pzl.game2048",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.game2048"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.game2048",
+    "updated_at": "2025-07-13"
   },
   {
     "id": "buunyan.tool.mirrorphoto",
@@ -2401,7 +2475,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/v8u85pF6ImXi1ThyWjhLl0feLLUwQXk3QbWGxxDPJ0UDn-YLIxzQ6SJGK-5wtZU6GioNcTV_ApGXg5i_EzF2-WA"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.mirrorphoto",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.mirrorphoto"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.mirrorphoto",
+    "updated_at": "2025-05-16"
   },
   {
     "id": "buunyan.pzl.lightsout",
@@ -2431,7 +2506,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/i47f2xTCDEFVJrM2Mk2MPgopbckbHt3IfBe1zgjTbtUSXCuRljObdOnIePR9IvH1iV9e1FGo0w2Q1FdlNL6r"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.pzl.lightsout",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.lightsout"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.lightsout",
+    "updated_at": "2019-07-12"
   },
   {
     "id": "buunyan.stg.wareuchu",
@@ -2461,7 +2537,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/T40EGyD_fujm1t774dXiTAX8bpB8T8XyCAIS_cqMz8PZDVQt9hGmgrLHW7NrcTNjX-MlukR1TIMSRhOZkn-H"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.stg.wareuchu",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.stg.wareuchu"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.stg.wareuchu",
+    "updated_at": "2025-08-21"
   },
   {
     "id": "buunyan.pzl.nyanpara_pzl15",
@@ -2492,7 +2569,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/SDeMRyxs-lVrB4jQTXTAXSV6NludPyTCnR7I_Fi8enxygCl1bvKkDHJhFSmN3OiXCW_bLVPR_Wq8LNxU1klXiQ"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.pzl.nyanpara_pzl15",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.nyanpara_pzl15"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.nyanpara_pzl15",
+    "updated_at": "2015-08-22"
   },
   {
     "id": "buunyan.pzl.suudoku100_1",
@@ -2521,7 +2599,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/Pvq7dRJjvkkFMJfbS6CLVHqzrUv0-6wUTjMFyDN_2d4q2JV-zGbyjyxMWdYjN4XXcXW4n9uDwVSy2oDreEVE7ms"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.pzl.suudoku100_1",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.suudoku100_1"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.suudoku100_1",
+    "updated_at": "1970-01-01"
   },
   {
     "id": "buunyan.pzl.Inequality",
@@ -2551,7 +2630,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/ZrmWon_uHAHfM1dRTWIOgn2oramnqBlxW2N68YjUw9RkSM9g8-cLNXPFMVqNOIA81fQmNj0ix7bw5zgT1U15Ng"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.pzl.Inequality",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.Inequality"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.Inequality",
+    "updated_at": "2016-01-18"
   },
   {
     "id": "buunyan.tool.amazondownprice",
@@ -2581,7 +2661,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/MCR9amTVkTmoJ0y5bnvkHeXS8E3cq90GcaW1GG3Q2qWRbML5qt5Zbw6L0hEGaHYhEqTwWSZN91YieqfNK5BhNQ"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.amazondownprice",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.amazondownprice"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.amazondownprice",
+    "updated_at": "2025-08-06"
   },
   {
     "id": "buunyan.pzl.xmas_swap",
@@ -2611,7 +2692,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/AjoZOx8zaQB8I2gaT99_FJX4Z1ciSAYVGBaQwjNCGdPdkkLOZ8W0QneXoJ24XKUJxUbZj-eAlpZyjo__lzG5"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.pzl.xmas_swap",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.xmas_swap"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.xmas_swap",
+    "updated_at": "2015-12-05"
   },
   {
     "id": "com.sample.bleadvertise",
@@ -2640,7 +2722,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/fvZBKB_ehxKd4IzEY8HLEIgT1KkZewDbcKm0RwLeH59uDXlCv6lh_BWL9Uzte_JnlZSsnjVXxrHnKhFYpabt"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.sample.bleadvertise",
-    "url": "https://play.google.com/store/apps/details?id=com.sample.bleadvertise"
+    "url": "https://play.google.com/store/apps/details?id=com.sample.bleadvertise",
+    "updated_at": "2019-07-04"
   },
   {
     "id": "buunyan.tool.yesnobtn",
@@ -2669,7 +2752,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/Gll99Tt16IFqEjcLiZcMzYra5iojysxqo5dCL5dlGjnsfkvtd1rqhOuEpfwyGhFBelYQOhhtOmmpon0uYHyoXdU"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.yesnobtn",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.yesnobtn"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.yesnobtn",
+    "updated_at": "2018-07-22"
   },
   {
     "id": "com.game.pixelpeel",
@@ -2699,7 +2783,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/4HD8YMmq3IkewoBlcVNFu3G73WLMHGrO-M4F5gsjADQuyybGM2hrqnbXl8oZ7lYFhH_dYbdH22ppkFqYMXY9"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.game.pixelpeel",
-    "url": "https://play.google.com/store/apps/details?id=com.game.pixelpeel"
+    "url": "https://play.google.com/store/apps/details?id=com.game.pixelpeel",
+    "updated_at": "2026-12-09"
   },
   {
     "id": "buunyan.etc.janken_y",
@@ -2730,7 +2815,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/pB9hyIzweJlEZLkUunpkOign0fTE6RnaZLeSwkFPtbymN5-tbTkXexGh77Lr0hk7enPgwSYmCqHfuxq3DtkTLHQ"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.etc.janken_y",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.etc.janken_y"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.etc.janken_y",
+    "updated_at": "1970-01-01"
   },
   {
     "id": "buunyan.tool.countdownwidget",
@@ -2761,7 +2847,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/9yfYltCS-qfqsk-ifcCoZtY5xNEb2lsDSiy66rf-SZjo_6rto7zJngiqXAmnM7khtFMtTmg0plLY_fYg4hr6"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.countdownwidget",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.countdownwidget"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.countdownwidget",
+    "updated_at": "2026-12-10"
   },
   {
     "id": "buunyan.game.stgx",
@@ -2791,7 +2878,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/ix5O7qNUpNe1Z2p0cFEX7YVn-ojCspHrQ9toizpBldX9obgJObWRFF-WtfKCnEE_hTbhuQ7CfT507D5ze_ZBjPg"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.stgx",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.game.stgx"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.game.stgx",
+    "updated_at": "2026-02-04"
   },
   {
     "id": "buunyan.pzl.kurukuru_y",
@@ -2819,7 +2907,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/ty5AycPKhP5wvRz14QTtDWJQTefYkjb-_IbspQVbHfGCHEhXMqBbMMy5DHGNB3VKXUzak_5MlcZClEq_gYFtbg"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.pzl.kurukuru_y",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.kurukuru_y"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.kurukuru_y",
+    "updated_at": "2015-08-23"
   },
   {
     "id": "buunyan.game.blockline",
@@ -2849,7 +2938,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/Hffclimt_ees3d1kP_FGMnuABD-2vm6WPZLHShetj0dGmarrFUPoauCZStavBJj39V3GXPhY71GJ_J4LkCfSy2s"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.blockline",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.game.blockline"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.game.blockline",
+    "updated_at": "2026-12-02"
   },
   {
     "id": "buunyan.game.jquantsquiz",
@@ -2879,7 +2969,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/Hf71FkJu5vgowvvTWaofYmyf3Ktbsu1LC9Ky08l0l7TbA6M7JjqP_TFchdqBVC53rWXiXvUaEgtwAtDTIRIsFwg"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.jquantsquiz",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.game.jquantsquiz"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.game.jquantsquiz",
+    "updated_at": "2026-01-05"
   },
   {
     "id": "buunyan.game.shakeshake",
@@ -2909,7 +3000,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/oP8bsAjx5soPz6e3T8AOvG4ONS-IHTjK4tlIlzqkTJNnb_wfB0XnWcb_nurLbPlDTlNuJPzbRojmHEP2_1iv"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.shakeshake",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.game.shakeshake"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.game.shakeshake",
+    "updated_at": "2026-02-01"
   },
   {
     "id": "buunyan.tool.voicetoken",
@@ -2940,7 +3032,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.voicetoken",
     "url": "https://play.google.com/store/apps/details?id=buunyan.tool.voicetoken",
-    "ios_url": "https://apps.apple.com/jp/app/voice-token/id6757943770"
+    "ios_url": "https://apps.apple.com/jp/app/voice-token/id6757943770",
+    "updated_at": "2026-01-28"
   },
   {
     "id": "buunyan.tool.aifacemorpher",
@@ -2971,7 +3064,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.aifacemorpher",
     "url": "https://play.google.com/store/apps/details?id=buunyan.tool.aifacemorpher",
-    "ios_url": "https://apps.apple.com/jp/app/ai-face-morpher/id6757918621"
+    "ios_url": "https://apps.apple.com/jp/app/ai-face-morpher/id6757918621",
+    "updated_at": "2026-10-17"
   },
   {
     "id": "buunyan.tool.pricecompare",
@@ -3002,7 +3096,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.pricecompare",
     "url": "https://play.google.com/store/apps/details?id=buunyan.tool.pricecompare",
-    "ios_url": "https://apps.apple.com/jp/app/which-price/id6804093168"
+    "ios_url": "https://apps.apple.com/jp/app/which-price/id6804093168",
+    "updated_at": "2026-04-26"
   },
   {
     "id": "com.game.honeycomb_road",
@@ -3037,7 +3132,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/IzwNo5GnHin5XhlUTwuW0yUPElVWrSW8FYEioGap8Dss_wkTzFeMfJmI5Nf4xQdrNXhZtxJ0x9p6epgHy1CdkQ"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.game.honeycomb_road",
-    "url": "https://play.google.com/store/apps/details?id=com.game.honeycomb_road"
+    "url": "https://play.google.com/store/apps/details?id=com.game.honeycomb_road",
+    "updated_at": "2026-10-24"
   },
   {
     "id": "com.buunyan.simple_memo",
@@ -3072,7 +3168,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/cmfGRqHoT4_7ZF_lO9FzF_e5T5SPY6Wx_mRGeHxp8yLc4JF6vmC0L5yMhwSifBn3M0Vy8B6gT-ol-uMiCI9Qtw"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.buunyan.simple_memo",
-    "url": "https://play.google.com/store/apps/details?id=com.buunyan.simple_memo"
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.simple_memo",
+    "updated_at": "2026-11-06"
   },
   {
     "id": "buunyan.game.ninjaclimber",
@@ -3103,7 +3200,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/nvE2_eMTyoGBji_k75qLLM9m5oJE2GH1fRio4sVOm0PrjtcgCtH1eLd3f56NAp5uznsaawlY0A2W9sSXgoPXlLc"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.ninjaclimber&hl=ja&gl=jp",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.game.ninjaclimber&hl=ja&gl=jp"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.game.ninjaclimber&hl=ja&gl=jp",
+    "updated_at": "2026-11-24"
   },
   {
     "id": "com.game.kabegeri_jump",
@@ -3136,7 +3234,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/hGmFBhY1Rf3J_o0zUe2zfh22qPeZ7zRzkPCLfRKrLcpyrulEjf2Uq0UZnfeg8gMYFHHbI1hR90axYo6CcrY9bw"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.game.kabegeri_jump&hl=ja&gl=jp",
-    "url": "https://play.google.com/store/apps/details?id=com.game.kabegeri_jump&hl=ja&gl=jp"
+    "url": "https://play.google.com/store/apps/details?id=com.game.kabegeri_jump&hl=ja&gl=jp",
+    "updated_at": "2026-11-13"
   },
   {
     "id": "com.tool.receipt_camera",
@@ -3167,7 +3266,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/ds2zc6aEuFv5sZj617qZVRFopZ3-uaFWXmRQZnVYF5yvFwe5EJLA9xOEMrv2wToKJbZdHD_tKsoUyNk9SYGTmg"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.tool.receipt_camera&hl=ja&gl=jp",
-    "url": "https://play.google.com/store/apps/details?id=com.tool.receipt_camera&hl=ja&gl=jp"
+    "url": "https://play.google.com/store/apps/details?id=com.tool.receipt_camera&hl=ja&gl=jp",
+    "updated_at": "2026-06-03"
   },
   {
     "id": "com.tradememo.app",
@@ -3199,7 +3299,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/oHq5SAv3rkFq14ooe3mZmZkWiakoVYtKd2JfeJZMysJjHL2VP5voMpsedyt7mBX3Qxs7AVVOHavm-WYfTlH1Ag"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.tradememo.app&hl=ja&gl=jp",
-    "url": "https://play.google.com/store/apps/details?id=com.tradememo.app&hl=ja&gl=jp"
+    "url": "https://play.google.com/store/apps/details?id=com.tradememo.app&hl=ja&gl=jp",
+    "updated_at": "2026-11-09"
   },
   {
     "id": "tool.clipimg.rembg",
@@ -3233,7 +3334,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/SsGtBdeCzn2aScTtE2WEEyxyTYgzDsyOCDvaNYfarE29KW1BiHI7Vrib2ya1npRCIHFDqbM7xKZxDwiIwRzhGA"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=tool.clipimg.rembg&hl=ja&gl=jp",
-    "url": "https://play.google.com/store/apps/details?id=tool.clipimg.rembg&hl=ja&gl=jp"
+    "url": "https://play.google.com/store/apps/details?id=tool.clipimg.rembg&hl=ja&gl=jp",
+    "updated_at": "2026-03-20"
   },
   {
     "id": "com.game.ageofdiscovery",
@@ -3269,7 +3371,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.game.ageofdiscovery&hl=ja&gl=jp",
     "url": "https://play.google.com/store/apps/details?id=com.game.ageofdiscovery&hl=ja&gl=jp",
-    "ios_url": "https://apps.apple.com/us/app/age-of-discovery-sea-rpg/id6837615145"
+    "ios_url": "https://apps.apple.com/us/app/age-of-discovery-sea-rpg/id6837615145",
+    "updated_at": "2026-11-25"
   },
   {
     "id": "com.buunyan.kofunnavi",
@@ -3304,7 +3407,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/pcsb/AEecphapRSiEvkiGTos1F3OKHCiH5-_76rQ5FQDNIo6ttPBjpptHfos4l8qSfjTmFaqW4Ob7CfCeLs5i6mhPwivEDU82e51G4b2g"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.buunyan.kofunnavi&hl=ja&gl=jp",
-    "url": "https://play.google.com/store/apps/details?id=com.buunyan.kofunnavi&hl=ja&gl=jp"
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.kofunnavi&hl=ja&gl=jp",
+    "updated_at": "2026-11-28"
   },
   {
     "id": "buunyan.game.amibugyou",
@@ -3335,7 +3439,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/pcsb/AEecpha3tIDEaQ_SUyzt-SgU4kM-4FXNqGsujxe_wgM0Uaw85nfztUwA7S-5DnIGdKpvQqqtQP12hYm5EEcABrHhpouP62Y2iD0"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.amibugyou&hl=ja&gl=jp",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.game.amibugyou&hl=ja&gl=jp"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.game.amibugyou&hl=ja&gl=jp",
+    "updated_at": "2026-11-29"
   },
   {
     "id": "buunyan.game.pinball",
@@ -3366,7 +3471,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/pcsb/AEecphZQ0PTdZnYVDhi0dBUYfgeM8k1XLXGUaj8SLlfUrfnh3XbuAyulO6ef-xy5J2VDZGJt4tKPQW0j6cq1Sx4Qbhwgxwb1-ebU"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.pinball&hl=ja&gl=jp",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.game.pinball&hl=ja&gl=jp"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.game.pinball&hl=ja&gl=jp",
+    "updated_at": "2026-12-03"
   },
   {
     "id": "buunyan.game.racinggame",
@@ -3398,7 +3504,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/pcsb/AEecphZbiGohLJ942UnFON4-1ZWqkdN_66uoJbVzCkFh_yWqMxPe660zAaZtQuokxRFJv7Zc6UhDXKhLgX2dM4l3JAC4GPyW9zM"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.racinggame&hl=ja&gl=jp",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.game.racinggame&hl=ja&gl=jp"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.game.racinggame&hl=ja&gl=jp",
+    "updated_at": "2026-12-04"
   },
   {
     "id": "buunyan.game.spinlabyrinth",
@@ -3429,7 +3536,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/pcsb/AEecphY82-7C50hFc96s-rDUqK2KRTBDL0vn8B6p7wnUdqoznN6uRSb8ietuqj7-D2oFNjTbkDpYepom2s-OgGX08uYvkL3pHk0"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.spinlabyrinth&hl=ja&gl=jp",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.game.spinlabyrinth&hl=ja&gl=jp"
+    "url": "https://play.google.com/store/apps/details?id=buunyan.game.spinlabyrinth&hl=ja&gl=jp",
+    "updated_at": "2026-12-06"
   },
   {
     "id": "com.buunyan.eye_masking_camera",
@@ -3460,7 +3568,8 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/pcsb/AEecphakHfadfqCaGPiJyq9B509Se_ky2LDFFWmNsO0BXql58gSimRotPFkYp7afmJr_k8_vUXNC7cUhEMI8LXYQhmWa_yJAAy0"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.buunyan.eye_masking_camera&hl=ja&gl=jp",
-    "url": "https://play.google.com/store/apps/details?id=com.buunyan.eye_masking_camera&hl=ja&gl=jp"
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.eye_masking_camera&hl=ja&gl=jp",
+    "updated_at": "2026-12-06"
   },
   {
     "id": "com.tool.patapataclock",
@@ -3490,6 +3599,7 @@ window.APPS_DATA = [
       "https://play-lh.googleusercontent.com/pcsb/AEecphYCmFboDU79mJRrcFYC6IxnQsGdlFvsEFb1iT7baqyrzs733frIOLyETUGRcklAIihnV139KcZo_ayzNB6alpstNX838iE"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.tool.patapataclock&hl=ja&gl=jp",
-    "url": "https://play.google.com/store/apps/details?id=com.tool.patapataclock&hl=ja&gl=jp"
+    "url": "https://play.google.com/store/apps/details?id=com.tool.patapataclock&hl=ja&gl=jp",
+    "updated_at": "2026-12-07"
   }
 ];
