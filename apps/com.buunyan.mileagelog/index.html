@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>燃費ログ - 燃費・給油・整備・車代管理 | bu-nyan Apps</title>
+  <meta name="description" content="給油記録から燃費(km/L)を自動計算。駐車場代や車検・整備費もまとめて月別・年間の車代をグラフで可視化！">
+  <link rel="canonical" href="https://kawaikouji.github.io/portfolio/apps/com.buunyan.mileagelog/">
+
+  <!-- Open Graph / SNS Share -->
+  <meta property="og:title" content="燃費ログ - 燃費・給油・整備・車代管理 | bu-nyan Apps">
+  <meta property="og:description" content="給油記録から燃費(km/L)を自動計算。駐車場代や車検・整備費もまとめて月別・年間の車代をグラフで可視化！">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="bu-nyan Apps">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://kawaikouji.github.io/portfolio/apps/com.buunyan.mileagelog/">
+  <meta property="og:image" content="https://play-lh.googleusercontent.com/pcsb/AEecphZ7Z1JK9iQCX5N2k7-iNX8yTXEdEVtpsUS6Y3hlsq-R5LXQjAvPa44sgXWqeKJ0e4v-LqxgdK-u4RBy4VZ5Gw6JZ-61UEGD">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="燃費ログ - 燃費・給油・整備・車代管理 | bu-nyan Apps">
+  <meta name="twitter:description" content="給油記録から燃費(km/L)を自動計算。駐車場代や車検・整備費もまとめて月別・年間の車代をグラフで可視化！">
+  <meta name="twitter:image" content="https://play-lh.googleusercontent.com/pcsb/AEecphZ7Z1JK9iQCX5N2k7-iNX8yTXEdEVtpsUS6Y3hlsq-R5LXQjAvPa44sgXWqeKJ0e4v-LqxgdK-u4RBy4VZ5Gw6JZ-61UEGD">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "燃費ログ - 燃費・給油・整備・車代管理",
+  "description": "給油記録から燃費(km/L)を自動計算。駐車場代や車検・整備費もまとめて月別・年間の車代をグラフで可視化！",
+  "operatingSystem": "Android",
+  "applicationCategory": "便利ツール・日課",
+  "url": "https://kawaikouji.github.io/portfolio/apps/com.buunyan.mileagelog/",
+  "image": "https://play-lh.googleusercontent.com/pcsb/AEecphZ_bj8ooWEiWt1cwuVPpQMLe4cnY35AMuEUKx3AkkFB5JLebeJLBBUjLxWNdyLVlVWnP3Z5dQIjkaa49Hy8ShP5JyVwqEs",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.buunyan.mileagelog&hl=ja&gl=jp",
+  "author": {
+    "@type": "Person",
+    "name": "川合孝次 (bu-nyan)"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  },
+  "dateModified": "2026-12-08"
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css?v=10">
+  <link rel="icon" type="image/png" href="https://play-lh.googleusercontent.com/pcsb/AEecphZ_bj8ooWEiWt1cwuVPpQMLe4cnY35AMuEUKx3AkkFB5JLebeJLBBUjLxWNdyLVlVWnP3Z5dQIjkaa49Hy8ShP5JyVwqEs">
+</head>
+<body>
+  <nav class="app-page-nav">
+    <div class="container app-page-nav-inner">
+      <a href="../../" class="btn-back-home">← アプリ一覧へ戻る</a>
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScV5E5QGL61s8zZIvySKyfEcLAcTuBazLTQgSUdK3nuDfld-w/viewform?usp=dialog" target="_blank" rel="noopener noreferrer" class="btn-header-contact">お仕事の依頼はこちら</a>
+        <a href="https://forms.gle/MFsZmNkRYdaiN6ff9" target="_blank" rel="noopener noreferrer" class="btn-header-inquiry">お問い合わせ</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container app-detail-main">
+    <article class="app-detail-card">
+      <div class="app-detail-hero">
+        <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZ_bj8ooWEiWt1cwuVPpQMLe4cnY35AMuEUKx3AkkFB5JLebeJLBBUjLxWNdyLVlVWnP3Z5dQIjkaa49Hy8ShP5JyVwqEs" alt="燃費ログ - 燃費・給油・整備・車代管理 アイコン" class="app-detail-icon">
+        <div style="flex:1;min-width:240px;">
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <span class="card-badge">NEW</span>
+            <span class="platform-pill android">Android</span>
+            
+            <span class="app-updated-at">更新: 2026/12/08</span>
+          </div>
+          <h1 class="app-detail-title">燃費ログ - 燃費・給油・整備・車代管理</h1>
+          <p class="app-detail-catchphrase">給油記録から燃費(km/L)を自動計算。駐車場代や車検・整備費もまとめて月別・年間の車代をグラフで可視化！</p>
+          <div class="app-tags">
+          <span class="tag-pill">#燃費</span>
+          <span class="tag-pill">#車管理</span>
+          <span class="tag-pill">#家計簿</span>
+          <span class="tag-pill">#bu-nyan</span>
+          </div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;">
+            <a href="https://play.google.com/store/apps/details?id=com.buunyan.mileagelog&amp;hl=ja&amp;gl=jp" target="_blank" rel="noopener noreferrer" class="btn-play-store" style="padding: 12px 24px; font-size: 0.95rem;">
+              Google Play で入手
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-share-bar">
+        <span class="modal-share-label">このアプリをシェア:</span>
+        <a href="https://twitter.com/intent/tweet?text=%E7%87%83%E8%B2%BB%E3%83%AD%E3%82%B0%20-%20%E7%87%83%E8%B2%BB%E3%83%BB%E7%B5%A6%E6%B2%B9%E3%83%BB%E6%95%B4%E5%82%99%E3%83%BB%E8%BB%8A%E4%BB%A3%E7%AE%A1%E7%90%86%20-%20%E7%B5%A6%E6%B2%B9%E8%A8%98%E9%8C%B2%E3%81%8B%E3%82%89%E7%87%83%E8%B2%BB%28km/L%29%E3%82%92%E8%87%AA%E5%8B%95%E8%A8%88%E7%AE%97%E3%80%82%E9%A7%90%E8%BB%8A%E5%A0%B4%E4%BB%A3%E3%82%84%E8%BB%8A%E6%A4%9C%E3%83%BB%E6%95%B4%E5%82%99%E8%B2%BB%E3%82%82%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%9C%88%E5%88%A5%E3%83%BB%E5%B9%B4%E9%96%93%E3%81%AE%E8%BB%8A%E4%BB%A3%E3%82%92%E3%82%B0%E3%83%A9%E3%83%95%E3%81%A7%E5%8F%AF%E8%A6%96%E5%8C%96%EF%BC%81&amp;url=https%3A//kawaikouji.github.io/portfolio/apps/com.buunyan.mileagelog/" target="_blank" rel="noopener noreferrer" class="btn-share btn-share-x">𝕏 でシェア</a>
+        <a href="https://social-plugins.line.me/lineit/share?url=https%3A//kawaikouji.github.io/portfolio/apps/com.buunyan.mileagelog/" target="_blank" rel="noopener noreferrer" class="btn-share btn-share-line">LINE で送る</a>
+        <button type="button" class="btn-share btn-share-copy" onclick="navigator.clipboard&&navigator.clipboard.writeText('https://kawaikouji.github.io/portfolio/apps/com.buunyan.mileagelog/').then(()=>{this.textContent='コピーしました！';setTimeout(()=>{this.textContent='URLをコピー';},1800);})">URLをコピー</button>
+      </div>
+
+      <section class="app-detail-section">
+        <h2>主な特徴</h2>
+        <ul class="app-highlights">
+          <li class="highlight-item"><span class="highlight-bullet">★</span><span>給油記録から実燃費（km/L）と1kmあたり燃料コストを自動計算（部分給油・逆算対応）</span></li>
+          <li class="highlight-item"><span class="highlight-bullet">★</span><span>駐車場代・車検・整備費・保険などをカテゴリ別記録し、月別・年間の車代をグラフで可視化</span></li>
+          <li class="highlight-item"><span class="highlight-bullet">★</span><span>車検・オイル交換のリマインダー、複数車両管理、オフラインローカル保存＆CSVエクスポート対応</span></li>
+        </ul>
+      </section>
+
+      <section class="app-detail-section">
+        <h2>スクリーンショット</h2>
+        <div class="app-detail-screens">
+          <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZ7Z1JK9iQCX5N2k7-iNX8yTXEdEVtpsUS6Y3hlsq-R5LXQjAvPa44sgXWqeKJ0e4v-LqxgdK-u4RBy4VZ5Gw6JZ-61UEGD" alt="燃費ログ - 燃費・給油・整備・車代管理 スクリーンショット 1" loading="lazy">
+          <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZg7wSCyuicyd8JTwfK0VP-igo7uKHfpMvwr4WYoNG2P-dQT7RCjOfea4MOyPBcrQhdoi1OUtaeSOEtCXP4yCz2VL0w9A" alt="燃費ログ - 燃費・給油・整備・車代管理 スクリーンショット 2" loading="lazy">
+          <img src="https://play-lh.googleusercontent.com/pcsb/AEecphYf1sEkGx0unJg5PHtN65Arx92ZVvuieU_g_T0ZWtue5jXMutRNrncSRKJ3nEp0YeNeyGnWCh8QNg1yiwHAk0k7RBICYGM" alt="燃費ログ - 燃費・給油・整備・車代管理 スクリーンショット 3" loading="lazy">
+          <img src="https://play-lh.googleusercontent.com/pcsb/AEecphb_x6_g6RUSXpx3gFYrH7D9Li-Gnz4-PyHBzDsPMZtKXs2bsjLgTKzFPk4xjZEGrhua2s4M07kP4yEBGpIK2CN82H5fo_P0" alt="燃費ログ - 燃費・給油・整備・車代管理 スクリーンショット 4" loading="lazy">
+          <img src="https://play-lh.googleusercontent.com/pcsb/AEecphYjp8PCmx6dglPFm6c4n8ZEGaduI-yMA13yHXlmc5v6_S1T5hiFh7nO8JYAc1-N-cavlYKJzUUO9LUrSyRBu0sVQgPgxQ" alt="燃費ログ - 燃費・給油・整備・車代管理 スクリーンショット 5" loading="lazy">
+          <img src="https://play-lh.googleusercontent.com/pcsb/AEecphaxc15Rl3-XoJcbnRQOyttj2SslFuGcnXLXlpghlKqFXshH_a0_rbLv3CHZFXJHpeMY3NQ1kChHdF-WtfJdxF4BtuZhSKU" alt="燃費ログ - 燃費・給油・整備・車代管理 スクリーンショット 6" loading="lazy">
+        </div>
+      </section>
+
+      <section class="app-detail-section">
+        <h2>アプリ詳細</h2>
+        <div class="app-detail-description">【燃費ログ】は、毎日のガソリン給油から車検・整備・駐車場代まで、愛車にかかるすべての記録と費用をシンプルに管理できるアプリです。<br><br>■ 主な機能<br><br>1. かんたん給油記録＆燃費自動計算<br>・日付、現在の走行距離（オドメーター）、ガソリン単価、給油量を入力して保存するだけ。<br>・単価×給油量から合計金額を自動計算（レシート合計金額からの給油量逆算にも対応）。<br>・前回の満タン給油からの走行距離をもとに、燃費（km/L）と1kmあたりの燃料コストを自動算出します。<br>・途中の部分給油にも対応し、次回の満タン時に合算して正確な燃費を計算します。<br>・前回の単価・ガソリンスタンド名の自動補完や、入力中の予想燃費リアルタイム表示も搭載。<br><br>2. 整備・駐車場代・車検代の記録<br>・駐車場代（月極・コインパーキング）、車検、エンジンオイル交換、タイヤ交換、点検・修理、自動車税、任意保険・自賠責、洗車、高速道路料金、カー用品などをカテゴリ別に記録できます。<br>・よく使う月極駐車場代などはホーム画面からワンタップで今月分として複製記録が可能。<br><br>3. 月別・年間の車代レポート＆グラフ分析<br>・1〜12月の月別車代を「ガソリン代」「駐車場・固定費」「整備」「車検・税金・保険」「その他」の積み上げ棒グラフで表示。気になる月をタップすると詳細な内訳を確認できます。<br>・年間の車代合計、月平均、年間走行距離、年間平均燃費、1kmあたり総維持費を自動集計。<br>・カテゴリ別構成の円グラフや、燃費推移・ガソリン単価推移の折れ線グラフも確認できます。<br><br>4. 車検・メンテナンスのリマインダー<br>・車両の車検満了日や、オイル交換などの次回予定日・次回予定走行距離を設定しておくと、期限が近づいた際にホーム画面で残り日数・残り距離をお知らせします。<br><br>5. 複数車両管理＆愛車の写真表示<br>・マイカーやセカンドカー、バイクなど複数台を登録してワンタップで切り替え可能。<br>・愛車の写真を設定すると、車両一覧やホーム画面の燃費カード背景に愛車の写真が表示されます。<br><br>6. 安心のローカル保存＆CSVエクスポート<br>・すべてのデータは端末内に安全に保存され、アカウント登録不要・オフラインで動作します。<br>・いつでもCSV形式でデータをエクスポート（コピー）でき、表計算ソフトなどでの管理にも活用できます。<br>・ライトモード / ダークモード対応。<br><br>■ こんな方におすすめ<br>・愛車の実燃費（km/L）を正確に把握したい方<br>・ガソリン代だけでなく、駐車場代や車検代を含めた「年間の車代」を知りたい方<br>・オイル交換や車検の時期を忘れずに管理したい方<br>・広告なしでシンプルに使える記録アプリをお探しの方</div>
+      </section>
+
+      <section class="app-detail-section">
+        <h2>同じカテゴリのアプリ</h2>
+        <div class="related-apps-grid">
+          <a href="../com.buunyan.bingo_card/" class="related-app-card">
+            <img src="https://play-lh.googleusercontent.com/oIcJ4BtN55KTAWXOP79fs5yiNZaU1hkMeCozeQitYQZ6sdpniUfs_JMt8DLjxuxpJiAHlKMpNjB6QG_iSUQV4JQ=s256" alt="スマートビンゴ" loading="lazy">
+            <div>
+              <div style="font-weight:700;font-size:0.95rem;">スマートビンゴ</div>
+              <div style="font-size:0.8rem;color:var(--text-secondary,#94a3b8);">イベント・ツール</div>
+            </div>
+          </a>
+          <a href="../com.buunyan.topkeep/" class="related-app-card">
+            <img src="https://play-lh.googleusercontent.com/8BSEgQmct7VMPaBAS_XE23Bd3IuTQ-xk_pxk5sbf-5AaMTdmkMPeM2_VqvloFa1cO7uXTAmIsYdMBRTIruuC1w=s256" alt="TopKeep（通知欄常駐メモ・写真・動画アプリ）向け" loading="lazy">
+            <div>
+              <div style="font-weight:700;font-size:0.95rem;">TopKeep（通知欄常駐メモ・写真・動画アプリ）向け</div>
+              <div style="font-size:0.8rem;color:var(--text-secondary,#94a3b8);">便利ツール</div>
+            </div>
+          </a>
+          <a href="../buunyan.tool.gotohome/" class="related-app-card">
+            <img src="https://play-lh.googleusercontent.com/gkj5dgQpYuIxcZAs0F8A15UrsoCdiaK8jHs2dIrx404A3Ca6OLV7box-OFNdFmd7E7y3Nequd1wh1RWqdNPsow=s256" alt="おうちに帰ろう！" loading="lazy">
+            <div>
+              <div style="font-weight:700;font-size:0.95rem;">おうちに帰ろう！</div>
+              <div style="font-size:0.8rem;color:var(--text-secondary,#94a3b8);">防災・徒歩ナビ</div>
+            </div>
+          </a>
+          <a href="../buunyan.tool.radio/" class="related-app-card">
+            <img src="https://play-lh.googleusercontent.com/60I3-8_FeEGTrruTgLNXM1rVocX5Sl1p1h3c_8uxTMEXFh61SpsBECzYqAvOO10QZnb_l7zZ9U355RsoMLQZKBY=s256" alt="Radimo-ラジモ-(ラジオ・ポッドキャスト・目覚まし)" loading="lazy">
+            <div>
+              <div style="font-weight:700;font-size:0.95rem;">Radimo-ラジモ-(ラジオ・ポッドキャスト・目覚まし)</div>
+              <div style="font-size:0.8rem;color:var(--text-secondary,#94a3b8);">音楽・情報</div>
+            </div>
+          </a>
+        </div>
+      </section>
+    </article>
+  </main>
+</body>
+</html>

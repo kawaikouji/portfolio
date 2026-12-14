@@ -3601,5 +3601,39 @@
     "play_url": "https://play.google.com/store/apps/details?id=com.tool.patapataclock&hl=ja&gl=jp",
     "url": "https://play.google.com/store/apps/details?id=com.tool.patapataclock&hl=ja&gl=jp",
     "updated_at": "2026-12-07"
+  },
+  {
+    "id": "com.buunyan.mileagelog",
+    "title": "燃費ログ - 燃費・給油・整備・車代管理",
+    "catchphrase": "給油記録から燃費(km/L)を自動計算。駐車場代や車検・整備費もまとめて月別・年間の車代をグラフで可視化！",
+    "category": "tool",
+    "category_label": "便利ツール・日課",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ_bj8ooWEiWt1cwuVPpQMLe4cnY35AMuEUKx3AkkFB5JLebeJLBBUjLxWNdyLVlVWnP3Z5dQIjkaa49Hy8ShP5JyVwqEs",
+    "rating": "4.5",
+    "downloads": "0+",
+    "tags": [
+      "燃費",
+      "車管理",
+      "家計簿",
+      "bu-nyan"
+    ],
+    "highlights": [
+      "給油記録から実燃費（km/L）と1kmあたり燃料コストを自動計算（部分給油・逆算対応）",
+      "駐車場代・車検・整備費・保険などをカテゴリ別記録し、月別・年間の車代をグラフで可視化",
+      "車検・オイル交換のリマインダー、複数車両管理、オフラインローカル保存＆CSVエクスポート対応"
+    ],
+    "description": "【燃費ログ】は、毎日のガソリン給油から車検・整備・駐車場代まで、愛車にかかるすべての記録と費用をシンプルに管理できるアプリです。<br><br>■ 主な機能<br><br>1. かんたん給油記録＆燃費自動計算<br>・日付、現在の走行距離（オドメーター）、ガソリン単価、給油量を入力して保存するだけ。<br>・単価×給油量から合計金額を自動計算（レシート合計金額からの給油量逆算にも対応）。<br>・前回の満タン給油からの走行距離をもとに、燃費（km/L）と1kmあたりの燃料コストを自動算出します。<br>・途中の部分給油にも対応し、次回の満タン時に合算して正確な燃費を計算します。<br>・前回の単価・ガソリンスタンド名の自動補完や、入力中の予想燃費リアルタイム表示も搭載。<br><br>2. 整備・駐車場代・車検代の記録<br>・駐車場代（月極・コインパーキング）、車検、エンジンオイル交換、タイヤ交換、点検・修理、自動車税、任意保険・自賠責、洗車、高速道路料金、カー用品などをカテゴリ別に記録できます。<br>・よく使う月極駐車場代などはホーム画面からワンタップで今月分として複製記録が可能。<br><br>3. 月別・年間の車代レポート＆グラフ分析<br>・1〜12月の月別車代を「ガソリン代」「駐車場・固定費」「整備」「車検・税金・保険」「その他」の積み上げ棒グラフで表示。気になる月をタップすると詳細な内訳を確認できます。<br>・年間の車代合計、月平均、年間走行距離、年間平均燃費、1kmあたり総維持費を自動集計。<br>・カテゴリ別構成の円グラフや、燃費推移・ガソリン単価推移の折れ線グラフも確認できます。<br><br>4. 車検・メンテナンスのリマインダー<br>・車両の車検満了日や、オイル交換などの次回予定日・次回予定走行距離を設定しておくと、期限が近づいた際にホーム画面で残り日数・残り距離をお知らせします。<br><br>5. 複数車両管理＆愛車の写真表示<br>・マイカーやセカンドカー、バイクなど複数台を登録してワンタップで切り替え可能。<br>・愛車の写真を設定すると、車両一覧やホーム画面の燃費カード背景に愛車の写真が表示されます。<br><br>6. 安心のローカル保存＆CSVエクスポート<br>・すべてのデータは端末内に安全に保存され、アカウント登録不要・オフラインで動作します。<br>・いつでもCSV形式でデータをエクスポート（コピー）でき、表計算ソフトなどでの管理にも活用できます。<br>・ライトモード / ダークモード対応。<br><br>■ こんな方におすすめ<br>・愛車の実燃費（km/L）を正確に把握したい方<br>・ガソリン代だけでなく、駐車場代や車検代を含めた「年間の車代」を知りたい方<br>・オイル交換や車検の時期を忘れずに管理したい方<br>・広告なしでシンプルに使える記録アプリをお探しの方",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZ7Z1JK9iQCX5N2k7-iNX8yTXEdEVtpsUS6Y3hlsq-R5LXQjAvPa44sgXWqeKJ0e4v-LqxgdK-u4RBy4VZ5Gw6JZ-61UEGD",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZg7wSCyuicyd8JTwfK0VP-igo7uKHfpMvwr4WYoNG2P-dQT7RCjOfea4MOyPBcrQhdoi1OUtaeSOEtCXP4yCz2VL0w9A",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYf1sEkGx0unJg5PHtN65Arx92ZVvuieU_g_T0ZWtue5jXMutRNrncSRKJ3nEp0YeNeyGnWCh8QNg1yiwHAk0k7RBICYGM",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphb_x6_g6RUSXpx3gFYrH7D9Li-Gnz4-PyHBzDsPMZtKXs2bsjLgTKzFPk4xjZEGrhua2s4M07kP4yEBGpIK2CN82H5fo_P0",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYjp8PCmx6dglPFm6c4n8ZEGaduI-yMA13yHXlmc5v6_S1T5hiFh7nO8JYAc1-N-cavlYKJzUUO9LUrSyRBu0sVQgPgxQ",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaxc15Rl3-XoJcbnRQOyttj2SslFuGcnXLXlpghlKqFXshH_a0_rbLv3CHZFXJHpeMY3NQ1kChHdF-WtfJdxF4BtuZhSKU"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=com.buunyan.mileagelog&hl=ja&gl=jp",
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.mileagelog&hl=ja&gl=jp",
+    "updated_at": "2026-12-08"
   }
 ]
