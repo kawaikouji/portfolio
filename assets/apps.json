@@ -3461,5 +3461,35 @@
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.buunyan.eye_masking_camera&hl=ja&gl=jp",
     "url": "https://play.google.com/store/apps/details?id=com.buunyan.eye_masking_camera&hl=ja&gl=jp"
+  },
+  {
+    "id": "com.tool.patapataclock",
+    "title": "パタパタ時計",
+    "catchphrase": "本格的なパタパタめくり音と質感を備えた、勉強・仕事集中向けの置き時計＆タイマーアプリ。",
+    "category": "tool",
+    "category_label": "便利ツール・日課",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYNa2QL_duX9ZFrxOzKABiTmQOFTSvJ5Dayz1KNldUnJWaXO0TN9u4AdqkA2Hn0EwiQEnKRBzKGeT8pCMjx5x9HxNdzUg",
+    "rating": "4.5",
+    "downloads": "0+",
+    "tags": [
+      "時計",
+      "タイマー",
+      "ポモドーロ",
+      "bu-nyan"
+    ],
+    "highlights": [
+      "物理的なフラップがめくれる滑らかなアニメーションと心地よいめくり音を備えた本格パタパタ時計",
+      "集中タイマー（ポモドーロ／カウントダウン）やストップウォッチ、画面常時オン・夜間ディマー機能を搭載",
+      "11ヶ国語対応＆豊富なテーマ・筐体・めくり音カスタマイズ（購入前のライブ試着にも対応）"
+    ],
+    "description": "デスクやベッドサイドに映える、本格派の「パタパタ時計（反転フラップ式時計）」アプリです。<br>物理的なフラップがめくれる滑らかなアニメーションと心地よい作動音で、勉強や仕事の集中時間を心地よく演出します。<br><br>主な機能<br>・リアルなパタパタ時計表示（24時間/12時間、秒表示、日付・曜日ミニフラップ）<br>・集中タイマー（ポモドーロ／カウントダウン）とストップウォッチ搭載<br>・画面常時オン＆有機EL焼き付き防止シフト・夜間ディマー機能<br>・11ヶ国語対応＆豊富なテーマ・筐体・めくり音カスタマイズ<br>・課金パックは購入前に時計画面でライブ試着が可能",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbgraKGvEKcw_bMXVs6pDGsO6cJZFdLlpkUmVlB0y0WNnU9OwJ0i5uZZaiUCObsafpKrd8ZyWy3pKxX5LNj5XOwEkh5_QHz",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphb5eVaoL57YfK0C4OInWin1sbchhU3DkJlR2IzVYH5DIUfGzRBAl8yw4TYGr7NcX8FjqWvAc2efbBgkMQKjVnIDc0Troqs",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYCmFboDU79mJRrcFYC6IxnQsGdlFvsEFb1iT7baqyrzs733frIOLyETUGRcklAIihnV139KcZo_ayzNB6alpstNX838iE"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=com.tool.patapataclock&hl=ja&gl=jp",
+    "url": "https://play.google.com/store/apps/details?id=com.tool.patapataclock&hl=ja&gl=jp"
   }
 ]
