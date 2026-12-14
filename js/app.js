@@ -23,25 +23,37 @@ document.addEventListener('DOMContentLoaded', () => {
     return dateStr.replace(/-/g, '/');
   }
 
+  // Fisher-Yates shuffle
+  function shuffleItems(items) {
+    const arr = items.slice();
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  }
+
   // 1. Render App Cards
   function renderApps(category = 'all') {
     appsGrid.innerHTML = '';
-    
-    const filtered = (category === 'all' 
-      ? indexedApps 
+
+    const matched = (category === 'all' || category === 'random')
+      ? indexedApps
       : indexedApps.filter(({ app }) => {
           if (category === 'game') {
             return app.category === 'game' || app.category === 'puzzle' || app.category === 'casual';
           }
           return app.category === category;
+        });
+
+    const filtered = (category === 'random'
+      ? shuffleItems(matched)
+      : matched.slice().sort((a, b) => {
+          const da = a.app.updated_at || '';
+          const db = b.app.updated_at || '';
+          if (db !== da) return db.localeCompare(da);
+          return b.index - a.index;
         }))
-      .slice()
-      .sort((a, b) => {
-        const da = a.app.updated_at || '';
-        const db = b.app.updated_at || '';
-        if (db !== da) return db.localeCompare(da);
-        return b.index - a.index;
-      })
       .map(item => item.app);
     
     if (appCountEl) {
