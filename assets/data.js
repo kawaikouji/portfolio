@@ -2095,7 +2095,8 @@ window.APPS_DATA = [
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.tool.hanagoyomi&hl=ja",
     "url": "https://play.google.com/store/apps/details?id=com.tool.hanagoyomi&hl=ja",
-    "updated_at": "2026-05-09"
+    "updated_at": "2026-05-09",
+    "ios_url": "https://apps.apple.com/us/app/%E8%8A%B1%E6%9A%A6-%E3%81%AF%E3%81%AA%E3%81%94%E3%82%88%E3%81%BF/id6837691005"
   },
   {
     "id": "com.tool.roukette_watch.roulette_watch",
