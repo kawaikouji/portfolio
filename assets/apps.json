@@ -1,5 +1,73 @@
 [
   {
+    "id": "com.buunyan.poleland",
+    "title": "POLE LAND - くるくるスピン＆ジェム探し",
+    "catchphrase": "ポールを掴んでクルッと旋回！隠れたジェムを見つけて絵を完成させる爽快パステルアクション！",
+    "category": "game",
+    "category_label": "パズル・脳トレ",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbVPKLlejw4pVJuiVjvZLneQRkVErRHG7CFvlJGie_SMD9dOKPLGcUsdQAsh_PbpOlGh0OfoNMjwxt8i5WvRDrXv2wwfQ8",
+    "rating": "4.5",
+    "downloads": "0+",
+    "tags": [
+      "アクション",
+      "ドット絵",
+      "パステル",
+      "ゲーム"
+    ],
+    "highlights": [
+      "ポールを掴んでクルクル旋回＆スピンブーストで駆け抜ける爽快パステルアクション",
+      "スタージェムを集めてかわいいドット絵を完成させる全24ステージ収録",
+      "隠し絵コレクション図鑑やキャラ（5種）・パワーアップ強化要素を搭載"
+    ],
+    "description": "止まれないかわいいキャラを操作して、ポールを掴んでクルクル旋回！<br>ステージに隠されたスタージェムをすべて見つけて、かわいいドット絵を完成させよう！<br><br>【遊び方】<br>- 左右ボタンを長押しして、進行方向の左右にあるポールを掴んで旋回！<br>- タイミングよく離すと「スピンブースト」発動！敵を吹き飛ばしたり、ゴムラインを突き破れる！<br>- 連続でジェムを見つけて「フィーバーモード」に突入すると、周囲のジェムを一気に自動吸引！<br><br>【充実のコンテンツ】<br>- 全24ステージ収録！後半のStage 13〜24は縦横2倍の広大なスクロールマップ！<br>- ボムポール・ゴムライン・マス目のワープホールなど多彩なギミックが登場<br>- クリアした隠し絵を眺められる「隠し絵コレクション図鑑」<br>- 「キャラ（5種）」「パワーアップ（能力強化）」「お助けアイテム」「盤面テーマ・軌跡エフェクト」が揃う充実のショップ<br>- 11ヶ国語対応＆BGM・効果音・振動カスタマイズ可能",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYw_S9_2_X9_5fdD_sA2a8IJ-TxSNir7JK5SzIBbmq1D-NbS7vhYJXM-m6NGuqIldU0zP3ztiapgfvepSTakrjMdfK3tiY",
+      "https://play-lh.googleusercontent.com/pcsb/AEecpha0ILg3J2-alCcczY2TZol0UCBbinutXvv-qFE0TwBtLKJIRYhTUszSyKqcynh4XNhrTCz1whjieraE38Tl2coXLsrW9m8",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphave_m_w0EOsyDA6aDrY_lQV7v4ok58Rmt6JnatvNKB6Cpf9WD1EmoQ91rL0ZhZge9Kp8YClA_JrsSZP7mjEYlbqLTpnpWi",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaGLy5X5p3byHViS-WC_g1dOXJ36LrgJ2FhCW1RQxMWb0Ce7a3tyqDjezQIf2dcLe938ka6L8BW8lggpbJsq0al1P2nzvlj",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZxtBZsKPXxUd8NcVKobjTdobbNllNuyeYSsGGG3lLEfMo2NtZS_aouIaEd7rSZbfBTCGjbFko4yxCAHLlQVUgfQ_CAqnud",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYD6Jp9ZbOOGSvP6wCejtTbDhJj02iaLEgGXVmCPJZxXQd7sjfUZWfnLR7duzyIEWlxPdfbHJA_blBhcOSW4gLRf3Dqyuk"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=com.buunyan.poleland&hl=ja&gl=jp",
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.poleland&hl=ja&gl=jp",
+    "updated_at": "2026-12-19",
+    "updated_ts": 1797684522
+  },
+  {
+    "id": "com.buunyan.warikan",
+    "title": "ワリタス - 割り勘＆立て替え計算",
+    "catchphrase": "飲み会の傾斜割り・端数計算から、旅行やイベントの複数人立て替え精算（最小送金回数）までサッと完了！オフライン・登録不要で使えるモダンな割り勘アプリです。",
+    "category": "tool",
+    "category_label": "便利ツール・日課",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZMA_Lizoj7ouqREqq569xrTPBbhUEt6_s3wRIn_gdjj20FMjEosVqIFQKH66v0j5lhUALyqkldJR87XvNhtxfEGtlhykS6",
+    "rating": "4.5",
+    "downloads": "0+",
+    "tags": [
+      "割り勘",
+      "立て替え精算",
+      "計算",
+      "ツール"
+    ],
+    "highlights": [
+      "計算画面は広告なし！金額と人数を入れるだけで瞬時にサクッと割り勘計算",
+      "多め・少なめ・お酒ありなし・定額引きなどの柔軟な傾斜割り＆端数処理に対応",
+      "旅行やBBQの複数人立て替え精算（最小送金回数ルート）もオフライン・登録不要で完結"
+    ],
+    "description": "飲み会の「サッと割り勘」も、旅行・BBQの「立て替え精算」もこれ1つで完結！<br>「ワリタス」は、日常のちょっとした割り勘から複数人の立て替え精算まで、ストレスなくスマートに計算・共有できる割り勘計算アプリです。<br><br>■ 計算画面は広告なしでサッと使える<br>お会計の前で待たせない設計。起動してすぐ使える「サクッと割り勘」画面には広告を表示しないため、金額と人数を入れるだけで瞬時に計算が完了します。<br><br>■ 主な機能<br><br>1. サクッと割り勘（飲み会・ランチに）<br>・1タップ金額入力: +1,000円 / +5,000円 / +10,000円 ボタンで素早く入力。<br>・柔軟な傾斜割り: 「多め・普通・少なめ」「お酒あり・なし」「定額引き（-1,000円など）」をプリセットやスライダーで直感的に調整。<br>・端数処理: 1円 / 10円 / 100円 / 500円 / 1,000円単位での切り上げ・切り捨て・四捨五入に対応。お釣り（余り）や幹事負担額もひと目で分かります。<br>・ワンタップ共有: 計算結果をLINEやSNSへそのまま送信・コピー。<br><br>2. 立て替え精算（旅行・イベント・同棲に）<br>・最小回数の送金ルート自動計算: 誰が誰にいくら払えばよいか、送金回数が最小になるように自動最適化します。<br>・対象メンバーの個別選択: 「レンタカー代はA・B・Cだけ」「お酒代は飲む人だけ」など、支払いごとに負担する人を選べます。<br>・個別増減調整: 特定のメンバーだけ500円引き・1,000円多めといった細かい調整も可能。<br>・メンバー別収支: 各自の「立替合計」「負担合計」「差額」を一覧で確認できます。<br><br>3. 履歴・再利用<br>・過去の「サクッと割り勘」や「立て替え精算」を端末内に自動保存。<br>・過去の割り勘条件を呼び出して「この条件で再計算」することも可能です。<br><br>4. モダンで目に優しいデザイン<br>・ライトモード／ダークモード両対応。<br>・登録・ログイン不要、完全オフラインで動作します。",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaQpT9GlKyYMRGPjbJ4hJ30D2j2EI3XazsmBs_XkA1ZTLGF1odgKrYbt99iQjXTA2AMHrVhVQw_q3xOZ1MlB9Q46ynVEpI",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZ_7BY_M0HZx3-ihCEkUPX-pCGEx7ZFwJtMX2nxCbJ2WxpRxR6YsW_x8rmWXGQGNvNHBVwUUZvZikxJ5xnjb5ue9sYdxw",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbVL_dHT0JR9eFM3folFn8BNDdCRrb8O_jQLe4rQrqnHYh52K4Jaf-_SgDpH4fVLZQAXOLDjHIgKWpITbhTAsIWjybIUdU",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbvFJREhmP6OVOHuTA2xzoF5ut6LdqH46y-B00229FClRlA1AQqGPXSblZkHNij-2sbyIYL5qVCSFLI_Oaux505FvjWcg"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=com.buunyan.warikan&hl=ja&gl=jp",
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.warikan&hl=ja&gl=jp",
+    "updated_at": "2026-12-18",
+    "updated_ts": 1797645639
+  },
+  {
     "id": "buunyan.tool.electric_tokyo",
     "title": "電力メーター",
     "catchphrase": "大手電力会社の電力利用状況を表示するアプリです。",
