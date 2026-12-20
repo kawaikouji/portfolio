@@ -98,6 +98,7 @@ def render_app_page(app: dict, related: list[dict]) -> str:
             </a>'''
 
     ios_pill = '<span class="platform-pill ios">iOS</span>' if ios_url else ''
+    updated_at = app.get('updated_at') or ''
     updated_pill = f'<span class="app-updated-at">更新: {esc(updated_at.replace("-", "/"))}</span>' if updated_at else ''
 
     return f'''<!DOCTYPE html>
