@@ -57,10 +57,10 @@ window.APPS_DATA = [
     ],
     "description": "飲み会の「サッと割り勘」も、旅行・BBQの「立て替え精算」もこれ1つで完結！<br>「ワリタス」は、日常のちょっとした割り勘から複数人の立て替え精算まで、ストレスなくスマートに計算・共有できる割り勘計算アプリです。<br><br>■ 計算画面は広告なしでサッと使える<br>お会計の前で待たせない設計。起動してすぐ使える「サクッと割り勘」画面には広告を表示しないため、金額と人数を入れるだけで瞬時に計算が完了します。<br><br>■ 主な機能<br><br>1. サクッと割り勘（飲み会・ランチに）<br>・1タップ金額入力: +1,000円 / +5,000円 / +10,000円 ボタンで素早く入力。<br>・柔軟な傾斜割り: 「多め・普通・少なめ」「お酒あり・なし」「定額引き（-1,000円など）」をプリセットやスライダーで直感的に調整。<br>・端数処理: 1円 / 10円 / 100円 / 500円 / 1,000円単位での切り上げ・切り捨て・四捨五入に対応。お釣り（余り）や幹事負担額もひと目で分かります。<br>・ワンタップ共有: 計算結果をLINEやSNSへそのまま送信・コピー。<br><br>2. 立て替え精算（旅行・イベント・同棲に）<br>・最小回数の送金ルート自動計算: 誰が誰にいくら払えばよいか、送金回数が最小になるように自動最適化します。<br>・対象メンバーの個別選択: 「レンタカー代はA・B・Cだけ」「お酒代は飲む人だけ」など、支払いごとに負担する人を選べます。<br>・個別増減調整: 特定のメンバーだけ500円引き・1,000円多めといった細かい調整も可能。<br>・メンバー別収支: 各自の「立替合計」「負担合計」「差額」を一覧で確認できます。<br><br>3. 履歴・再利用<br>・過去の「サクッと割り勘」や「立て替え精算」を端末内に自動保存。<br>・過去の割り勘条件を呼び出して「この条件で再計算」することも可能です。<br><br>4. モダンで目に優しいデザイン<br>・ライトモード／ダークモード両対応。<br>・登録・ログイン不要、完全オフラインで動作します。",
     "screenshots": [
-      "https://play-lh.googleusercontent.com/pcsb/AEecphaQpT9GlKyYMRGPjbJ4hJ30D2j2EI3XazsmBs_XkA1ZTLGF1odgKrYbt99iQjXTA2AMHrVhVQw_q3xOZ1MlB9Q46ynVEpI",
-      "https://play-lh.googleusercontent.com/pcsb/AEecphZ_7BY_M0HZx3-ihCEkUPX-pCGEx7ZFwJtMX2nxCbJ2WxpRxR6YsW_x8rmWXGQGNvNHBVwUUZvZikxJ5xnjb5ue9sYdxw",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbvFJREhmP6OVOHuTA2xzoF5ut6LdqH46y-B00229FClRlA1AQqGPXSblZkHNij-2sbyIYL5qVCSFLI_Oaux505FvjWcg",
       "https://play-lh.googleusercontent.com/pcsb/AEecphbVL_dHT0JR9eFM3folFn8BNDdCRrb8O_jQLe4rQrqnHYh52K4Jaf-_SgDpH4fVLZQAXOLDjHIgKWpITbhTAsIWjybIUdU",
-      "https://play-lh.googleusercontent.com/pcsb/AEecphbvFJREhmP6OVOHuTA2xzoF5ut6LdqH46y-B00229FClRlA1AQqGPXSblZkHNij-2sbyIYL5qVCSFLI_Oaux505FvjWcg"
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZ_7BY_M0HZx3-ihCEkUPX-pCGEx7ZFwJtMX2nxCbJ2WxpRxR6YsW_x8rmWXGQGNvNHBVwUUZvZikxJ5xnjb5ue9sYdxw",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaQpT9GlKyYMRGPjbJ4hJ30D2j2EI3XazsmBs_XkA1ZTLGF1odgKrYbt99iQjXTA2AMHrVhVQw_q3xOZ1MlB9Q46ynVEpI"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=com.buunyan.warikan&hl=ja&gl=jp",
     "url": "https://play.google.com/store/apps/details?id=com.buunyan.warikan&hl=ja&gl=jp",
@@ -96,6 +96,42 @@ window.APPS_DATA = [
     "url": "https://play.google.com/store/apps/details?id=buunyan.tool.electric_tokyo&hl=ja",
     "updated_at": "2026-12-17",
     "updated_ts": 1797485926
+  },
+  {
+    "id": "com.buunyan.kanjistroke",
+    "title": "漢字の書き順・筆順辞典 - 手書き練習＆部首・読み検索",
+    "catchphrase": "約6,700字の漢字の書き順をアニメーションと手書きなぞり練習で学べる完全オフラインの筆順辞典。音訓読み・部首・学年・画数からすぐに検索できます。",
+    "category": "education",
+    "category_label": "学習・知育",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha26lwXD9sDTb601nyczH5cWsIbnpxHbfHAFE2Gft7f0zHjMrg2BjerswHv4Jl19WoQmC5-s8IntpmLs3_ZXbvBUxamXxY",
+    "rating": "4.5",
+    "downloads": "0+",
+    "tags": [
+      "漢字",
+      "書き順",
+      "筆順辞典",
+      "オフライン",
+      "学習"
+    ],
+    "highlights": [
+      "6,700字以上の漢字の正しい筆順を滑らかなアニメーションと手書きなぞり練習で習得",
+      "漢字・熟語・音訓読み・部首名・学年別・画数別など多彩な検索に対応",
+      "完全オフライン動作で通学・通勤中や教室でもサクサク調べられる学習辞典"
+    ],
+    "description": "「漢字書き順辞典」は、6,700字以上の漢字の正しい書き順（筆順）を、美しいアニメーションと手書きなぞり練習で学べる完全オフライン対応の学習・辞典アプリです。<br><br>通信環境が不要なため、通学・通勤中や教室など、いつでもどこでもサクサク調べられます。<br><br>【主な機能】<br>■ 多彩な検索・調べる機能<br>・漢字／熟語／文章検索：1文字はもちろん、熟語や文章をそのまま入力して1文字ずつ切り替えて確認できます。<br>・読み検索（音読み・訓読み）：ひらがな・カタカナで読み方を入力して漢字を探せます。<br>・部首名で調べる：「さんずい」「きへん」「しんにょう」などの部首名から一覧で探し、画数別の見出し付きで目的の漢字をすぐに見つけられます。<br>・学年別・画数別・ランダム：小学校1〜6年の教育漢字や画数ごとに一覧で確認できます。<br><br>■ 分かりやすい書き順アニメーション<br>・1画ずつ滑らかに伸びるアニメーションで、筆の運びが直感的にわかります。<br>・再生 / 一時停止 / 1画戻る / 1画進む / リセット / ループ再生に対応。<br>・再生速度を4段階（0.5x / 1.0x / 1.5x / 2.0x）から選択できます。<br>・始点の赤丸マーカーや、全画の画数番号を同時に表示する切り替え機能、1画ごとの分解図プレビューも搭載しています。<br><br>■ 判定付き「手書きなぞり練習」モード<br>・画面を指でなぞるだけで、正しい書き順・向きで書けているかをリアルタイムに判定します。<br>・ガイド線の濃さを「濃 / 薄 / 無（テストモード）」から切り替えられ、思い出して書く練習にも最適です。<br>・分からない画は「1画ヒント」ボタンでお手本を確認できます。<br>・練習を完了した漢字には達成バッジが付きます。<br><br>■ お気に入り・単語帳・履歴<br>・よく調べる漢字をお気に入り登録したり、「テスト範囲」「苦手な漢字」など自分専用の単語帳フォルダに分類して連続練習できます。<br>・調べた漢字は履歴からいつでも見返せます。<br><br>■ 快適な表示と設定<br>・ライトモード / ダークモード / システム設定に対応。<br>・デフォルト再生速度、マーカー表示、触覚フィードバック（バイブレーション）を自由にカスタマイズできます。<br><br>【収録データ・ライセンス】<br>本アプリの筆順・部首・読み・意味データは、以下のオープンデータを使用しています。<br>・KanjiVG (Copyright (C) 2009-2026 Ulrich Apel / CC BY-SA 3.0)<br>・KANJIDIC2 (EDRDG / CC BY-SA 3.0)",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZ3faxTHO3MaD74bfqwe1FW1YPeHzAQCmu2fIjN1_U7rEHgzmGmup8iMDIV3piUjlDyG98ML3OU1WtbeM_uJFfxfCmmft4",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYqWVEgsmfQleOyY7X9su0kROXxGs9v1x_WCXTSEDxROgPRO1Zu4TzOk8MXiCNkY9rN9p3EDKHlC56Vah-n4gVL2duxxfyC",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZvT-jk1gvnXPho92K8RXszWibADp4wyQoAnHEY9GpnAUqTcbdz2CNvQE7GS7erZ3UzvOZufLt9QhX3LppVwQvMVfFjsQ",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphboDo3qLsHqvIqguV6hizcs9uxLMYlFglae0aYEEwVt1daA9bmdhoVYpqPWnN69_YZLV2QkVb3EzO4rGyrX7KaPk_0qGV4",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbfH9yWlKggWTX_GfQEm-ydDsPb0jBNC3M9BQg0PF1_oWWvZUJuaFFc-EVXHqL3DeQiALJ5nSbcQtSxbsS5N8DbZ9Rn0A",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbKa02eHTwKKI6evTWaxgokW2UytnVhE4S7d9aVbqxRyEfJQGmYrzqIUuqe1abdXc9FWawztt3WLoLPY7C1l7k-4v0m0nu4"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=com.buunyan.kanjistroke&hl=ja&gl=jp",
+    "url": "https://play.google.com/store/apps/details?id=com.buunyan.kanjistroke&hl=ja&gl=jp",
+    "updated_at": "2026-12-16",
+    "updated_ts": 1797440188
   },
   {
     "id": "com.buunyan.downgame",
