@@ -1,5 +1,112 @@
 [
   {
+    "id": "buunyan.stg.wareuchu",
+    "title": "ワレワレハウチュウジンダ!!",
+    "catchphrase": "ｳﾁｭｳｼﾞﾝが攻めてきた!!\n攻撃して撃退してくれ!",
+    "category": "game",
+    "category_label": "ゲーム・息抜き",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/H7Fqw9gnG7P4SU_g43DHAj7Kz2hh6nSnLKJy_yR7Y3JEKFu9ro5Jvtq9C2b2g2I_5K6Riz2Bn2VBAhWngui2bbg",
+    "rating": "4.0",
+    "downloads": "10,000+",
+    "tags": [
+      "アーケード",
+      "Android",
+      "ゲーム"
+    ],
+    "highlights": [
+      "ｳﾁｭｳｼﾞﾝが攻めてきた!!\n攻撃して撃退してくれ!",
+      "シンプルで快適な操作性",
+      "完全無料・軽快動作"
+    ],
+    "description": "ｳﾁｭｳｼﾞﾝが攻めてきた!!　　　　　　 <br>攻撃して撃退してくれ!　　　　　　 <br><br>ｽﾃｰｼﾞ毎に敵の出現ﾊﾟﾀｰﾝが変わり,<br>敵によっては複数発当てないと倒せま<br>せん。　　　　　　　　　　　　　　<br>ﾁｬﾚﾝｼﾞﾓｰﾄﾞ<br><br>残機がなくなるまでﾌﾟﾚｲし続けるﾓｰﾄﾞ<br>です。3機撃墜されるとｹﾞｰﾑｵｰﾊﾞｰです<br><br><br>ﾀｲﾑﾄﾗｲｱﾙﾓｰﾄﾞ<br><br>3分間にどれだけ撃墜出来るかに挑戦 <br>するﾓｰﾄﾞです。　　　　　　　　　　<br>3分経過するか3機撃墜されるとｹﾞｰﾑ  <br>終了です。　　　　　　　　　　　<br>フォントを綺麗にしました。<br><br>Ver1.5  バグ修正<br>Ver1.6  バグ修正<br>Ver1.7  タイトルからのリンクをマーケットに変更<br>Ver1.8  バグ修正<br>Ver1.9  背景追加<br>Ver1.10 背景スクロール追加<br>Ver1.11 ステージ5追加<br>Ver1.15 ネットランキング追加<br>Ver1.19 ネットランキングサーバー変更<br>高解像度端末への対応修正",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/P9OueKvcoau_o7v2mWtfNnJhRgoCnv9ihFKA90nGbmfZz_5hOIRygky_F23dzdeUlEqsNnKaCVhe7OAhChtdrw",
+      "https://play-lh.googleusercontent.com/_otI079dVzys4cxDJ1VABEApLsvKqDr5sa-4SUuTSux9H1DDUOU1Od7TERa9KcbfkAL3y1Je6QwE1-fEa9CqYg",
+      "https://play-lh.googleusercontent.com/cMMb2VTH558nSEarSm-FVVv8Vw6LADHOzw_EbV3X2_DfoqZGrzwohXDEy_COg6jqzOH9c5LB0SNEe8SRSJENSA",
+      "https://play-lh.googleusercontent.com/T40EGyD_fujm1t774dXiTAX8bpB8T8XyCAIS_cqMz8PZDVQt9hGmgrLHW7NrcTNjX-MlukR1TIMSRhOZkn-H",
+      "https://play-lh.googleusercontent.com/P9OueKvcoau_o7v2mWtfNnJhRgoCnv9ihFKA90nGbmfZz_5hOIRygky_F23dzdeUlEqsNnKaCVhe7OAhChtdrw",
+      "https://play-lh.googleusercontent.com/_otI079dVzys4cxDJ1VABEApLsvKqDr5sa-4SUuTSux9H1DDUOU1Od7TERa9KcbfkAL3y1Je6QwE1-fEa9CqYg",
+      "https://play-lh.googleusercontent.com/cMMb2VTH558nSEarSm-FVVv8Vw6LADHOzw_EbV3X2_DfoqZGrzwohXDEy_COg6jqzOH9c5LB0SNEe8SRSJENSA",
+      "https://play-lh.googleusercontent.com/T40EGyD_fujm1t774dXiTAX8bpB8T8XyCAIS_cqMz8PZDVQt9hGmgrLHW7NrcTNjX-MlukR1TIMSRhOZkn-H"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=buunyan.stg.wareuchu",
+    "url": "https://play.google.com/store/apps/details?id=buunyan.stg.wareuchu",
+    "updated_at": "2026-12-24",
+    "updated_ts": 1798098919
+  },
+  {
+    "id": "com.game.honeycomb_road",
+    "title": "ハニカムロード：幾何学レールパズル",
+    "catchphrase": "六角形タイルを回転させてレールをつなげ！迫る壁とループを回避しながら天空の高みを目指す、新感覚のネオン幾何学レールパズルクライミング！",
+    "category": "game",
+    "category_label": "パズル・脳トレ",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/va3TA_iU1At2lDCCHavRn1FTAAq4uikA3uwArMDVcxx49s5LsFO9nLP4Qk0mD5jCsZIw0YgJTaCdRKxGcTcH6Ok",
+    "rating": "4.5",
+    "downloads": "0+",
+    "tags": [
+      "パズル",
+      "Android",
+      "アクション",
+      "ゲーム"
+    ],
+    "highlights": [
+      "六角形（ヘックス）タイルを瞬時にタップ回転させてネオンレールを接続！",
+      "先読みが熱い「ゴーストライン」進路予測システム搭載",
+      "【クラシック】【ロードラッシュ】【クリスタルハント】の3大ゲームモード＆全国オンラインランキング"
+    ],
+    "description": "幾何学レールパズル × クライミングアクション！<br>六角形（ヘックス）タイルを瞬時に回転させて道をつなぎ、果てなき天空へと駆け登れ！<br>『ハニカムロード (Honeycomb Road)』は、ネオンサイバーな世界観と直感的なタイル回転操作が融合した、全く新しいエンドレス・幾何学パズルクライミングゲームです。<br>刻一刻と加速するランナーをクラッシュさせずに、どこまで高く導けるか――あなたの空間把握力と反射神経が試されます！<br>━━━━━━━━━━━━━━━━━━━━━━━━━━<br>◆ ゲームの特徴<br>━━━━━━━━━━━━━━━━━━━━━━━━━━<br>■ タイルをタップして瞬時にレールを接続！<br>画面上の六角形タイルをタップすると時計回りに60度回転。複雑に配線されたベジェ曲線のレールをリアルタイムに繋ぎ替え、ランナーの進路を拓きましょう。<br>■ 先読みが熱い「ゴーストライン」予測システム<br>タイルを回した瞬間、次の進路がネオンの予測線（ゴーストライン）として描画されます。ループや外壁への激突を先手で回避する、極上のパズル体験が楽しめます。<br>■ 遊び応え抜群の「3大ゲームモード」<br>1. 【クラシックモード (Classic)】<br>   純粋な道つなぎと高度クライミング。外壁への衝突や画面下部への脱落を避け、自己最高高度（m）の極限を目指す王道モード。<br>2. 【ロードラッシュ (Road)】<br>   通過したタイルの枚数でスコア加点！上に登り続けなければ警告タイマーが作動し、同じ場所にとどまり続けるとゲームオーバー。スピードと判断力が問われるスリリングな挑戦。<br>3. 【クリスタルハント (Gaming)】<br>   レール上に出現する光り輝く「ハニカムクリスタル」を集めながらクライム！獲得した宝石はショップや実績解除で大活躍。<br>■ 窮地を切り抜ける「4つのエスケープアイテム」<br>・スロー (Slow)：スピードを一時的に半減させ、難所を慎重に攻略。<br>・ワープ (Warp)：上方の安全な直線レールへ緊急ジャンプ！<br>・反転 (Reverse)：進行方向を即座に逆転させ、行き止まりから脱出。<br>・ストップ (Stop)：時間を完全停止させ、じっくりパネルを回転・再構築。<br>■ 全国オンラインランキング（リアルタイム同期）<br>Firebase Firestoreと同期したリアルタイムネットランキングを搭載！<br>上位入賞者には豪華な王冠バッジが輝きます。お気に入りの称号やアバターアイコンを設定して、全国のクライマーに挑みましょう。<br>■ やりこみ満載の「実績＆ショップ」<br>・高度突破、パネル通過数、クリスタル収集、不屈のゲームオーバー回数など豊富なアチーブメント。<br>・実績達成やデイリーログインボーナスでクリスタルをゲットし、ショップでアイテムをストック！<br>■ ネオンサイバーを彩る極上サウンド＆演出<br>・耳に残るエネルギッシュなBGM（ゲームプレイBGM &amp; メニューBGM）。<br>・衝突時の重厚なクラッシュSEと迫真の画面シェイク演出。<br>六角形の無限回廊を駆け抜け、世界の頂点へ登りつめよう！<br>今すぐダウンロードして、ハニカムロードの挑戦を始めましょう！",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/Bg89Qujeko-TLvevL05SlWPy-YyvRPUYQLPQsImqXuBHbs5zk8o-01b3v7aCf6oDBO8PjA5BtJOWSfMQ38uduQ",
+      "https://play-lh.googleusercontent.com/828MLd5VZU37sCrPKth0EYhKHgSa_2S5Enrjn5KLaDtAx28GJ6AWp-X0gQ1jtWX7drel3JJdtUR0aQidWpNMrw",
+      "https://play-lh.googleusercontent.com/hApO10heMc94AQytK5Uv4twoxCCcWh6zOOPMshHhjRzEfBR4mAjLJtnfG4ef46J7sPyQf4xjAcvpCFfNqi81LQ",
+      "https://play-lh.googleusercontent.com/raQDSogp3X8wFF4ietq68NGdKlC5u7KSp2fdtDxevlcUq-VCUixhTjjGG4sLpv74THE-Z5OkiGLyBeXdIC6WnLA",
+      "https://play-lh.googleusercontent.com/2Yltg4gtTFtVCor4D9I-qUItPqrSEgxRiyRhIDcW3Z7qMlws4K7zfII_ppr0hh4wjR1Ycv9jft-_9yEsVqoUZq8",
+      "https://play-lh.googleusercontent.com/GERqZLQ6Y4Q5F0XsSyTt6tfgLyuVH-6IynmCBoXzZnhJgzyCrIYX4Mq7cgBaQY8KoCuiJOdJCDH7Mudeqv6AqBw",
+      "https://play-lh.googleusercontent.com/ofT1dFxi5zoSKWX-16BS6DmEnLxglkshWrSFiaQbvfNj7QC_cci-PkITeZuQgJYTESOPgCBziD43M9BC8ZQtpl0",
+      "https://play-lh.googleusercontent.com/IzwNo5GnHin5XhlUTwuW0yUPElVWrSW8FYEioGap8Dss_wkTzFeMfJmI5Nf4xQdrNXhZtxJ0x9p6epgHy1CdkQ"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=com.game.honeycomb_road",
+    "url": "https://play.google.com/store/apps/details?id=com.game.honeycomb_road",
+    "updated_at": "2026-12-24",
+    "updated_ts": 1798078022
+  },
+  {
+    "id": "buunyan.tool.scenicspot",
+    "title": "日本百景ナビ",
+    "catchphrase": "日本百景（1927年）と平成百景（2009年）の全200景を収録！地図・一覧・スタンプ帳で日本の絶景巡りを楽しめるナビアプリです。",
+    "category": "travel",
+    "category_label": "旅・自然探訪",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYtpeYuAI4IWploH-2E3561QtCM8biKFXzNWt7D44f2hZqSISmZoutiL1s6622GhkvNTFIa6-3I79WLcCA5gnTYsTYB2jc",
+    "rating": "4.5",
+    "downloads": "0+",
+    "tags": [
+      "日本百景",
+      "平成百景",
+      "絶景",
+      "スタンプ帳",
+      "旅"
+    ],
+    "highlights": [
+      "1927年選定「日本百景」100選と2009年選定「平成百景」100選の計200景を完全収録",
+      "地域別・選定区分・8部門別の絞り込み＆マップ表示・Googleマップルート案内に対応",
+      "写真や解説のオフライン閲覧と訪問スタンプ帳で日本の絶景巡りを記録"
+    ],
+    "description": "「日本百景ナビ」は、1927年（昭和2年）選定の「日本百景」100選と、2009年（平成21年）選定の「平成百景」100選の計200スポットを網羅した、日本の絶景巡り・スタンプ帳アプリです。<br><br>【主な機能】<br>■ 全200景の充実データ<br>・日本百景（1927年・100選）：海岸・湖沼・山岳・河川・渓谷・瀑布・温泉・平原の8部門を収録<br>・平成百景（2009年・100選）：読売新聞選定の100景（得票上位30位の順位付き）を収録<br>・各スポットの写真・解説・詳細リンクをオフラインでも閲覧可能<br><br>■ 便利な絞り込み・検索機能<br>・地域別（北海道〜九州・沖縄）でのグループ表示<br>・選定区分（「日本百景」「平成百景」「平成百景 上位30位」）や8部門別のフィルター切り替え<br>・キーワード検索（スポット名・都道府県名）<br><br>■ 地図＆ルート案内<br>・全200景をマップ上に一覧表示<br>・現在地周辺のスポット確認やGoogleマップでのルート案内に対応<br><br>■ 訪問スタンプ帳<br>・訪れた百景を「訪問済み」として記録し、地域別・全体の達成率をホーム画面で確認<br>・写真登録機能も搭載<br><br>日本の美しい自然や名勝を巡る旅のお供に、ぜひご活用ください。",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbGpQtWpIzt6xY5Zs5u118uDcvY7d17aBArwZcvJKqhXQyiDTFRfyJNxmGc0QBK56QY990nnSKl-Ys8SEDPcNWv-qIRoA",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphY0RZDBSEfmhwVrC0UlPDBua_QUJVFRUuW4pkVyb1C1UhJe3nZxr9T_mn3_ELY2PwW1a2m2ePwUcnav9jSPrtHA2LBph8s",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZRHvoxwnz6bUYgN1uY3_cZsHowUZ6VZUXUgksuIYt_i0xUHqFsbxDk8hRpr_MmHrQkbVc5hGPRFLm3AlOSHD5wXEBZTfjn",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZOY_nYkUcu4bbDtkb-z0NuHCFT6kePr1UicIH57itf2CK0sZV8qWiK05Blv57Tos9p0mRx0CBJkaDGw45TpI2_frbgmg"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.scenicspot&hl=ja&gl=jp",
+    "url": "https://play.google.com/store/apps/details?id=buunyan.tool.scenicspot&hl=ja&gl=jp",
+    "updated_at": "2026-12-23",
+    "updated_ts": 1798061932
+  },
+  {
     "id": "com.buunyan.poleland",
     "title": "POLE LAND - くるくるスピン＆ジェム探し",
     "catchphrase": "ポールを掴んでクルッと旋回！隠れたジェムを見つけて絵を完成させる爽快パステルアクション！",
@@ -894,43 +1001,6 @@
     "url": "https://play.google.com/store/apps/details?id=com.tradememo.app&hl=ja&gl=jp",
     "updated_at": "2026-11-05",
     "updated_ts": 1793882822
-  },
-  {
-    "id": "com.game.honeycomb_road",
-    "title": "ハニカムロード：幾何学レールパズル",
-    "catchphrase": "六角形タイルを回転させてレールをつなげ！迫る壁とループを回避しながら天空の高みを目指す、新感覚のネオン幾何学レールパズルクライミング！",
-    "category": "game",
-    "category_label": "パズル・脳トレ",
-    "badge": "NEW",
-    "icon": "https://play-lh.googleusercontent.com/va3TA_iU1At2lDCCHavRn1FTAAq4uikA3uwArMDVcxx49s5LsFO9nLP4Qk0mD5jCsZIw0YgJTaCdRKxGcTcH6Ok",
-    "rating": "4.5",
-    "downloads": "0+",
-    "tags": [
-      "パズル",
-      "Android",
-      "アクション",
-      "ゲーム"
-    ],
-    "highlights": [
-      "六角形（ヘックス）タイルを瞬時にタップ回転させてネオンレールを接続！",
-      "先読みが熱い「ゴーストライン」進路予測システム搭載",
-      "【クラシック】【ロードラッシュ】【クリスタルハント】の3大ゲームモード＆全国オンラインランキング"
-    ],
-    "description": "幾何学レールパズル × クライミングアクション！<br>六角形（ヘックス）タイルを瞬時に回転させて道をつなぎ、果てなき天空へと駆け登れ！<br>『ハニカムロード (Honeycomb Road)』は、ネオンサイバーな世界観と直感的なタイル回転操作が融合した、全く新しいエンドレス・幾何学パズルクライミングゲームです。<br>刻一刻と加速するランナーをクラッシュさせずに、どこまで高く導けるか――あなたの空間把握力と反射神経が試されます！<br>━━━━━━━━━━━━━━━━━━━━━━━━━━<br>◆ ゲームの特徴<br>━━━━━━━━━━━━━━━━━━━━━━━━━━<br>■ タイルをタップして瞬時にレールを接続！<br>画面上の六角形タイルをタップすると時計回りに60度回転。複雑に配線されたベジェ曲線のレールをリアルタイムに繋ぎ替え、ランナーの進路を拓きましょう。<br>■ 先読みが熱い「ゴーストライン」予測システム<br>タイルを回した瞬間、次の進路がネオンの予測線（ゴーストライン）として描画されます。ループや外壁への激突を先手で回避する、極上のパズル体験が楽しめます。<br>■ 遊び応え抜群の「3大ゲームモード」<br>1. 【クラシックモード (Classic)】<br>   純粋な道つなぎと高度クライミング。外壁への衝突や画面下部への脱落を避け、自己最高高度（m）の極限を目指す王道モード。<br>2. 【ロードラッシュ (Road)】<br>   通過したタイルの枚数でスコア加点！上に登り続けなければ警告タイマーが作動し、同じ場所にとどまり続けるとゲームオーバー。スピードと判断力が問われるスリリングな挑戦。<br>3. 【クリスタルハント (Gaming)】<br>   レール上に出現する光り輝く「ハニカムクリスタル」を集めながらクライム！獲得した宝石はショップや実績解除で大活躍。<br>■ 窮地を切り抜ける「4つのエスケープアイテム」<br>・スロー (Slow)：スピードを一時的に半減させ、難所を慎重に攻略。<br>・ワープ (Warp)：上方の安全な直線レールへ緊急ジャンプ！<br>・反転 (Reverse)：進行方向を即座に逆転させ、行き止まりから脱出。<br>・ストップ (Stop)：時間を完全停止させ、じっくりパネルを回転・再構築。<br>■ 全国オンラインランキング（リアルタイム同期）<br>Firebase Firestoreと同期したリアルタイムネットランキングを搭載！<br>上位入賞者には豪華な王冠バッジが輝きます。お気に入りの称号やアバターアイコンを設定して、全国のクライマーに挑みましょう。<br>■ やりこみ満載の「実績＆ショップ」<br>・高度突破、パネル通過数、クリスタル収集、不屈のゲームオーバー回数など豊富なアチーブメント。<br>・実績達成やデイリーログインボーナスでクリスタルをゲットし、ショップでアイテムをストック！<br>■ ネオンサイバーを彩る極上サウンド＆演出<br>・耳に残るエネルギッシュなBGM（ゲームプレイBGM &amp; メニューBGM）。<br>・衝突時の重厚なクラッシュSEと迫真の画面シェイク演出。<br>六角形の無限回廊を駆け抜け、世界の頂点へ登りつめよう！<br>今すぐダウンロードして、ハニカムロードの挑戦を始めましょう！",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/Bg89Qujeko-TLvevL05SlWPy-YyvRPUYQLPQsImqXuBHbs5zk8o-01b3v7aCf6oDBO8PjA5BtJOWSfMQ38uduQ",
-      "https://play-lh.googleusercontent.com/828MLd5VZU37sCrPKth0EYhKHgSa_2S5Enrjn5KLaDtAx28GJ6AWp-X0gQ1jtWX7drel3JJdtUR0aQidWpNMrw",
-      "https://play-lh.googleusercontent.com/hApO10heMc94AQytK5Uv4twoxCCcWh6zOOPMshHhjRzEfBR4mAjLJtnfG4ef46J7sPyQf4xjAcvpCFfNqi81LQ",
-      "https://play-lh.googleusercontent.com/raQDSogp3X8wFF4ietq68NGdKlC5u7KSp2fdtDxevlcUq-VCUixhTjjGG4sLpv74THE-Z5OkiGLyBeXdIC6WnLA",
-      "https://play-lh.googleusercontent.com/2Yltg4gtTFtVCor4D9I-qUItPqrSEgxRiyRhIDcW3Z7qMlws4K7zfII_ppr0hh4wjR1Ycv9jft-_9yEsVqoUZq8",
-      "https://play-lh.googleusercontent.com/GERqZLQ6Y4Q5F0XsSyTt6tfgLyuVH-6IynmCBoXzZnhJgzyCrIYX4Mq7cgBaQY8KoCuiJOdJCDH7Mudeqv6AqBw",
-      "https://play-lh.googleusercontent.com/ofT1dFxi5zoSKWX-16BS6DmEnLxglkshWrSFiaQbvfNj7QC_cci-PkITeZuQgJYTESOPgCBziD43M9BC8ZQtpl0",
-      "https://play-lh.googleusercontent.com/IzwNo5GnHin5XhlUTwuW0yUPElVWrSW8FYEioGap8Dss_wkTzFeMfJmI5Nf4xQdrNXhZtxJ0x9p6epgHy1CdkQ"
-    ],
-    "play_url": "https://play.google.com/store/apps/details?id=com.game.honeycomb_road",
-    "url": "https://play.google.com/store/apps/details?id=com.game.honeycomb_road",
-    "updated_at": "2026-10-24",
-    "updated_ts": 1792801702
   },
   {
     "id": "buunyan.game.jelly",
@@ -2647,42 +2717,6 @@
     "url": "https://play.google.com/store/apps/details?id=buunyan.pzl.swapblock",
     "updated_at": "2025-10-26",
     "updated_ts": 1761467771
-  },
-  {
-    "id": "buunyan.stg.wareuchu",
-    "title": "ワレワレハウチュウジンダ!!",
-    "catchphrase": "ｳﾁｭｳｼﾞﾝが攻めてきた!!\n攻撃して撃退してくれ!",
-    "category": "game",
-    "category_label": "ゲーム・息抜き",
-    "badge": "NEW",
-    "icon": "https://play-lh.googleusercontent.com/H7Fqw9gnG7P4SU_g43DHAj7Kz2hh6nSnLKJy_yR7Y3JEKFu9ro5Jvtq9C2b2g2I_5K6Riz2Bn2VBAhWngui2bbg",
-    "rating": "4.0",
-    "downloads": "10,000+",
-    "tags": [
-      "アーケード",
-      "Android",
-      "ゲーム"
-    ],
-    "highlights": [
-      "ｳﾁｭｳｼﾞﾝが攻めてきた!!\n攻撃して撃退してくれ!",
-      "シンプルで快適な操作性",
-      "完全無料・軽快動作"
-    ],
-    "description": "ｳﾁｭｳｼﾞﾝが攻めてきた!!　　　　　　 <br>攻撃して撃退してくれ!　　　　　　 <br><br>ｽﾃｰｼﾞ毎に敵の出現ﾊﾟﾀｰﾝが変わり,<br>敵によっては複数発当てないと倒せま<br>せん。　　　　　　　　　　　　　　<br>ﾁｬﾚﾝｼﾞﾓｰﾄﾞ<br><br>残機がなくなるまでﾌﾟﾚｲし続けるﾓｰﾄﾞ<br>です。3機撃墜されるとｹﾞｰﾑｵｰﾊﾞｰです<br><br><br>ﾀｲﾑﾄﾗｲｱﾙﾓｰﾄﾞ<br><br>3分間にどれだけ撃墜出来るかに挑戦 <br>するﾓｰﾄﾞです。　　　　　　　　　　<br>3分経過するか3機撃墜されるとｹﾞｰﾑ  <br>終了です。　　　　　　　　　　　<br>フォントを綺麗にしました。<br><br>Ver1.5  バグ修正<br>Ver1.6  バグ修正<br>Ver1.7  タイトルからのリンクをマーケットに変更<br>Ver1.8  バグ修正<br>Ver1.9  背景追加<br>Ver1.10 背景スクロール追加<br>Ver1.11 ステージ5追加<br>Ver1.15 ネットランキング追加<br>Ver1.19 ネットランキングサーバー変更<br>高解像度端末への対応修正",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/P9OueKvcoau_o7v2mWtfNnJhRgoCnv9ihFKA90nGbmfZz_5hOIRygky_F23dzdeUlEqsNnKaCVhe7OAhChtdrw",
-      "https://play-lh.googleusercontent.com/_otI079dVzys4cxDJ1VABEApLsvKqDr5sa-4SUuTSux9H1DDUOU1Od7TERa9KcbfkAL3y1Je6QwE1-fEa9CqYg",
-      "https://play-lh.googleusercontent.com/cMMb2VTH558nSEarSm-FVVv8Vw6LADHOzw_EbV3X2_DfoqZGrzwohXDEy_COg6jqzOH9c5LB0SNEe8SRSJENSA",
-      "https://play-lh.googleusercontent.com/T40EGyD_fujm1t774dXiTAX8bpB8T8XyCAIS_cqMz8PZDVQt9hGmgrLHW7NrcTNjX-MlukR1TIMSRhOZkn-H",
-      "https://play-lh.googleusercontent.com/P9OueKvcoau_o7v2mWtfNnJhRgoCnv9ihFKA90nGbmfZz_5hOIRygky_F23dzdeUlEqsNnKaCVhe7OAhChtdrw",
-      "https://play-lh.googleusercontent.com/_otI079dVzys4cxDJ1VABEApLsvKqDr5sa-4SUuTSux9H1DDUOU1Od7TERa9KcbfkAL3y1Je6QwE1-fEa9CqYg",
-      "https://play-lh.googleusercontent.com/cMMb2VTH558nSEarSm-FVVv8Vw6LADHOzw_EbV3X2_DfoqZGrzwohXDEy_COg6jqzOH9c5LB0SNEe8SRSJENSA",
-      "https://play-lh.googleusercontent.com/T40EGyD_fujm1t774dXiTAX8bpB8T8XyCAIS_cqMz8PZDVQt9hGmgrLHW7NrcTNjX-MlukR1TIMSRhOZkn-H"
-    ],
-    "play_url": "https://play.google.com/store/apps/details?id=buunyan.stg.wareuchu",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.stg.wareuchu",
-    "updated_at": "2025-08-21",
-    "updated_ts": 1755751896
   },
   {
     "id": "buunyan.tool.colorsample",
