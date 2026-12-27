@@ -1,5 +1,186 @@
 [
   {
+    "id": "com.game.kabegeri_jump",
+    "title": "壁蹴り狐武者",
+    "catchphrase": "ワンタップで壁蹴り＆空中二段跳び！月夜の竹林を駆け登る爽快和風ジャンプアクション！",
+    "category": "game",
+    "category_label": "パズル・脳トレ",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/U5620CeNsGGM7WuT4NjPwcpYdIEk2ZqILMQvnZr4pThy8gMnSgIzH_qpS8Xh5HMgFPh6jPiNPPWw-Jr_vmMZJg",
+    "rating": "4.5",
+    "downloads": "0+",
+    "tags": [
+      "アクション",
+      "和風",
+      "Android",
+      "ゲーム"
+    ],
+    "highlights": [
+      "指1本のワンタップで左右の壁を蹴り上げ、空中で華麗な二段跳びを決める和風アクション",
+      "桜吹雪と蒼い狐火が舞う竹林月夜を駆け登り、呪符トゲや妖カラスを回避",
+      "全国オンライン番付で最高到達高度を競い合えるやり込み要素"
+    ],
+    "description": "― 竹林月夜を天まで駆け登れ！ ―<br><br>『壁蹴り狐武者』は、指1本のワンタップ操作で左右の壁を蹴り上げ、空中で華麗な「二段跳び」を決めながらどこまでも高く登っていく、爽快感抜群の和風縦スクロール・ジャンプアクションゲームです。<br><br>桜吹雪と蒼い狐火が舞う幻想的な月夜の竹林を舞台に、狐面の若武者を操り、まだ見ぬ高み（最高到達高度）を目指しましょう！<br><br>【遊び方・操作は超カンタン！】<br>・画面をタッチしてジャンプ！<br>　壁や足場に着地すると、次に飛ぶ向きが自動で反転します。<br><br>・空中でもう一度タッチして「二段跳び」！<br>　ジャンプ中に再タップすると、金粉エフェクトとともに空中二段ジャンプを発動！一気に高度を稼いだり、離れた足場へ飛び移ったりできます。<br><br>・罠と妖（あやかし）を見極めろ！<br>　壁に仕掛けられた「呪符トゲ」や、夜空を飛び回る「妖カラス」に当たったり、画面の下へ落下してしまうとゲームオーバー。飛ぶタイミングと二段跳びの使い分けが攻略のカギです！<br><br>【ゲームの特徴】<br>・誰でもすぐ遊べるワンタップ操作と奥深い駆け引き<br>　片手で気軽にプレイできるシンプル操作ながら、「1段跳びで壁に張り付くか」「2段跳びで一気に罠を飛び越えるか」の瞬時の判断が熱い！<br><br>・幻想的な純和風グラフィック<br>　朱塗りの大鳥居、月夜の竹林、遠景の霊峰富士、浮遊する灯籠足場や舞い散る桜・狐火など、美しい和の世界観を緻密に描画。<br><br>・全国の猛者と競う「天下番付（オンラインランキング）」<br>　全国のプレイヤーと最高到達高度（m）を競うオンライン番付を搭載！さらに自分のプレイ履歴を振り返れる「門内記録（自己ベスト十傑）」も収録。<br><br>・武者名・象徴アイコンと称号システム<br>　お気に入りの武者名と和風アイコン（狐、刀、鳥居、桜、天狗、冠など）を設定可能。到達した高さに応じて「見習い狐武者」「竹林の跳躍者」「月夜の疾風」「雲上の天狐」「天駆けの九尾」「神域の狐武者」へと称号が昇格します！<br><br>隙間時間の暇つぶしから、全国1位を目指すストイックなスコアアタックまで！<br>今すぐ出陣し、「天下番付」の頂にあなたの武者名を刻みましょう！",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYxTfTqJfmrv9Xlw6dqppObpDotACQyoPsgkRqZdmcRkrextIXPYsHkqar0w-YjXjgYjOk6rfhBqiSxUwsegj8uQyp7ikQ",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYOdqmoHoOP-X2kQwyiuDTQ8uwuuJ6TbjlQKBfsFm5zRwc5UBilr4QFajiZDGMcC9IWQqwHM_8sicq_ZPyKXrsFVnQ2vg",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYa-xerzE_9v6sv8ikjBWhrQ6iBTZcLdYpB4o8xYnvEeBKOjib-Geog9jhyDKXrz1KZVBbb8C2fa1f08f9WgCoo6gsBGg",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphapeRF_tCsLnYGANgTK42XpPxeA59P-hF37Z50yxr6c2_oGMrrzMU5YJ_xSAobFjRJyYCdp6cIQC-cOCqbkuV5fPeVtGtUX",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbCvm19cHJI1dV-KGdYgS8w3QYjOPdD4dSuvxz85EmmcN6V2CjKINjc9OnplwqbHU1raBLvhBqbeTyEHcwSX5BGwB3j_zM",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphb2x-7H7UzGfeFbKcQbHAzTKoSfO_i1UJHL8KKvtawPbebXJREahISJsM_hssR7Qu-2F_SQHDWVE7Fro6TXkfTFXx1qbvkC"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=com.game.kabegeri_jump&hl=ja&gl=jp",
+    "url": "https://play.google.com/store/apps/details?id=com.game.kabegeri_jump&hl=ja&gl=jp",
+    "updated_at": "2026-12-27",
+    "updated_ts": 1798335756
+  },
+  {
+    "id": "com.game.ageofdiscovery",
+    "title": "七つの海の羅針盤 -大航海時代RPG-",
+    "catchphrase": "16世紀大航海時代を旅する海洋冒険シミュレーションRPG！交易・海戦・未知の世界へ！",
+    "category": "game",
+    "category_label": "パズル・脳トレ",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/-8m5bdCx4r1_hLJ3T4JH6lgayziqzJK1DX-EU9vzA8OFWporIM2c3VwKdBX8ssrHW1bfmiOTy22eZz20kk8P",
+    "rating": "4.5",
+    "downloads": "0+",
+    "tags": [
+      "RPG",
+      "シミュレーション",
+      "大航海時代",
+      "ゲーム"
+    ],
+    "highlights": [
+      "16世紀ヨーロッパ大航海時代を舞台に世界中の港を巡る本格海洋冒険シミュレーションRPG",
+      "名産品の交易で富を築き、未知なる秘境や古代遺跡・世界遺産を発見",
+      "リアルタイム艦隊戦や船長同士の一騎打ち、航海士スカウト＆帆船カスタマイズを搭載"
+    ],
+    "description": "『七つの海の羅針盤』は、16世紀のヨーロッパ大航海時代を舞台にした本格海洋冒険シミュレーションRPGです。<br><br>一隻の小さな帆船から始まり、世界中の港を巡る大航海へ旅立ちましょう！<br>交易による巨万の富の獲得、未知なる秘境や古代遺跡の発見、大海原で繰り広げられる緊迫のリアルタイム艦隊戦や船長同士の一騎打ち――すべてはあなたの羅針盤が指し示すままに。<br><br>【ゲームの特徴】<br>◆ 広大な世界を自由に航海<br>地中海、アフリカ、インド、アジア、そして未知の新大陸へ。実在の港町や世界遺産を訪れ、自分だけの航海録を記そう！<br><br>◆ 交易で巨万の富を築く<br>各地の名産品（香辛料、陶磁器、絹織物など）を安く仕入れ、高く売れる港町で売却！価格変動を見極めて一攫千金を狙おう。<br><br>◆ 迫真の艦隊戦＆白熱の一騎打ち<br>海賊や敵国艦隊との砲撃戦！船の砲門や装甲を強化し、接舷白兵戦や白熱のコマンド式一騎打ちで敵提督を討ち取れ！<br><br>◆ 航海士の登用と艦隊のカスタマイズ<br>酒場や港で個性あふれる航海士たちをスカウト。キャラベル、キャラック、ガレオンなど多彩な帆船を購入・改造し、最強の無敵艦隊を編成しよう！<br><br>◆ 未知なる発見物とクエスト<br>世界各地に眠る遺跡、動植物、財宝を探索・調査。提督としての名声を高め、自国の王室からの信任を勝ち取ろう！<br><br>さあ、羅針盤を手に取り、未知なる大海原へ舵を切れ！",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/ah1BkPV8tXVxrGCpFvDpshV2lVYItbMnvdkMnPz8sKJD7YgRygU122WzU3jUahGNOoEL4FZB8Ejj90r0wfeFWQ",
+      "https://play-lh.googleusercontent.com/YBXvZoFfZIT2yhfq1WLclCZhu6BUsuIswd11BM1jxVfi1vriECVCnZbH3XTXIk8I1eFPHPYwyNqgJmtwvh-XYRg",
+      "https://play-lh.googleusercontent.com/qh_y4HoLqE7alWjhvHySYT2yvpbWpLsMgDvquHrkwpfpPnOI-3WUV06kY79h1Svh4UbfqmG1-FcZ61BKPbq26A",
+      "https://play-lh.googleusercontent.com/XtECOC00gqWSqlPEcyge7XM1SwXikdz0foMEhyP2L8NVYFZC94oHD-s5KfB3qPpC-Zm3rKzIgPTCWlNvRfSUEl4",
+      "https://play-lh.googleusercontent.com/h9en7PPFFPg7yC12VnxJL1TDphyuNvfejrarYJZssNL9q2364url1BJeNiJ7-ou4YvwPV1oftEIe8zI_qhIK",
+      "https://play-lh.googleusercontent.com/COQaj7CuQJ_gCm2freyFL9_fIX1XRMV0C6CzLaUy0rvJJVU-jUCWJGzDwI9iwhiYsZCZG82pZ1kEANBQ2MNt",
+      "https://play-lh.googleusercontent.com/NeTEUFV8r9Mui0AqphBAwPRLaIkVeL-tNFX_pwQNFzo9wYdghR-uNAYLOU-U6DSI3kE-XyJGFYpBghkjRO69ifs",
+      "https://play-lh.googleusercontent.com/ZIyKglPeIYtPu6FRF3ui7Hrr5O-BBiv1aTBVCzERr2CnjBHJ0eCRTktq4VVMxOXW14ujuvx5FT2fWCAyQ71Xug"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=com.game.ageofdiscovery&hl=ja&gl=jp",
+    "url": "https://play.google.com/store/apps/details?id=com.game.ageofdiscovery&hl=ja&gl=jp",
+    "ios_url": "https://apps.apple.com/us/app/age-of-discovery-sea-rpg/id6837615145",
+    "updated_at": "2026-12-27",
+    "updated_ts": 1798328601
+  },
+  {
+    "id": "buunyan.game.jigsawpuzzle",
+    "title": "無限ジグソーパズル - デイリーパズル＆写真パズル",
+    "catchphrase": "多彩なカテゴリの美しいパズルやデイリー挑戦、自分の写真で遊べるジグソーパズル！",
+    "category": "game",
+    "category_label": "パズル・脳トレ",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/M8WUFmEpVPaqcU1ZYwYBSUrW-geC4Z15252WUrdPTI6Hx95ZEri9rp2uKjFaNR0TW-KerEkjOd7fvsSbLnSgJA",
+    "rating": "4.0",
+    "downloads": "10+",
+    "tags": [
+      "パズル",
+      "Android",
+      "ゲーム"
+    ],
+    "highlights": [
+      "毎日届く新しいパズル。自分の写真もパズルに！豊富な画像と難易度で楽しめる本格ジグソーパズル。",
+      "シンプルで直感的な操作性",
+      "完全無料・軽快動作"
+    ],
+    "description": "いつでも、どこでも、無限に遊べる王道ジグソーパズル！<br><br>「無限ジグソーパズル」は、動物、自然、花、アート、季節、旅行など、多彩なカテゴリーの高品質な美しい画像パズルが楽しめる無料パズルゲームです。<br><br>◆ 特徴・主な機能 ◆<br>・デイリーパズル（今日のパズル）：毎日新しい画像が届く日替わりチャレンジ！<br>・写真・ギャラリーから作成：端末のお気に入り写真やカメラで撮った写真がその場でジグソーパズルに！<br>・多彩な難易度＆ピース数：初心者から上級者まで、好みのピース数でじっくりプレイ可能。<br>・充実のサポート機能：完成図プレビュー、端ピースのみの絞り込み、ヒント機能、触覚フィードバック（振動）を搭載。<br>・回転モード＆ミステリーモード：ピースを回転させて合わせる本格モードや、完成図を隠して挑むスリリングなモードも搭載。<br>・自己ベスト＆実績システム：クリアタイムやプレイ実績を記録してやり込み要素も充実。<br><br>リラックスしたひとときに、日々の脳トレや暇つぶしに、ぜひお楽しみください！",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/L4UYwUjNhdi1uWSIwzQHFy5ZDFOTHPIhUxtOTc1xiDLMjMsonXRueWb381KZStl46AOlDmv_nb4OtlwgDj8IEg",
+      "https://play-lh.googleusercontent.com/q-8bn1TP5Lj8aTplyYwvxxt4J_QhGE_DiafLb7Jebl3vmop0nampBYo6MlTtN874Yk8JlPxVYTku1vOEvADnRQ",
+      "https://play-lh.googleusercontent.com/-5NDl6f4hGWVXMTaCuWXi29K0XLodcV0tdr6GXdx56AkWAk-C3iCisLIPHXpca62CUyCQKj5fCTbBi36Ls3l7wE",
+      "https://play-lh.googleusercontent.com/QcHsBz6sDccbqrYD1eb82hh1b1h5eFflLfaSqHT1lPfs0quzseAAKsYj46mLsihTftlEHVlO7mrbFLtTfltVZw",
+      "https://play-lh.googleusercontent.com/G5XIhto_JWcpuLd4iLW0CZkWZBQ0B4SZ75tsLIJ2bc66ch7qO6heUN8B8wpEyOyNRW5A29Ykm0O8-PXFWAX7Sw",
+      "https://play-lh.googleusercontent.com/DG_ld-HDo18nZyEmS__tgJswM8KNHxwvX3hPPBCLll01wRtjP1AWGOfXnpgAH-0Tc9wVsJMqtjsYrsHC3TU2",
+      "https://play-lh.googleusercontent.com/oqgI6pkpSKiaLJJNIDBFE2wBrN6a4Lmcb9-EsDkRWBGxYJZgpbCLyKiiJXeka--tElIp9pdaPxBouo5Qjd6Svw",
+      "https://play-lh.googleusercontent.com/Qtu2EMmZHk3Dz1yTVG-bTMNDhfsh3rQRmTuTqzD6GNddKifM2z6-VcbOKRigxjtEDigGA-JibfRQiifWs9nYAw"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.jigsawpuzzle",
+    "url": "https://play.google.com/store/apps/details?id=buunyan.game.jigsawpuzzle",
+    "ios_url": "https://apps.apple.com/jp/app/%E7%84%A1%E9%99%90%E3%82%B8%E3%82%B0%E3%82%BD%E3%83%BC%E3%83%91%E3%82%BA%E3%83%AB-%E6%AF%8E%E6%97%A5%E3%83%91%E3%82%BA%E3%83%AB/id6758592356",
+    "updated_at": "2026-12-26",
+    "updated_ts": 1798288670
+  },
+  {
+    "id": "buunyan.game.jelly",
+    "title": "くっつけゼリー",
+    "catchphrase": "色と知恵が試される新感覚パズル！『くっつけゼリー』",
+    "category": "game",
+    "category_label": "ゲーム・息抜き",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/Ua3CVDoe4PtnSsRizHaAmZs84c1gewzaCjGXK__Ph5MmmO_qWvtxy0oR5W03953pw5V8GtX2QBQmJbJ32G-ipg",
+    "rating": "4.0",
+    "downloads": "100+",
+    "tags": [
+      "パズル",
+      "Android",
+      "ゲーム"
+    ],
+    "highlights": [
+      "色と知恵が試される新感覚パズル！『くっつけゼリー』",
+      "シンプルで直感的な操作性",
+      "完全無料・軽快動作"
+    ],
+    "description": "「くっつけゼリー」は、シンプルな操作の中に奥深い戦略が凝縮された思考型パズルゲームです。フィールド上に散らばったゼリーたちを、あなたの論理力でたった一つの塊にまとめ上げましょう！<br><br>🎮 ゲームのルール<br><br>同時移動: 矢印キーを押すと、フィールド上のすべてのゼリーがブロックや他のゼリーにぶつかるまで一斉に、同じ方向へ滑って移動します。<br><br>同色結合: ゼリーは、同じ色のゼリーに隣接するとピタッとくっつき、一体となって離れなくなります。<br><br>動く壁: 赤、青、黄、紫の異なる色のゼリー同士は結合しません。そのため、色違いのゼリーは互いに移動を阻む「動く壁」として利用できます。<br><br>衝突判定: 結合して大きくなったゼリーの塊は、その全体が「一つの物体」として扱われます。通路の隙間がゼリーの幅より狭い場合、一部でもブロックや壁に触れると、塊全体が動けなくなります。<br><br>✅ ステージクリア条件<br><br>フィールド上に存在するすべての色について、それぞれをたった一つの巨大なゼリーの塊にまとめることができればステージクリアです！<br><br>🧠 パズルの醍醐味<br><br>このゲームの鍵は、移動の自由度と結合の不可逆性にあります。<br><br>どのゼリーを、どの順番でくっつけていくか？<br><br>移動を止めたい場所に、色違いのゼリーをどう配置して「壁」を作るか？<br><br>一手のミスが「手詰まり」につながるため、先を読んで緻密な計画を立てる必要があります。あなたの空間認識能力と、綿密な計画力が試されます。<br><br>さあ、カラフルなゼリーの配置を操り、全ステージクリアを目指しましょう！",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/Wrmf1QLHf1Sn4-kTuGi_zY3ofwJpFf1u4Bk3R6JlIq67D6QaScbuT6YjiYgrS_vKFNXWAu1LF9ZD-AaMlQEftw",
+      "https://play-lh.googleusercontent.com/eWnLq-IUVI5nub56y_Ms-luI1LaLa6awI0rQi0H4GSfAbrLAOLBzQ_Q6jkvIAuRuIlxRTbi9EUHpQ2sMGvYMew",
+      "https://play-lh.googleusercontent.com/hVCsJSkc80DfXk9I4bYrmYiXRwRrnQ8LJE4C4rH6VRRjfWgffooZiIzPr0DWaV-ZypyEcbP1HYnmB4ft710gEQ",
+      "https://play-lh.googleusercontent.com/d42jdyzLT1vqbg0XC4SgpbnSFTO9GkyAja0nVsIYP1cFy9nZNZrbHw2NLi6l2lR2eXV52_CEeSJnsPWfrdlw"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.jelly",
+    "url": "https://play.google.com/store/apps/details?id=buunyan.game.jelly",
+    "ios_url": "https://apps.apple.com/jp/app/%E3%81%8F%E3%81%A3%E3%81%A4%E3%81%91%E3%82%BC%E3%83%AA%E3%83%BC/id6755774165",
+    "updated_at": "2026-12-26",
+    "updated_ts": 1798282649
+  },
+  {
+    "id": "buunyan.etc.janken",
+    "title": "じゃんけんポン!",
+    "catch": "懐かしの駄菓子屋メダルじゃんけん！CPU対戦でフィーバーを目指せ！",
+    "category": "game",
+    "icon": "https://play-lh.googleusercontent.com/WVGkv3gMgALRWp7XQTQF4EhedLG2iuoReXA-SDeAcnVF-K_lkoa3cjb1hH2Ed70hEYxJ_Xlu3wKaWdchd59ohg",
+    "rating": 2.6,
+    "downloads": "10,000+",
+    "tags": [
+      "じゃんけん",
+      "メダルゲーム",
+      "レトロゲーム",
+      "暇つぶし",
+      "ゲーム"
+    ],
+    "highlights": [
+      "昔懐かしい駄菓子屋のじゃんけんメダルゲームを完全再現",
+      "勝つとルーレットが回転！メダル大量獲得のチャンス",
+      "シンプル操作でいつでも童心に返って気軽に楽しめる"
+    ],
+    "description": "昔からの定番遊びである「じゃんけん」をコンピューターと対戦して<br>メダルを貯めていく、駄菓子屋にあったようなゲームを再現しています。<br>是非童心に返って遊んでみてください。<br><br>まずはメダルを投入します。　　　　　<br>５枚まで投入可能です。　　　　　　　<br>勝利時にルーレットが回るので、数字が大きい場所で止めると、<br>投入した枚数ｘルーレットの数字でメダルが返ってきます。<br><br>【更新履歴】<br>メダル枚数をネットランキングで競えるようになりました！<br>英語圏では説明とタイトルが英語になるようにしました。<br>いくつかの画像を綺麗にしました。<br>効果音をいくつか入れました。<br>高解像度端末への対応修正<br>広告会社の変更<br>広告表示の処理修正",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/769n3O23UN3TTEVIYx8sk85x7DiAUYuwEFYv5FS154NUyz_zLs8iA8HEex78DnQt2ockpjx3G8EH04fiAdOZ",
+      "https://play-lh.googleusercontent.com/Rp9m-xLaqTxD0IxUaHKGSn8NXC2-jHPhSRXIgYpSQ91IyyoCErlgnFiyrH4ADuTOpB2aM8_UmVvg7E1XQT1ztQ",
+      "https://play-lh.googleusercontent.com/wGvei_C3ZJ2IbCahco64Q8ODayMp2Or5XGfr89amipHiNPmxm4G0CtFLEk4T5WBAMQbt1lpTe39IQXNA-4FuAQ",
+      "https://play-lh.googleusercontent.com/DDUo-f9IoINxcE0uB-aYa4Z4aNmQhwm-2vwKCgcJFaY8nEIYpIlGLZlWmRayIutWqQBLw0Vxw5oVzGTkOL_aQg",
+      "https://play-lh.googleusercontent.com/9QtS3HMQ7LgcQBUqBwME1MxyImODE1XOLbwG8gR1XmDLcpTjUbw1sv8gRhj0NMb1snX1_wRDaWwUSFFTdmAU4A"
+    ],
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=buunyan.etc.janken",
+    "category_label": "ゲーム・パズル",
+    "catchphrase": "昔からの定番遊びである「じゃんけん」をCPUと対戦してメダルを貯めていく、駄菓子屋にあったようなゲームを再現しています。是非童心に返って遊んでみてください。",
+    "play_url": "https://play.google.com/store/apps/details?id=buunyan.etc.janken",
+    "url": "https://play.google.com/store/apps/details?id=buunyan.etc.janken",
+    "badge": "ゲーム・パズル",
+    "ios_url": "https://apps.apple.com/jp/app/%E3%81%98%E3%82%83%E3%82%93%E3%81%91%E3%82%93%E3%83%9D%E3%83%B3/id6618151541",
+    "updated_at": "2026-12-26",
+    "updated_ts": 1798243132
+  },
+  {
     "id": "buunyan.stg.wareuchu",
     "title": "ワレワレハウチュウジンダ!!",
     "catchphrase": "ｳﾁｭｳｼﾞﾝが攻めてきた!!\n攻撃して撃退してくれ!",
@@ -105,6 +286,41 @@
     "url": "https://play.google.com/store/apps/details?id=buunyan.tool.scenicspot&hl=ja&gl=jp",
     "updated_at": "2026-12-23",
     "updated_ts": 1798061932
+  },
+  {
+    "id": "com.tool.sauna",
+    "title": "ととのい録 - サウナ記録＆タイマー",
+    "catchphrase": "12分計ととのいタイマーでサウナ・水風呂・外気浴を計測！サ活の記録やカレンダー、施設ランキングまでこれ1つで管理。",
+    "category": "tool",
+    "category_label": "便利ツール・日課",
+    "badge": "NEW",
+    "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYTXOszHHCVXulbY4UF-7KZ2mwXbg3ZGZ95WcTz9d9MD93BHzLBZY7D5njh2JsNgd3NODNMp-7_rWV8Mg8e-4kh3hytv_J4",
+    "rating": "4.5",
+    "downloads": "0+",
+    "tags": [
+      "サウナ",
+      "サ活",
+      "タイマー",
+      "記録",
+      "ツール"
+    ],
+    "highlights": [
+      "12分計モチーフのととのいタイマーでサウナ・水風呂・外気浴の3フェーズを連続計測",
+      "計測後ワンタップでサ活記録へ引き継ぎ＆100点満点のととのいスコアを算出",
+      "施設名・温度・ロウリュ・サ飯メモ・カレンダー＆施設ランキングまで一括管理"
+    ],
+    "description": "毎日のサ活をもっと心地よく、もっと楽しく。<br>「ととのい録」は、温冷交代浴を計測する【12分計タイマー】と、思い出を残す【サ活記録】がひとつになったサウナ専用アプリです。<br><br>【主な機能】<br>■ 12分計モチーフの「ととのいタイマー」<br>・「サウナ → 水風呂 → 外気浴」の3フェーズを連続計測<br>・「今何セット目だっけ？」を防ぐセット数＆合計時間表示<br>・カウントダウン（目標通知）とストップウォッチ（12分計）の2モード対応<br>・ライト / 王道 / ガッツリ / クイックのプリセット＆カスタム時間設定<br>・目標時間到達時のバイブレーション・アラート音・計測中の画面スリープ防止<br><br>■ 計測後ワンタップで「サ活記録」<br>・タイマー終了後、計測した各セットの時間を引き継いでそのまま記録画面へ<br>・施設名、エリア、サウナ・水風呂の温度、ロウリュ有無、混雑度を記録<br>・5段階のととのい度（★）＆独自の「ととのいスコア（100点満点）」を算出<br>・「あまみ出た」「外気浴が最高」などのタグやサ飯メモ、感想も残せます<br>・リスト表示／カレンダー表示の切り替えやキーワード検索に対応<br><br>■ 統計ダッシュボード＆マイサウナ管理<br>・今月のサ活目標達成プログレス<br>・累計サ活回数、累計セット数、平均ととのい度<br>・サウナ・水風呂・外気浴の累計時間バランスをグラフで可視化<br>・よく行く施設ランキング＆お気に入り施設（マイサウナ）登録<br><br>■ 好みに合わせたカスタマイズ<br>・ヒノキを基調としたライトテーマ／瞑想サウナのダークテーマに対応<br>・JSONバックアップエクスポートで大切なサ活記録を手元に保存可能",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphY7kR5vaIqte3WcZGUoVQ6Pnn7ojLw_THGJyvWl7YLQW7jf5PBW0Fpiej8MrmO5r6v9Q5xZ3Qv1b-dH0ADmuB5DzgFZ0gg",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphax-oNTPwVTntarEXq8YJkIXNkuOi7tMiTJngJm8oEdIct1z3xPiyYAsK1tVv-HliIcJUQHw84mWcR4I3dfA50iuvgTsuA",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZXB4neHuK9osrUEWNdzy7jCAQbnLEuQuNoYfUY_BuYkg4FUmVvcRFXOviIde2MHxf7RoOHSDf-JsoI6M5PeZ_akhrcE_4",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphawqV3tuWd2lR_yCyYfaSKPwvAGiYW09xQCQ4fiXgpawfC26BYdiuoG_WtlohF48V7WzXjLF2WwUPb_xJOxz-3EMOMO6Q",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYqh2pMkDuUO8LWX6rEfPJ08sojkG79NT7-t4RLomClxja0sq_2ezI9IzlTgBILpJ4nE-CjgsrlSoWXnFKIt4SI5METO64"
+    ],
+    "play_url": "https://play.google.com/store/apps/details?id=com.tool.sauna&hl=ja&gl=jp",
+    "url": "https://play.google.com/store/apps/details?id=com.tool.sauna&hl=ja&gl=jp",
+    "updated_at": "2026-12-21",
+    "updated_ts": 1797877292
   },
   {
     "id": "com.buunyan.poleland",
@@ -309,43 +525,6 @@
     "url": "https://play.google.com/store/apps/details?id=buunyan.sports.darts&hl=ja",
     "updated_at": "2026-12-12",
     "updated_ts": 1797040366
-  },
-  {
-    "id": "buunyan.game.jigsawpuzzle",
-    "title": "無限ジグソーパズル - デイリーパズル＆写真パズル",
-    "catchphrase": "多彩なカテゴリの美しいパズルやデイリー挑戦、自分の写真で遊べるジグソーパズル！",
-    "category": "game",
-    "category_label": "パズル・脳トレ",
-    "badge": "NEW",
-    "icon": "https://play-lh.googleusercontent.com/M8WUFmEpVPaqcU1ZYwYBSUrW-geC4Z15252WUrdPTI6Hx95ZEri9rp2uKjFaNR0TW-KerEkjOd7fvsSbLnSgJA",
-    "rating": "4.0",
-    "downloads": "10+",
-    "tags": [
-      "パズル",
-      "Android",
-      "ゲーム"
-    ],
-    "highlights": [
-      "毎日届く新しいパズル。自分の写真もパズルに！豊富な画像と難易度で楽しめる本格ジグソーパズル。",
-      "シンプルで直感的な操作性",
-      "完全無料・軽快動作"
-    ],
-    "description": "いつでも、どこでも、無限に遊べる王道ジグソーパズル！<br><br>「無限ジグソーパズル」は、動物、自然、花、アート、季節、旅行など、多彩なカテゴリーの高品質な美しい画像パズルが楽しめる無料パズルゲームです。<br><br>◆ 特徴・主な機能 ◆<br>・デイリーパズル（今日のパズル）：毎日新しい画像が届く日替わりチャレンジ！<br>・写真・ギャラリーから作成：端末のお気に入り写真やカメラで撮った写真がその場でジグソーパズルに！<br>・多彩な難易度＆ピース数：初心者から上級者まで、好みのピース数でじっくりプレイ可能。<br>・充実のサポート機能：完成図プレビュー、端ピースのみの絞り込み、ヒント機能、触覚フィードバック（振動）を搭載。<br>・回転モード＆ミステリーモード：ピースを回転させて合わせる本格モードや、完成図を隠して挑むスリリングなモードも搭載。<br>・自己ベスト＆実績システム：クリアタイムやプレイ実績を記録してやり込み要素も充実。<br><br>リラックスしたひとときに、日々の脳トレや暇つぶしに、ぜひお楽しみください！",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/L4UYwUjNhdi1uWSIwzQHFy5ZDFOTHPIhUxtOTc1xiDLMjMsonXRueWb381KZStl46AOlDmv_nb4OtlwgDj8IEg",
-      "https://play-lh.googleusercontent.com/q-8bn1TP5Lj8aTplyYwvxxt4J_QhGE_DiafLb7Jebl3vmop0nampBYo6MlTtN874Yk8JlPxVYTku1vOEvADnRQ",
-      "https://play-lh.googleusercontent.com/-5NDl6f4hGWVXMTaCuWXi29K0XLodcV0tdr6GXdx56AkWAk-C3iCisLIPHXpca62CUyCQKj5fCTbBi36Ls3l7wE",
-      "https://play-lh.googleusercontent.com/QcHsBz6sDccbqrYD1eb82hh1b1h5eFflLfaSqHT1lPfs0quzseAAKsYj46mLsihTftlEHVlO7mrbFLtTfltVZw",
-      "https://play-lh.googleusercontent.com/G5XIhto_JWcpuLd4iLW0CZkWZBQ0B4SZ75tsLIJ2bc66ch7qO6heUN8B8wpEyOyNRW5A29Ykm0O8-PXFWAX7Sw",
-      "https://play-lh.googleusercontent.com/DG_ld-HDo18nZyEmS__tgJswM8KNHxwvX3hPPBCLll01wRtjP1AWGOfXnpgAH-0Tc9wVsJMqtjsYrsHC3TU2",
-      "https://play-lh.googleusercontent.com/oqgI6pkpSKiaLJJNIDBFE2wBrN6a4Lmcb9-EsDkRWBGxYJZgpbCLyKiiJXeka--tElIp9pdaPxBouo5Qjd6Svw",
-      "https://play-lh.googleusercontent.com/Qtu2EMmZHk3Dz1yTVG-bTMNDhfsh3rQRmTuTqzD6GNddKifM2z6-VcbOKRigxjtEDigGA-JibfRQiifWs9nYAw"
-    ],
-    "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.jigsawpuzzle",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.game.jigsawpuzzle",
-    "ios_url": "https://apps.apple.com/jp/app/%E7%84%A1%E9%99%90%E3%82%B8%E3%82%B0%E3%82%BD%E3%83%BC%E3%83%91%E3%82%BA%E3%83%AB-%E6%AF%8E%E6%97%A5%E3%83%91%E3%82%BA%E3%83%AB/id6758592356",
-    "updated_at": "2026-12-12",
-    "updated_ts": 1797015391
   },
   {
     "id": "com.tool.haiku",
@@ -863,44 +1042,6 @@
     "updated_ts": 1795828148
   },
   {
-    "id": "com.game.ageofdiscovery",
-    "title": "七つの海の羅針盤 -大航海時代RPG-",
-    "catchphrase": "16世紀大航海時代を旅する海洋冒険シミュレーションRPG！交易・海戦・未知の世界へ！",
-    "category": "game",
-    "category_label": "パズル・脳トレ",
-    "badge": "NEW",
-    "icon": "https://play-lh.googleusercontent.com/-8m5bdCx4r1_hLJ3T4JH6lgayziqzJK1DX-EU9vzA8OFWporIM2c3VwKdBX8ssrHW1bfmiOTy22eZz20kk8P",
-    "rating": "4.5",
-    "downloads": "0+",
-    "tags": [
-      "RPG",
-      "シミュレーション",
-      "大航海時代",
-      "ゲーム"
-    ],
-    "highlights": [
-      "16世紀ヨーロッパ大航海時代を舞台に世界中の港を巡る本格海洋冒険シミュレーションRPG",
-      "名産品の交易で富を築き、未知なる秘境や古代遺跡・世界遺産を発見",
-      "リアルタイム艦隊戦や船長同士の一騎打ち、航海士スカウト＆帆船カスタマイズを搭載"
-    ],
-    "description": "『七つの海の羅針盤』は、16世紀のヨーロッパ大航海時代を舞台にした本格海洋冒険シミュレーションRPGです。<br><br>一隻の小さな帆船から始まり、世界中の港を巡る大航海へ旅立ちましょう！<br>交易による巨万の富の獲得、未知なる秘境や古代遺跡の発見、大海原で繰り広げられる緊迫のリアルタイム艦隊戦や船長同士の一騎打ち――すべてはあなたの羅針盤が指し示すままに。<br><br>【ゲームの特徴】<br>◆ 広大な世界を自由に航海<br>地中海、アフリカ、インド、アジア、そして未知の新大陸へ。実在の港町や世界遺産を訪れ、自分だけの航海録を記そう！<br><br>◆ 交易で巨万の富を築く<br>各地の名産品（香辛料、陶磁器、絹織物など）を安く仕入れ、高く売れる港町で売却！価格変動を見極めて一攫千金を狙おう。<br><br>◆ 迫真の艦隊戦＆白熱の一騎打ち<br>海賊や敵国艦隊との砲撃戦！船の砲門や装甲を強化し、接舷白兵戦や白熱のコマンド式一騎打ちで敵提督を討ち取れ！<br><br>◆ 航海士の登用と艦隊のカスタマイズ<br>酒場や港で個性あふれる航海士たちをスカウト。キャラベル、キャラック、ガレオンなど多彩な帆船を購入・改造し、最強の無敵艦隊を編成しよう！<br><br>◆ 未知なる発見物とクエスト<br>世界各地に眠る遺跡、動植物、財宝を探索・調査。提督としての名声を高め、自国の王室からの信任を勝ち取ろう！<br><br>さあ、羅針盤を手に取り、未知なる大海原へ舵を切れ！",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/ah1BkPV8tXVxrGCpFvDpshV2lVYItbMnvdkMnPz8sKJD7YgRygU122WzU3jUahGNOoEL4FZB8Ejj90r0wfeFWQ",
-      "https://play-lh.googleusercontent.com/YBXvZoFfZIT2yhfq1WLclCZhu6BUsuIswd11BM1jxVfi1vriECVCnZbH3XTXIk8I1eFPHPYwyNqgJmtwvh-XYRg",
-      "https://play-lh.googleusercontent.com/qh_y4HoLqE7alWjhvHySYT2yvpbWpLsMgDvquHrkwpfpPnOI-3WUV06kY79h1Svh4UbfqmG1-FcZ61BKPbq26A",
-      "https://play-lh.googleusercontent.com/XtECOC00gqWSqlPEcyge7XM1SwXikdz0foMEhyP2L8NVYFZC94oHD-s5KfB3qPpC-Zm3rKzIgPTCWlNvRfSUEl4",
-      "https://play-lh.googleusercontent.com/h9en7PPFFPg7yC12VnxJL1TDphyuNvfejrarYJZssNL9q2364url1BJeNiJ7-ou4YvwPV1oftEIe8zI_qhIK",
-      "https://play-lh.googleusercontent.com/COQaj7CuQJ_gCm2freyFL9_fIX1XRMV0C6CzLaUy0rvJJVU-jUCWJGzDwI9iwhiYsZCZG82pZ1kEANBQ2MNt",
-      "https://play-lh.googleusercontent.com/NeTEUFV8r9Mui0AqphBAwPRLaIkVeL-tNFX_pwQNFzo9wYdghR-uNAYLOU-U6DSI3kE-XyJGFYpBghkjRO69ifs",
-      "https://play-lh.googleusercontent.com/ZIyKglPeIYtPu6FRF3ui7Hrr5O-BBiv1aTBVCzERr2CnjBHJ0eCRTktq4VVMxOXW14ujuvx5FT2fWCAyQ71Xug"
-    ],
-    "play_url": "https://play.google.com/store/apps/details?id=com.game.ageofdiscovery&hl=ja&gl=jp",
-    "url": "https://play.google.com/store/apps/details?id=com.game.ageofdiscovery&hl=ja&gl=jp",
-    "ios_url": "https://apps.apple.com/us/app/age-of-discovery-sea-rpg/id6837615145",
-    "updated_at": "2026-11-25",
-    "updated_ts": 1795609296
-  },
-  {
     "id": "buunyan.game.ninjaclimber",
     "title": "忍者クライマー",
     "catchphrase": "石垣を登り、落石を避けよ！",
@@ -932,41 +1073,6 @@
     "url": "https://play.google.com/store/apps/details?id=buunyan.game.ninjaclimber&hl=ja&gl=jp",
     "updated_at": "2026-11-24",
     "updated_ts": 1795521830
-  },
-  {
-    "id": "com.game.kabegeri_jump",
-    "title": "壁蹴り狐武者",
-    "catchphrase": "ワンタップで壁蹴り＆空中二段跳び！月夜の竹林を駆け登る爽快和風ジャンプアクション！",
-    "category": "game",
-    "category_label": "パズル・脳トレ",
-    "badge": "NEW",
-    "icon": "https://play-lh.googleusercontent.com/U5620CeNsGGM7WuT4NjPwcpYdIEk2ZqILMQvnZr4pThy8gMnSgIzH_qpS8Xh5HMgFPh6jPiNPPWw-Jr_vmMZJg",
-    "rating": "4.5",
-    "downloads": "0+",
-    "tags": [
-      "アクション",
-      "和風",
-      "Android",
-      "ゲーム"
-    ],
-    "highlights": [
-      "指1本のワンタップで左右の壁を蹴り上げ、空中で華麗な二段跳びを決める和風アクション",
-      "桜吹雪と蒼い狐火が舞う竹林月夜を駆け登り、呪符トゲや妖カラスを回避",
-      "全国オンライン番付で最高到達高度を競い合えるやり込み要素"
-    ],
-    "description": "― 竹林月夜を天まで駆け登れ！ ―<br><br>『壁蹴り狐武者』は、指1本のワンタップ操作で左右の壁を蹴り上げ、空中で華麗な「二段跳び」を決めながらどこまでも高く登っていく、爽快感抜群の和風縦スクロール・ジャンプアクションゲームです。<br><br>桜吹雪と蒼い狐火が舞う幻想的な月夜の竹林を舞台に、狐面の若武者を操り、まだ見ぬ高み（最高到達高度）を目指しましょう！<br><br>【遊び方・操作は超カンタン！】<br>・画面をタッチしてジャンプ！<br>　壁や足場に着地すると、次に飛ぶ向きが自動で反転します。<br><br>・空中でもう一度タッチして「二段跳び」！<br>　ジャンプ中に再タップすると、金粉エフェクトとともに空中二段ジャンプを発動！一気に高度を稼いだり、離れた足場へ飛び移ったりできます。<br><br>・罠と妖（あやかし）を見極めろ！<br>　壁に仕掛けられた「呪符トゲ」や、夜空を飛び回る「妖カラス」に当たったり、画面の下へ落下してしまうとゲームオーバー。飛ぶタイミングと二段跳びの使い分けが攻略のカギです！<br><br>【ゲームの特徴】<br>・誰でもすぐ遊べるワンタップ操作と奥深い駆け引き<br>　片手で気軽にプレイできるシンプル操作ながら、「1段跳びで壁に張り付くか」「2段跳びで一気に罠を飛び越えるか」の瞬時の判断が熱い！<br><br>・幻想的な純和風グラフィック<br>　朱塗りの大鳥居、月夜の竹林、遠景の霊峰富士、浮遊する灯籠足場や舞い散る桜・狐火など、美しい和の世界観を緻密に描画。<br><br>・全国の猛者と競う「天下番付（オンラインランキング）」<br>　全国のプレイヤーと最高到達高度（m）を競うオンライン番付を搭載！さらに自分のプレイ履歴を振り返れる「門内記録（自己ベスト十傑）」も収録。<br><br>・武者名・象徴アイコンと称号システム<br>　お気に入りの武者名と和風アイコン（狐、刀、鳥居、桜、天狗、冠など）を設定可能。到達した高さに応じて「見習い狐武者」「竹林の跳躍者」「月夜の疾風」「雲上の天狐」「天駆けの九尾」「神域の狐武者」へと称号が昇格します！<br><br>隙間時間の暇つぶしから、全国1位を目指すストイックなスコアアタックまで！<br>今すぐ出陣し、「天下番付」の頂にあなたの武者名を刻みましょう！",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/l1U1EAfwfME4S5fFH3KL_pPYKzxsYAlesnfZDpzcBgrK9y3tygc9KsXC_fpig8sCA_gWLOAOrBgXcEbWvG_X",
-      "https://play-lh.googleusercontent.com/7S7jfP95YqnHIRFN9l5ZC57ADvvxxDGeD6KDfD3A8W9vPB1iez_MIlm06qIacmi165EV-6NcRLQ392kptfK8eQ",
-      "https://play-lh.googleusercontent.com/shnS52n4vzR9AiU5cbmOBPlo3oeTrIrnP8dINtE-e2DBt7LAwnRnYYe6xz959d5hoxwO83K5JhKnJMTm7NBy1g",
-      "https://play-lh.googleusercontent.com/KVkuB_YuyuKC9kKxCYefuzmIXE4cbTf5mgnjpir5pYYCyxv008VC38pVm7kdi133g53hKgY-5g5ZyLpk-Jz_CEg",
-      "https://play-lh.googleusercontent.com/u72wMCdZed7y_26MxPRQrRRGCsJXSEmVOcBAnBiZqkyBYLnNvfOlyXfQ1p_hQX-7rb5koElklgPJ5G-0eygDpQ",
-      "https://play-lh.googleusercontent.com/hGmFBhY1Rf3J_o0zUe2zfh22qPeZ7zRzkPCLfRKrLcpyrulEjf2Uq0UZnfeg8gMYFHHbI1hR90axYo6CcrY9bw"
-    ],
-    "play_url": "https://play.google.com/store/apps/details?id=com.game.kabegeri_jump&hl=ja&gl=jp",
-    "url": "https://play.google.com/store/apps/details?id=com.game.kabegeri_jump&hl=ja&gl=jp",
-    "updated_at": "2026-11-13",
-    "updated_ts": 1794507412
   },
   {
     "id": "com.tradememo.app",
@@ -1001,39 +1107,6 @@
     "url": "https://play.google.com/store/apps/details?id=com.tradememo.app&hl=ja&gl=jp",
     "updated_at": "2026-11-05",
     "updated_ts": 1793882822
-  },
-  {
-    "id": "buunyan.game.jelly",
-    "title": "くっつけゼリー",
-    "catchphrase": "色と知恵が試される新感覚パズル！『くっつけゼリー』",
-    "category": "game",
-    "category_label": "ゲーム・息抜き",
-    "badge": "NEW",
-    "icon": "https://play-lh.googleusercontent.com/Ua3CVDoe4PtnSsRizHaAmZs84c1gewzaCjGXK__Ph5MmmO_qWvtxy0oR5W03953pw5V8GtX2QBQmJbJ32G-ipg",
-    "rating": "4.0",
-    "downloads": "100+",
-    "tags": [
-      "パズル",
-      "Android",
-      "ゲーム"
-    ],
-    "highlights": [
-      "色と知恵が試される新感覚パズル！『くっつけゼリー』",
-      "シンプルで直感的な操作性",
-      "完全無料・軽快動作"
-    ],
-    "description": "「くっつけゼリー」は、シンプルな操作の中に奥深い戦略が凝縮された思考型パズルゲームです。フィールド上に散らばったゼリーたちを、あなたの論理力でたった一つの塊にまとめ上げましょう！<br><br>🎮 ゲームのルール<br><br>同時移動: 矢印キーを押すと、フィールド上のすべてのゼリーがブロックや他のゼリーにぶつかるまで一斉に、同じ方向へ滑って移動します。<br><br>同色結合: ゼリーは、同じ色のゼリーに隣接するとピタッとくっつき、一体となって離れなくなります。<br><br>動く壁: 赤、青、黄、紫の異なる色のゼリー同士は結合しません。そのため、色違いのゼリーは互いに移動を阻む「動く壁」として利用できます。<br><br>衝突判定: 結合して大きくなったゼリーの塊は、その全体が「一つの物体」として扱われます。通路の隙間がゼリーの幅より狭い場合、一部でもブロックや壁に触れると、塊全体が動けなくなります。<br><br>✅ ステージクリア条件<br><br>フィールド上に存在するすべての色について、それぞれをたった一つの巨大なゼリーの塊にまとめることができればステージクリアです！<br><br>🧠 パズルの醍醐味<br><br>このゲームの鍵は、移動の自由度と結合の不可逆性にあります。<br><br>どのゼリーを、どの順番でくっつけていくか？<br><br>移動を止めたい場所に、色違いのゼリーをどう配置して「壁」を作るか？<br><br>一手のミスが「手詰まり」につながるため、先を読んで緻密な計画を立てる必要があります。あなたの空間認識能力と、綿密な計画力が試されます。<br><br>さあ、カラフルなゼリーの配置を操り、全ステージクリアを目指しましょう！",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/Wrmf1QLHf1Sn4-kTuGi_zY3ofwJpFf1u4Bk3R6JlIq67D6QaScbuT6YjiYgrS_vKFNXWAu1LF9ZD-AaMlQEftw",
-      "https://play-lh.googleusercontent.com/eWnLq-IUVI5nub56y_Ms-luI1LaLa6awI0rQi0H4GSfAbrLAOLBzQ_Q6jkvIAuRuIlxRTbi9EUHpQ2sMGvYMew",
-      "https://play-lh.googleusercontent.com/hVCsJSkc80DfXk9I4bYrmYiXRwRrnQ8LJE4C4rH6VRRjfWgffooZiIzPr0DWaV-ZypyEcbP1HYnmB4ft710gEQ",
-      "https://play-lh.googleusercontent.com/d42jdyzLT1vqbg0XC4SgpbnSFTO9GkyAja0nVsIYP1cFy9nZNZrbHw2NLi6l2lR2eXV52_CEeSJnsPWfrdlw"
-    ],
-    "play_url": "https://play.google.com/store/apps/details?id=buunyan.game.jelly",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.game.jelly",
-    "ios_url": "https://apps.apple.com/jp/app/%E3%81%8F%E3%81%A3%E3%81%A4%E3%81%91%E3%82%BC%E3%83%AA%E3%83%BC/id6755774165",
-    "updated_at": "2026-10-20",
-    "updated_ts": 1792496867
   },
   {
     "id": "buunyan.tool.point2point",
@@ -1480,7 +1553,7 @@
     "id": "com.buunyan.ichinomiya",
     "title": "全国一ノ宮ナビ -一の宮巡拝スタンプ帳-",
     "summary": "",
-    "description": "全国108社の「一ノ宮（一の宮）」を巡拝するための公式スタンプ帳アプリです。<br>参拝した神社を記録し、いつでも達成状況を確認できます。<br><br>■ こんな方におすすめ<br>・全国の一ノ宮を制覇したい方<br>・御朱印巡り・神社巡礼をされている方<br>・訪れた神社を記録・管理したい方<br>・旅行の計画を立てるのが好きな方<br><br>■ 主な機能<br><br>【巡拝スタンプ帳】<br>全国108社（令制国一宮＋新一の宮）の参拝記録を管理できます。<br>参拝した日時が自動的に保存され、達成状況を一目で確認できます。<br><br>【神社一覧・検索】<br>神社名・御祭神・住所などでキーワード検索が可能。<br>参拝済み・未参拝・メモあり・神社の種別など、多彩なフィルターで絞り込めます。<br><br>【神社詳細情報】<br>各神社の御由緒・御祭神・主な祭礼・参拝時間・初穂料など詳細な情報を掲載。<br>神社の位置にある1週間の天気予報も確認できます。<br><br>【地図で探す】<br>全108社を地図上に表示。GPSで現在地周辺の神社を検索し、<br>カルーセルで一覧表示します。そのまま Google マップと連携してルート案内も可能。<br><br>【参拝メモ・写真】<br>神社ごとに参拝時の感想や御朱印の情報などをメモとして記録できます。<br>実際に撮影した写真を登録すれば、あなただけのオリジナルスタンプ帳に。<br><br>【ライト・ダークテーマ】<br>ライトモード／ダークモード／システム設定に連動した3種類のテーマに対応。<br><br>一ノ宮巡拝の旅をより楽しく、記録する喜びをお届けします。<br><br>※ 神社情報は編集部が調査・作成したものです。正確な参拝時間や初穂料は各神社へご確認ください。",
+    "description": "全国109社（全国一の宮会認定108箇所準拠）の「一ノ宮（一の宮）」を巡拝するための公式スタンプ帳アプリです。<br>参拝した神社を記録し、いつでも達成状況を確認できます。<br>本アプリならではの独自機能として、歴史ある「令制国（旧国）巡拝絵図」インタラクティブマップを搭載。<br>日本の古地図の上で、あなたの巡拝の足跡が鮮やかに色づいていきます。<br><br>■ こんな方におすすめ<br>・全国の一ノ宮を制覇したい方<br>・御朱印巡り・神社巡礼をされている方<br>・訪れた神社を記録・管理したい方<br>・歴史や令制国（旧国）巡りが好きな方<br>・旅行の計画を立てるのが好きな方<br><br>■ 主な機能<br><br>【令制国 巡拝絵図（旧国マップ）】★独自機能<br>五畿七道・全70旧国のベクター日本地図を収録。<br>あなたの参拝状況に合わせて、未参拝（和紙生成り色）から参拝中（若草色）、そして旧国制覇（朱赤色）へと地図がリアルタイムに色づきます。<br>ピンチズームで日本全国を自在に拡大縮小でき、国をタップするとその地域の一ノ宮一覧や御朱印状況を即座に確認できます。<br><br>【巡拝スタンプ帳】<br>全国109社（令制国一宮＋新一の宮）の参拝記録を管理できます。<br>参拝した日時が自動的に保存され、達成状況を一目で確認できます。<br><br>【神社一覧・検索】<br>神社名・御祭神・住所などでキーワード検索が可能。<br>参拝済み・未参拝・メモあり・神社の種別など、多彩なフィルターで絞り込めます。<br><br>【神社詳細情報】<br>各神社の御由緒・御祭神・主な祭礼・参拝時間・初穂料など詳細な情報を掲載。<br>神社の位置にある1週間の天気予報も確認できます。<br><br>【地図で探す】<br>全109社を地図上に表示。GPSで現在地周辺の神社を検索し、<br>カルーセルで一覧表示します。そのまま Google マップと連携してルート案内も可能。<br><br>【参拝メモ・写真】<br>神社ごとに参拝時の感想や御朱印の情報などをメモとして記録できます。<br>実際に撮影した写真を登録すれば、あなただけのオリジナルスタンプ帳に。<br><br>【ライト・ダークテーマ】<br>ライトモード／ダークモード／システム設定に連動した3種類のテーマに対応。<br><br>一ノ宮巡拝の旅をより楽しく、記録する喜びをお届けします。<br><br>※ 神社情報は編集部が調査・作成したものです。正確な参拝時間や初穂料は各神社へご確認ください。",
     "icon": "https://play-lh.googleusercontent.com/g4hSbZlQ6gp9j7B-HIPHMAR0GEnzZ1MrrE9XCXczDKHry3-zGoAH_vYKC2IXH-2-srDXQ_Re0hVRhOfX9ykDGg",
     "screenshots": [
       "https://play-lh.googleusercontent.com/MNpqjOSoVrmTRWjMjxFgdfJFPFIrmJHakQnHTYyNDub8dgnJi-JfJtcvXA-NjiUuF1qE26IZELRSJXFtoiju",
@@ -1492,7 +1565,7 @@
     "play_url": "https://play.google.com/store/apps/details?id=com.buunyan.ichinomiya&hl=ja",
     "category": "travel",
     "category_label": "巡拝・神社",
-    "catchphrase": "全国108社の一ノ宮を巡拝記録・地図で管理。御朱印巡りのお供に。",
+    "catchphrase": "全国109社の一ノ宮を巡拝記録・地図で管理。御朱印巡りのお供に。",
     "tags": [
       "一の宮巡拝",
       "神社",
@@ -2541,44 +2614,6 @@
     "url": "https://play.google.com/store/apps/details?id=buunyan.game.jquantsquiz",
     "updated_at": "2026-01-05",
     "updated_ts": 1767596938
-  },
-  {
-    "id": "buunyan.etc.janken",
-    "title": "じゃんけんポン!",
-    "catch": "懐かしの駄菓子屋メダルじゃんけん！CPU対戦でフィーバーを目指せ！",
-    "category": "game",
-    "icon": "https://play-lh.googleusercontent.com/WVGkv3gMgALRWp7XQTQF4EhedLG2iuoReXA-SDeAcnVF-K_lkoa3cjb1hH2Ed70hEYxJ_Xlu3wKaWdchd59ohg",
-    "rating": 2.6,
-    "downloads": "10,000+",
-    "tags": [
-      "じゃんけん",
-      "メダルゲーム",
-      "レトロゲーム",
-      "暇つぶし",
-      "ゲーム"
-    ],
-    "highlights": [
-      "昔懐かしい駄菓子屋のじゃんけんメダルゲームを完全再現",
-      "勝つとルーレットが回転！メダル大量獲得のチャンス",
-      "シンプル操作でいつでも童心に返って気軽に楽しめる"
-    ],
-    "description": "昔からの定番遊びである「じゃんけん」をコンピューターと対戦して<br>メダルを貯めていく、駄菓子屋にあったようなゲームを再現しています。<br>是非童心に返って遊んでみてください。<br><br>まずはメダルを投入します。　　　　　<br>５枚まで投入可能です。　　　　　　　<br>勝利時にルーレットが回るので、数字が大きい場所で止めると、<br>投入した枚数ｘルーレットの数字でメダルが返ってきます。<br><br>【更新履歴】<br>メダル枚数をネットランキングで競えるようになりました！<br>英語圏では説明とタイトルが英語になるようにしました。<br>いくつかの画像を綺麗にしました。<br>効果音をいくつか入れました。<br>高解像度端末への対応修正<br>広告会社の変更<br>広告表示の処理修正",
-    "screenshots": [
-      "https://play-lh.googleusercontent.com/769n3O23UN3TTEVIYx8sk85x7DiAUYuwEFYv5FS154NUyz_zLs8iA8HEex78DnQt2ockpjx3G8EH04fiAdOZ",
-      "https://play-lh.googleusercontent.com/Rp9m-xLaqTxD0IxUaHKGSn8NXC2-jHPhSRXIgYpSQ91IyyoCErlgnFiyrH4ADuTOpB2aM8_UmVvg7E1XQT1ztQ",
-      "https://play-lh.googleusercontent.com/wGvei_C3ZJ2IbCahco64Q8ODayMp2Or5XGfr89amipHiNPmxm4G0CtFLEk4T5WBAMQbt1lpTe39IQXNA-4FuAQ",
-      "https://play-lh.googleusercontent.com/DDUo-f9IoINxcE0uB-aYa4Z4aNmQhwm-2vwKCgcJFaY8nEIYpIlGLZlWmRayIutWqQBLw0Vxw5oVzGTkOL_aQg",
-      "https://play-lh.googleusercontent.com/9QtS3HMQ7LgcQBUqBwME1MxyImODE1XOLbwG8gR1XmDLcpTjUbw1sv8gRhj0NMb1snX1_wRDaWwUSFFTdmAU4A"
-    ],
-    "playStoreUrl": "https://play.google.com/store/apps/details?id=buunyan.etc.janken",
-    "category_label": "ゲーム・パズル",
-    "catchphrase": "昔からの定番遊びである「じゃんけん」をCPUと対戦してメダルを貯めていく、駄菓子屋にあったようなゲームを再現しています。是非童心に返って遊んでみてください。",
-    "play_url": "https://play.google.com/store/apps/details?id=buunyan.etc.janken",
-    "url": "https://play.google.com/store/apps/details?id=buunyan.etc.janken",
-    "badge": "ゲーム・パズル",
-    "ios_url": "https://apps.apple.com/jp/app/%E3%81%98%E3%82%83%E3%82%93%E3%81%91%E3%82%93%E3%83%9D%E3%83%B3/id6618151541",
-    "updated_at": "2026-01-02",
-    "updated_ts": 1767309423
   },
   {
     "id": "buunyan.wellness.healthcare",
@@ -3853,11 +3888,11 @@
     ],
     "description": "【プロローグ】 ここは「じゃんけん銀河」。 あらゆる選択がじゃんけんで決まる、とっても平和で公平な世界でした。<br><br>ところがある日、宇宙猫ニャンケンが平和の象徴「宇宙チョキ」に激突！ バラバラに飛び散ったエネルギーで、銀河中の「手」たちが不機嫌になって襲いかかってきたのです！<br><br>【ミッション】 不機嫌な手たちが星にぶつかると、その星は「負け」とみなされて、銀河中が「一生お片付け係」に！？ 新米船の「ぽこ太」になって、不機嫌な手たちに正しい「勝ちの手」をぶつけて、機嫌をなおしてあげよう！<br><br>【ゲームの特徴】<br>シンプルで爽快なじゃんけんシューティング！ 流れてくる✊✌️✋に対して、勝てる手を選んで撃つだけ。直感的な操作で誰でも楽しめます。<br>コンボをつなげてハイスコア！ 連続で倒すとコンボが発生。ミスをせずに高得点を目指そう。<br>虹色の弾でなぎ倒せ！「フィーバーモード」 ゲージが溜まればフィーバー突入！どんな敵も一撃で倒せる連射モードで、溜まったストレスを吹き飛ばそう。<br>強大な巨大エネミーと編隊飛行 巨大なボスや編隊を成して襲いかかる手たちを、素早い判断で攻略しよう！<br>銀河の平和（とお片付け回避）のために、今すぐ出撃だ！",
     "screenshots": [
-      "https://play-lh.googleusercontent.com/JI2trtry-AS6bZCl0etphpJaMhPa0CFPIa2rirLTNPIEfX4hxlxbGFMwEKJaBQNEP7wfQeGXT20wpTcnYuYLwA",
-      "https://play-lh.googleusercontent.com/DqMKfqPme8ngnKtzcY03l5uv-RuvMivlLH3WaLo2h2XDgIsCKhzy5TLgIKPeZB3rROUyRe5jDjIyKzVKrmvhqA",
-      "https://play-lh.googleusercontent.com/8GE5HqVRXI9TEpXmUs9ED2yubciHqquvkocplazjSHYyKp9Vqu3B0-NT_L3gbwDDNiNFGJidMhAcOGhRSPwoCA",
-      "https://play-lh.googleusercontent.com/GVBbUzSL7c_AHJBObrCFg_kM9snpajJNj4v8Fc4wq7r_jwO36Zw-dHvEHd6jcrKtG3cS4qHfxJ_1Eu55RO6-u4M",
-      "https://play-lh.googleusercontent.com/MVDWtET2blpNsDwL3HKHtngxD5eYnsyErqD-TNKDAIbsKV-Wyt18ySnPqYRR0aXcdPwHnT7aEuSbID-L82bCUA"
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbdRojJ8D4iTJI49DrHg6KwRntsPPxJidCKzM9eXSHUEGNyO8VkyRBRtlyMQBaz0-gLpPPjmlsROH9NkgJnvAh6GGstoCQG",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbVcRWpp1LT_UrSFpAM3RWa-ucs5MrfKiK-nJTFSNQql79N6xTB63uR1wFs9FVMaiboCF8Or5NkNrBIYPxdWKT8hQPwYQ",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZAjyzSypfFlEsEnVKWf8oA3Mr1cw_ES1li_WooLSIG_SOKbU_0f2Phy1w6MnBDZ8gmYod-rK9pgWIFM-7kyCltoJy4yjp7",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaRoewSKy7QPCpz2vXNXDt4CGBZltyCWnyXC-FzOfCuszGYUBWpD4sNOox4Ce3UNmIWvh1GkzXJYH3hQWEZRzqlk0rjA7u1",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYzSzEHDZ4YQoeFHMFJXVtoTpUDKEFmcaHKNxmizUn0LtQO1ql6Rjq7V7Pzd3lNN0llSemBUzFc6Xpgg15OEOdslHzjvwo"
     ],
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.stg.janken_stg&hl=ja",
     "url": "https://play.google.com/store/apps/details?id=buunyan.stg.janken_stg&hl=ja",
