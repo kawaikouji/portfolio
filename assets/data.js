@@ -3556,7 +3556,8 @@ window.APPS_DATA = [
     "play_url": "https://play.google.com/store/apps/details?id=buunyan.tool.mangekyou&hl=ja",
     "url": "https://play.google.com/store/apps/details?id=buunyan.tool.mangekyou&hl=ja",
     "updated_at": "2015-02-05",
-    "updated_ts": 1423148868
+    "updated_ts": 1423148868,
+    "ios_url": "https://apps.apple.com/us/app/kaleidoscope-mangekyou/id6802298119"
   },
   {
     "id": "buunyan.tool.calc",
